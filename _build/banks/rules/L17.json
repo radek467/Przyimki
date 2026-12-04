@@ -1,0 +1,29 @@
+{
+ "part": "L17",
+ "title": "Pochodzenie i droga",
+ "rule": [
+  "Przy *essere* miasto mówi, skąd ktoś albo coś jest: <b>di</b> (*sono di Roma*, *Di dove sei?*). Przy czasownikach ruchu (*venire, arrivare, tornare, uscire*) stoi *da*: *torno da Roma*. Kraj i region dostają rodzajnik: *dalla Polonia*, *dalla Toscana*.",
+  "Trasę budujesz jako *da … a …*, a każdy koniec zachowuje swój rodzajnik albo jego brak: *da casa all'ufficio*. Miejsce po drodze ma *per* (*passa per Bologna*, *per la Svizzera*; też *da*). Postój to jednak *si ferma a Bologna*, a wizyta u kogoś to *passo da Marco*.",
+  "*Attraverso* znaczy „na drugą stronę”, *lungo* „wzdłuż”; po obu od razu stoi rzeczownik, z rodzajnikiem, jeśli go ma: *lungo il fiume* (nie *lungo del*, nie *lungo al*), *attraverso il parco*, ale *attraverso Verona*. Czasownik *attraversare* nie bierze przyimka: *attraversiamo la strada*."
+ ],
+ "examples": [
+  {
+   "it": "Sono di Torino.",
+   "pl": "Jestem z Turynu."
+  },
+  {
+   "it": "Il treno viene da Napoli.",
+   "pl": "Pociąg jedzie z Neapolu."
+  },
+  {
+   "it": "Da Roma a Milano ci vogliono tre ore.",
+   "pl": "Z Rzymu do Mediolanu jedzie się trzy godziny."
+  },
+  {
+   "it": "Il treno passa per Firenze.",
+   "pl": "Pociąg jedzie przez Florencję."
+  }
+ ],
+ "contrast": "Polskie „z” to i *di*, i *da*: „jestem z Rzymu” – *sono di Roma*, „wracam z Rzymu” – *torno da Roma*. Polskie „przez” to *per* (po drodze) albo *attraverso* (na drugą stronę), a przy *attraversare* znika. „Ulicą” i „brzegiem” nie mają przyimka, ale włoski go potrzebuje: *per via Dante*, *lungo il lago*.",
+ "induction": null
+}

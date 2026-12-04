@@ -1,0 +1,29 @@
+{
+  "part": "L33",
+  "title": "Czasowniki + di (I)",
+  "rule": [
+    "Po ośmiu wyrażeniach stoi <b>di</b>: *parlare di*, *ricordarsi di*, *dimenticarsi di*, *rendersi conto di*, *accorgersi di*, *occuparsi di*, *fidarsi di*, *si tratta di*.",
+    "Gdy po *di* jest rodzajnik, łączą się w jedno słowo: *di* + *il* → <b>del</b>, *di* + *la* → *della*, *di* + *i* → *dei*.",
+    "Po polsku każde z nich ma inną konstrukcję („o”, „z”, celownik, biernik bez przyimka), więc polski nie podpowie ci *di*."
+  ],
+  "examples": [
+    {
+      "it": "Il direttore parla del nuovo orario.",
+      "pl": "Dyrektor mówi o nowym rozkładzie."
+    },
+    {
+      "it": "Mi occupo io della cena stasera.",
+      "pl": "Dziś wieczorem to ja zajmuję się kolacją."
+    },
+    {
+      "it": "Non ti fidi dei vicini?",
+      "pl": "Nie ufasz sąsiadom?"
+    },
+    {
+      "it": "Ci siamo accorti del cambiamento troppo tardi.",
+      "pl": "Zauważyliśmy zmianę za późno."
+    }
+  ],
+  "contrast": "Po polsku „mówić o”, „zajmować się czymś” (narzędnik), „ufać komuś” (celownik), a „zauważyć coś” nie ma przyimka. Po włosku wszędzie *di*. Granice: przed zdaniem z *che* przyimka nie ma (*mi rendo conto che…*, *mi accorgo che…*); *ricordare* i *dimenticare* bez *si* biorą rzecz bez przyimka (*ricordo il suo nome*); *si tratta di* jest tylko bezosobowe, o filmie powiesz *parla di*; rozmówcę wskazuje *con*, temat *di*.",
+  "induction": null
+}

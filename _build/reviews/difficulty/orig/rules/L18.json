@@ -1,0 +1,29 @@
+{
+  "part": "L18",
+  "title": "Stan, ruch i kierunek w jednym zdaniu",
+  "rule": [
+    "Przed miastem stawiasz <b>a</b> i gdy tam jesteś, i gdy tam jedziesz: *sono a Roma*, *vado a Roma*; przed krajem stawiasz *in*: *vivo in Italia*, *vado in Italia*.",
+    "Skąd wracasz, mówisz *da* (*torno da Roma*), a skąd pochodzisz, mówisz *di* (*di dove sei?*).",
+    "Przy codziennych miejscach uczysz się całych wyrażeń: *a scuola*, *in classe*, *al bar* (z rodzajnikiem), *in biblioteca* (bez rodzajnika)."
+  ],
+  "examples": [
+    {
+      "it": "Sono a Roma, vado a Roma.",
+      "pl": "Jestem w Rzymie, jadę do Rzymu."
+    },
+    {
+      "it": "Arrivo in Italia domani.",
+      "pl": "Przyjeżdżam do Włoch jutro."
+    },
+    {
+      "it": "Di dove sei? / Da dove vieni adesso?",
+      "pl": "Skąd jesteś? / Skąd teraz przychodzisz?"
+    },
+    {
+      "it": "Sono a scuola, in classe.",
+      "pl": "Jestem w szkole, w klasie."
+    }
+  ],
+  "contrast": "Po polsku „jestem w Rzymie” i „jadę do Rzymu” mają różne słowa („w”, „do”). Po włosku stan i ruch mają to samo *a*: *sono a Roma*, *vado a Roma*.",
+  "induction": null
+}

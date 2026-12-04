@@ -1,0 +1,17 @@
+{
+  "part": "L35",
+  "title": "Czasowniki + da, in, su, con",
+  "rule": [
+    "Przyimek uczysz się razem z czasownikiem: *dipendere* i *guarire* biorą *da*, *credere* i *consistere* biorą *in*, *contare* bierze *su*, a *sposarsi*, *litigare* i *essere d'accordo* biorą *con*.",
+    "Z rodzajnikiem *da*, *in* i *su* łączą się w jedno słowo: <b>nella</b>, *dal*, *sui*; *con* zostaje osobno (*con il*).",
+    "Granice: *credere a* mówi o tym, co ktoś opowiada; temat zgody dostaje *su*, a powód kłótni *per*."
+  ],
+  "examples": [
+    {"it": "Il prezzo dipende dalla stagione.", "pl": "Cena zależy od pory roku."},
+    {"it": "Giulia crede nella scienza.", "pl": "Giulia wierzy w naukę."},
+    {"it": "Contiamo sul vostro aiuto.", "pl": "Liczymy na waszą pomoc."},
+    {"it": "I vicini litigano con noi per il rumore.", "pl": "Sąsiedzi kłócą się z nami o hałas."}
+  ],
+  "contrast": "Polski często podpowiada dobry przyimek („zależeć od”, „wierzyć w”, „liczyć na”, „kłócić się z”). Wyjątki: „polegać na” w znaczeniu „na tym polega…” to po włosku *consistere in*, nie *su* (*polegać na kimś* to *contare su*), a „wyzdrowieć z” to *guarire da*, nie *con*. Przy *contare su* przed zaimkiem osobowym dochodzi *di*: *su di te*; zamiast *su* + rzecz możesz powiedzieć *ci conto*. *Sposare qualcuno* nie ma przyimka, ale z *si* mówisz *sposarsi con*.",
+  "induction": null
+}

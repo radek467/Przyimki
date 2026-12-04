@@ -1,0 +1,29 @@
+{
+ "part": "L03",
+ "title": "da",
+ "rule": [
+  "<b>Da</b> stawiasz przed miejscem, z którego ktoś wychodzi albo przyjeżdża (*vengo da Milano*), przed osobą, do której idziesz albo u której jesteś (*vado da Marco*, *da me*), przed czasem, który trwa do dziś (*abito qui da due anni*), i przed okresem życia (*da piccola*).",
+  "Nie stawiasz *da*, gdy pochodzenie wyrażasz z *essere* (*sono di Bari*), gdy dzwonisz albo coś dajesz (*telefono a Giulia*), gdy okres się skończył (*per due anni*), gdy mówisz o jednej chwili (*lunedì scorso*) albo o wieku (*a sei anni*).",
+  "Polskie „z”, „do” i „od” nie wskażą ci *da*: sprawdź czasownik i to, czy czynność jeszcze trwa."
+ ],
+ "examples": [
+  {
+   "it": "Sono di Bari, ma vengo da Roma.",
+   "pl": "Jestem z Bari, ale przyjeżdżam z Rzymu."
+  },
+  {
+   "it": "Stasera vado da Giulia, ma prima telefono a Marco.",
+   "pl": "Dziś wieczorem idę do Giulii, ale najpierw zadzwonię do Marka."
+  },
+  {
+   "it": "Abito qui da due anni, prima ho abitato a Roma per tre anni.",
+   "pl": "Mieszkam tu od dwóch lat, wcześniej mieszkałam w Rzymie przez trzy lata."
+  },
+  {
+   "it": "Da piccola vivevo a Napoli, a sei anni sono venuta a Milano.",
+   "pl": "Jako mała dziewczynka mieszkałam w Neapolu, a w wieku sześciu lat przyjechałam do Mediolanu."
+  }
+ ],
+ "contrast": "Polskie „z Krakowa” to raz *vengo da Cracovia*, raz *sono di Cracovia*. Polskie „do Marka” to *da Marco*, gdy idziesz, ale *a Marco*, gdy dzwonisz albo piszesz. Polskie „od” to *da* tylko wtedy, gdy coś trwa do dziś.",
+ "induction": null
+}

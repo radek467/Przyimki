@@ -1,0 +1,91 @@
+{
+  "part": "L26",
+  "title": "Przyczyna i cel",
+  "rule": [
+    "<b>Per</b> wprowadza przyczynę i cel: *resto a casa per la pioggia*, *sono a Roma per lavoro*, *lo faccio per te*.",
+    "Przy uczuciach i potrzebach ciała stoi <b>di</b>: *piango di gioia*, *muoio di fame*; przy reakcji ciała słychać też *da*: *tremo dal freddo*.",
+    "Po polsku „z radości” i „z zimna” zaczynają się od „z”, a po włosku wybierasz między *di* i *da*; „dla ciebie” to *per te*."
+  ],
+  "examples": [
+    {
+      "it": "Resto a casa per il freddo.",
+      "pl": "Zostaję w domu z powodu zimna."
+    },
+    {
+      "it": "Piange di gioia.",
+      "pl": "Płacze ze szczęścia."
+    },
+    {
+      "it": "Tremo dal freddo.",
+      "pl": "Drżę z zimna."
+    },
+    {
+      "it": "Sono a Roma per lavoro.",
+      "pl": "Jestem w Rzymie służbowo."
+    }
+  ],
+  "contrast": "Po polsku „z powodu deszczu” i „z radości” zaczynają się od „z”, a „dla ciebie” od „dla”. Po włosku jest *per la pioggia*, *di gioia* i *per te*. Polskie „z” przy uczuciach i zimnie to *di* albo *da*, nie *con* („razem z”).",
+  "induction": {
+    "examples": [
+      {
+        "it": "Resto a casa per la pioggia.",
+        "pl": "Zostaję w domu z powodu deszczu."
+      },
+      {
+        "it": "Il treno è in ritardo per lo sciopero.",
+        "pl": "Pociąg ma opóźnienie z powodu strajku."
+      },
+      {
+        "it": "Piange di gioia.",
+        "pl": "Płacze ze szczęścia."
+      },
+      {
+        "it": "Muoio di fame.",
+        "pl": "Umieram z głodu."
+      },
+      {
+        "it": "Tremo dal freddo.",
+        "pl": "Drżę z zimna."
+      },
+      {
+        "it": "Sono a Roma per lavoro.",
+        "pl": "Jestem w Rzymie służbowo."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Zgadnij na podstawie przykładów: jak powiesz „nie wychodzę z powodu śniegu”?",
+        "options": [
+          "Non esco per la neve.",
+          "Non esco di la neve.",
+          "Non esco da la neve."
+        ],
+        "answer": "Non esco per la neve."
+      },
+      {
+        "q": "Który przyimek stoi przed uczuciem lub głodem, jak w *piange ___ gioia*?",
+        "options": [
+          "per",
+          "di",
+          "con"
+        ],
+        "answer": "di"
+      },
+      {
+        "q": "Zgadnij: jak powiesz „jestem w Mediolanie służbowo”?",
+        "options": [
+          "Sono a Milano in lavoro.",
+          "Sono a Milano per lavoro.",
+          "Sono a Milano da lavoro."
+        ],
+        "answer": "Sono a Milano per lavoro."
+      }
+    ],
+    "rule_options": [
+      "*Per* wprowadza przyczynę i cel; przy uczuciach i potrzebach ciała stoi *di*, a przy reakcji ciała może stać też *da*.",
+      "Każdą przyczynę wprowadza *con*, tak jak polskie „z”, a cel wprowadza *a*.",
+      "*Di* wprowadza zawsze cel, a *per* tylko uczucia."
+    ],
+    "answer": "*Per* wprowadza przyczynę i cel; przy uczuciach i potrzebach ciała stoi *di*, a przy reakcji ciała może stać też *da*."
+  }
+}

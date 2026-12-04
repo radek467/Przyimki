@@ -1,0 +1,4331 @@
+{
+ "course": "Przyimki włoskie, od zera do B1",
+ "partners": {
+  "sopra": "sotto",
+  "sotto": "sopra",
+  "davanti a": "dietro",
+  "dietro": "davanti a",
+  "vicino a": "lontano da",
+  "lontano da": "vicino a",
+  "dentro": "fuori",
+  "fuori": "dentro",
+  "in cima a": "in fondo a",
+  "in fondo a": "in cima a",
+  "a destra di": "a sinistra di",
+  "a sinistra di": "a destra di",
+  "prima di": "dopo",
+  "dopo": "prima di",
+  "invece di": "al posto di",
+  "al posto di": "invece di"
+ },
+ "parts": [
+  {
+   "id": "L01",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "Czym jest przyimek + di",
+   "kind": "rule",
+   "level": "A1",
+   "flags": [
+    "ind"
+   ],
+   "needs": [],
+   "cases": [
+    {
+     "case_id": "di.poss",
+     "label": "di: posiadanie i należenie",
+     "example": "la macchina di Luca",
+     "csets": [
+      "DI-SPEC"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DI"
+     ]
+    },
+    {
+     "case_id": "di.spec",
+     "label": "di: określenie (rzeczownik + di + rzeczownik)",
+     "example": "la porta di casa",
+     "csets": [
+      "DI-SPEC"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DI"
+     ]
+    },
+    {
+     "case_id": "di.pron",
+     "label": "di + zaimek: o kim jest zdjęcie, opowieść (una foto di lui)",
+     "example": "una foto di lui",
+     "csets": [
+      "DI-SPEC"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DI"
+     ]
+    },
+    {
+     "case_id": "di.org",
+     "label": "essere di + miasto (skąd jestem)",
+     "example": "Sono di Cracovia.",
+     "csets": [
+      "ORIGIN"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-DI"
+     ]
+    },
+    {
+     "case_id": "di.q",
+     "label": "Di dove sei? (pytanie o pochodzenie)",
+     "example": "Di dove è Marta?",
+     "csets": [
+      "ORIGIN"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-DI"
+     ]
+    },
+    {
+     "case_id": "di.mat",
+     "label": "di + materiał",
+     "example": "una borsa di pelle",
+     "csets": [
+      "MAT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DI"
+     ]
+    },
+    {
+     "case_id": "di.cont",
+     "label": "di + zawartość i ilość",
+     "example": "un bicchiere d'acqua",
+     "csets": [
+      "CONT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DI"
+     ]
+    },
+    {
+     "case_id": "di.elis",
+     "label": "elizja: d' przed samogłoską",
+     "example": "un po' d'acqua",
+     "csets": [
+      "EUPH"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-DI"
+     ]
+    },
+    {
+     "case_id": "q.di.chi",
+     "label": "pytanie: Di chi è? (czyje to jest?)",
+     "example": "Di chi è questa borsa?",
+     "csets": [
+      "Q-PREP",
+      "DI-SPEC"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DI",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L02",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "a",
+   "kind": "rule",
+   "level": "A1",
+   "flags": [
+    "si"
+   ],
+   "needs": [
+    "L01"
+   ],
+   "cases": [
+    {
+     "case_id": "a.city",
+     "label": "a + miasto (kierunek)",
+     "example": "Vado a Roma.",
+     "csets": [
+      "PLACE-GEO",
+      "DIR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-A"
+     ]
+    },
+    {
+     "case_id": "a.stay",
+     "label": "a + miasto (stan: gdzie jestem)",
+     "example": "Abito a Torino.",
+     "csets": [
+      "PLACE-GEO"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-A"
+     ]
+    },
+    {
+     "case_id": "a.fixed",
+     "label": "a casa, a scuola, a letto",
+     "example": "Sono a casa.",
+     "csets": [
+      "HOME-PLACE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-A"
+     ]
+    },
+    {
+     "case_id": "a.io",
+     "label": "a + osoba (dopełnienie dalsze)",
+     "example": "Scrivo a Marta.",
+     "csets": [
+      "INDIRECT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-A"
+     ]
+    },
+    {
+     "case_id": "a.hour",
+     "label": "a + godzina",
+     "example": "Mi alzo alle sette.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-A"
+     ]
+    },
+    {
+     "case_id": "a.age",
+     "label": "a + wiek",
+     "example": "a vent'anni",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-A"
+     ]
+    },
+    {
+     "case_id": "a.ed",
+     "label": "ad przed a- (ad Alberto); a Alberto też poprawne",
+     "example": "ad Alberto",
+     "csets": [
+      "EUPH"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-A"
+     ]
+    },
+    {
+     "case_id": "a.meal",
+     "label": "a colazione, a pranzo, a cena",
+     "example": "a pranzo",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-A"
+     ]
+    },
+    {
+     "case_id": "q.a",
+     "label": "pytania: A che ora? A chi?",
+     "example": "A che ora parte il treno? / A chi scrivi?",
+     "csets": [
+      "Q-PREP",
+      "TIME-PT",
+      "INDIRECT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-A",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L03",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "da",
+   "kind": "rule",
+   "level": "A1",
+   "flags": [
+    "si"
+   ],
+   "needs": [
+    "L01"
+   ],
+   "cases": [
+    {
+     "case_id": "da.org",
+     "label": "venire da (pochodzenie)",
+     "example": "Vengo da Milano.",
+     "csets": [
+      "ORIGIN"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.pers",
+     "label": "da + osoba (gdzie / dokąd: u kogoś)",
+     "example": "Vado da Marco.",
+     "csets": [
+      "PERSON"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.pers.pron",
+     "label": "da me, da te, da noi",
+     "example": "Vieni da me?",
+     "csets": [
+      "PERSON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.since.dur",
+     "label": "da + czas trwania (od dwóch lat)",
+     "example": "Abito qui da due anni.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.since.date",
+     "label": "da + punkt początku (od poniedziałku)",
+     "example": "Lavoro qui da lunedì scorso.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.adv",
+     "label": "da qui, da lì, da dove",
+     "example": "Da dove vieni?",
+     "csets": [
+      "ADV-LOC",
+      "ORIGIN"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.quando",
+     "label": "da quando? (od kiedy)",
+     "example": "Da quando studi italiano?",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.bambino",
+     "label": "da bambino, da piccolo",
+     "example": "Da piccola vivevo a Roma.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "q.da",
+     "label": "pytania: Da dove? Da quanto tempo?",
+     "example": "Da quanto tempo abiti qui?",
+     "csets": [
+      "Q-PREP",
+      "TIME-DUR",
+      "ORIGIN"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L04",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "in",
+   "kind": "rule",
+   "level": "A1",
+   "flags": [],
+   "needs": [
+    "L01"
+   ],
+   "cases": [
+    {
+     "case_id": "in.country",
+     "label": "in + kraj",
+     "example": "Vivo in Italia.",
+     "csets": [
+      "PLACE-GEO"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-IN"
+     ]
+    },
+    {
+     "case_id": "in.region",
+     "label": "in + region",
+     "example": "Vado in Toscana.",
+     "csets": [
+      "PLACE-GEO"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-IN"
+     ]
+    },
+    {
+     "case_id": "in.room",
+     "label": "in + pomieszczenie (in cucina)",
+     "example": "È in cucina.",
+     "csets": [
+      "PLACE-INSIDE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-IN"
+     ]
+    },
+    {
+     "case_id": "in.vehicle",
+     "label": "in treno, in macchina, in bici",
+     "example": "Viaggio in treno.",
+     "csets": [
+      "VEHICLE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-IN"
+     ]
+    },
+    {
+     "case_id": "in.month",
+     "label": "in + miesiąc (in maggio, też a maggio)",
+     "example": "Parto in maggio. / Parto a maggio.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-IN"
+     ]
+    },
+    {
+     "case_id": "in.season",
+     "label": "in + pora roku",
+     "example": "in estate",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-IN"
+     ]
+    },
+    {
+     "case_id": "in.within",
+     "label": "in + czas wykonania (w dwie godziny)",
+     "example": "Finisco in due ore.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-IN"
+     ]
+    },
+    {
+     "case_id": "in.lang",
+     "label": "in + język",
+     "example": "Scrivo in italiano.",
+     "csets": [
+      "LANG"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-IN"
+     ]
+    },
+    {
+     "case_id": "q.in",
+     "label": "pytania: In che anno? In quale città?",
+     "example": "In che anno sei nato?",
+     "csets": [
+      "Q-PREP",
+      "TIME-PT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-IN",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L05",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "con",
+   "kind": "rule",
+   "level": "A1",
+   "flags": [],
+   "needs": [
+    "L01"
+   ],
+   "cases": [
+    {
+     "case_id": "con.comp",
+     "label": "con + osoba (towarzystwo)",
+     "example": "Esco con Marta.",
+     "csets": [
+      "COMP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CON"
+     ]
+    },
+    {
+     "case_id": "con.pron",
+     "label": "con me, con te, con lui",
+     "example": "Vieni con me?",
+     "csets": [
+      "COMP"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CON"
+     ]
+    },
+    {
+     "case_id": "con.instr",
+     "label": "con + narzędzie",
+     "example": "Scrivo con la penna.",
+     "csets": [
+      "INSTR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CON"
+     ]
+    },
+    {
+     "case_id": "con.manner",
+     "label": "con + sposób (con calma)",
+     "example": "con piacere",
+     "csets": [
+      "MANNER"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CON"
+     ]
+    },
+    {
+     "case_id": "con.food",
+     "label": "con + składnik (pasta con il pesto)",
+     "example": "la pasta con il pesto",
+     "csets": [
+      "FOOD"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CON"
+     ]
+    },
+    {
+     "case_id": "con.circ",
+     "label": "con + okoliczność (con questo caldo)",
+     "example": "Con questo caldo non esco.",
+     "csets": [
+      "CAUSE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CON"
+     ]
+    },
+    {
+     "case_id": "con.quant",
+     "label": "con + kwota lub środek (con dieci euro)",
+     "example": "Con dieci euro compro il pane.",
+     "csets": [
+      "INSTR"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CON"
+     ]
+    },
+    {
+     "case_id": "con.help",
+     "label": "con + pomoc (con l'aiuto di)",
+     "example": "con l'aiuto di un amico",
+     "csets": [
+      "INSTR"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CON"
+     ]
+    },
+    {
+     "case_id": "q.con",
+     "label": "pytania: Con chi? Con che cosa?",
+     "example": "Con chi vai al cinema?",
+     "csets": [
+      "Q-PREP",
+      "COMP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CON",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L06",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "su",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [],
+   "needs": [
+    "L01"
+   ],
+   "cases": [
+    {
+     "case_id": "su.surface",
+     "label": "su + powierzchnia (sul tavolo)",
+     "example": "Il libro è sul tavolo.",
+     "csets": [
+      "ON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-SU"
+     ]
+    },
+    {
+     "case_id": "su.topic",
+     "label": "su + temat (un libro su Verdi)",
+     "example": "un film sulla guerra",
+     "csets": [
+      "TOPIC"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-SU"
+     ]
+    },
+    {
+     "case_id": "su.media",
+     "label": "su internet, su Instagram, sul giornale",
+     "example": "L'ho letto su internet.",
+     "csets": [
+      "MEDIA",
+      "ON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-SU"
+     ]
+    },
+    {
+     "case_id": "su.ratio",
+     "label": "su + ułamek (tre su cinque)",
+     "example": "Tre su cinque sono d'accordo.",
+     "csets": [
+      "QUANT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-SU"
+     ]
+    },
+    {
+     "case_id": "su.place",
+     "label": "su + miejsce (sul balcone, sulla spiaggia)",
+     "example": "Siamo sulla spiaggia.",
+     "csets": [
+      "ON",
+      "PLACE-INSIDE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-SU"
+     ]
+    },
+    {
+     "case_id": "su.road",
+     "label": "su + droga lub planeta jako powierzchnia (sulla strada, sulla Terra)",
+     "example": "C'è ghiaccio sulla strada.",
+     "csets": [
+      "ON"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-SU"
+     ]
+    },
+    {
+     "case_id": "su.vehicle",
+     "label": "su + pojazd (sull'autobus)",
+     "example": "Sono sull'autobus.",
+     "csets": [
+      "VEHICLE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-SU"
+     ]
+    },
+    {
+     "case_id": "q.su",
+     "label": "pytanie: Su che cosa? (o czym jest książka?)",
+     "example": "Su quale argomento scrivi la tesi?",
+     "csets": [
+      "Q-PREP",
+      "TOPIC"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-SU",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L07",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "per",
+   "kind": "rule",
+   "level": "A1",
+   "flags": [],
+   "needs": [
+    "L01"
+   ],
+   "cases": [
+    {
+     "case_id": "per.dest",
+     "label": "per + kierunek (un treno per Roma)",
+     "example": "Parto per Milano.",
+     "csets": [
+      "DIR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PER"
+     ]
+    },
+    {
+     "case_id": "per.rec",
+     "label": "per + odbiorca (un regalo per te)",
+     "example": "un regalo per te",
+     "csets": [
+      "INDIRECT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PER"
+     ]
+    },
+    {
+     "case_id": "per.dur",
+     "label": "per + czas trwania (per tre ore)",
+     "example": "Studio per tre ore.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PER"
+     ]
+    },
+    {
+     "case_id": "per.thank",
+     "label": "grazie per…",
+     "example": "Grazie per l'aiuto.",
+     "csets": [
+      "CAUSE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PER"
+     ]
+    },
+    {
+     "case_id": "per.opin",
+     "label": "per me, per te (moim zdaniem)",
+     "example": "Per me ha ragione Marco.",
+     "csets": [
+      "OPINION"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PER"
+     ]
+    },
+    {
+     "case_id": "per.chan",
+     "label": "per telefono, per email, per posta",
+     "example": "Ti scrivo per email.",
+     "csets": [
+      "MEANS"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PER"
+     ]
+    },
+    {
+     "case_id": "per.cent",
+     "label": "per cento",
+     "example": "dieci per cento",
+     "csets": [
+      "QUANT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PER"
+     ]
+    },
+    {
+     "case_id": "q.per",
+     "label": "pytania: Per chi? Per quanto tempo?",
+     "example": "Per quanto tempo resti a Roma?",
+     "csets": [
+      "Q-PREP",
+      "TIME-DUR",
+      "INDIRECT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PER",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L08",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "tra / fra",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "si",
+    "W"
+   ],
+   "needs": [
+    "L01"
+   ],
+   "cases": [
+    {
+     "case_id": "tra.pos",
+     "label": "tra/fra + położenie",
+     "example": "tra le due case",
+     "csets": [
+      "BETWEEN"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TRA"
+     ]
+    },
+    {
+     "case_id": "tra.fut",
+     "label": "fra due giorni (za dwa dni)",
+     "example": "Parto fra due giorni.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-TRA"
+     ]
+    },
+    {
+     "case_id": "tra.group",
+     "label": "fra amici, tra noi",
+     "example": "Resta fra noi.",
+     "csets": [
+      "BETWEEN"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TRA"
+     ]
+    },
+    {
+     "case_id": "tra.range",
+     "label": "tra le otto e le nove",
+     "example": "Vengo tra le otto e le nove.",
+     "csets": [
+      "BETWEEN",
+      "RANGE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TRA"
+     ]
+    },
+    {
+     "case_id": "tra.pron",
+     "label": "tra me e te",
+     "example": "Tra me e te c'è un accordo.",
+     "csets": [
+      "BETWEEN"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TRA"
+     ]
+    },
+    {
+     "case_id": "tra.choice",
+     "label": "tra czy fra? (to samo, dbaj o brzmienie)",
+     "example": "fra tre anni / tra fratelli",
+     "csets": [
+      "BETWEEN"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TRA"
+     ]
+    },
+    {
+     "case_id": "q.fra",
+     "label": "pytanie: Fra quanto? (za ile?)",
+     "example": "Fra quanto arriva l'autobus?",
+     "csets": [
+      "Q-PREP",
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TRA",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L09",
+   "module": "M1",
+   "module_title": "Podstawy: znaczenia prostych przyimków",
+   "title": "Powtórka M1: dziewięć przyimków razem",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "CP"
+   ],
+   "needs": [
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08"
+   ],
+   "cases": [],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L10",
+   "module": "M2",
+   "module_title": "Przyimki zlane z rodzajnikiem",
+   "title": "a i di zlane z rodzajnikiem",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "ind"
+   ],
+   "needs": [
+    "L09"
+   ],
+   "cases": [
+    {
+     "case_id": "art.choice",
+     "label": "wybór rodzajnika (il, lo, l', la, i, gli, le)",
+     "example": "lo zaino, l'amico, gli studenti",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "a.art.sg.m",
+     "label": "a + il, lo, l' → al, allo, all'",
+     "example": "Vado al mare.",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "a.art.sg.f",
+     "label": "a + la, l' → alla, all'",
+     "example": "Vado alla stazione.",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "a.art.pl",
+     "label": "a + i, gli, le → ai, agli, alle",
+     "example": "Telefono agli amici.",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "di.art.sg.m",
+     "label": "di + il, lo, l' → del, dello, dell'",
+     "example": "il libro del professore",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "di.art.sg.f",
+     "label": "di + la, l' → della, dell'",
+     "example": "la casa della nonna",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "di.art.pl",
+     "label": "di + i, gli, le → dei, degli, delle",
+     "example": "i figli dei vicini",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L11",
+   "module": "M2",
+   "module_title": "Przyimki zlane z rodzajnikiem",
+   "title": "da i in zlane z rodzajnikiem",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "ind"
+   ],
+   "needs": [
+    "L10"
+   ],
+   "cases": [
+    {
+     "case_id": "da.art.sg.m",
+     "label": "da + il, lo, l' → dal, dallo, dall'",
+     "example": "Torno dal lavoro.",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "da.art.sg.f",
+     "label": "da + la, l' → dalla, dall'",
+     "example": "Vengo dalla Polonia.",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "da.art.pl",
+     "label": "da + i, gli, le → dai, dagli, dalle",
+     "example": "Vado dai nonni.",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "in.art.sg.m",
+     "label": "in + il, lo, l' → nel, nello, nell'",
+     "example": "nel giardino",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "in.art.sg.f",
+     "label": "in + la, l' → nella, nell'",
+     "example": "nella borsa",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "in.art.pl",
+     "label": "in + i, gli, le → nei, negli, nelle",
+     "example": "negli Stati Uniti",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "in.art.year",
+     "label": "nel 2024, nel mese di maggio",
+     "example": "Sono nato nel 1990.",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L12",
+   "module": "M2",
+   "module_title": "Przyimki zlane z rodzajnikiem",
+   "title": "su, con i tabela zbiorcza",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [],
+   "needs": [
+    "L11"
+   ],
+   "cases": [
+    {
+     "case_id": "su.art.sg.m",
+     "label": "su + il, lo, l' → sul, sullo, sull'",
+     "example": "sul tavolo",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "su.art.sg.f",
+     "label": "su + la, l' → sulla, sull'",
+     "example": "sulla sedia",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "su.art.pl",
+     "label": "su + i, gli, le → sui, sugli, sulle",
+     "example": "sugli scaffali",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "con.art",
+     "label": "con il / col, con i / coi (obie formy są częste)",
+     "example": "con il cane",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "art.mix",
+     "label": "tabela zbiorcza: 5 przyimków × rodzajniki",
+     "example": "dal medico / nel cassetto / sul treno",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    },
+    {
+     "case_id": "art.mix.contrast",
+     "label": "del / dal / nel: który przyimek tu?",
+     "example": "le chiavi della macchina / scendo dalla macchina / nella macchina",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L13",
+   "module": "M2",
+   "module_title": "Przyimki zlane z rodzajnikiem",
+   "title": "Kiedy rodzajnik znika, a kiedy jest",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L12"
+   ],
+   "cases": [
+    {
+     "case_id": "art.place.nopart",
+     "label": "bez rodzajnika: in Italia, in casa, a scuola",
+     "example": "Vivo in Italia.",
+     "csets": [
+      "ART-USE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART-USE"
+     ]
+    },
+    {
+     "case_id": "art.place.part",
+     "label": "z rodzajnikiem: negli Stati Uniti, nella Roma antica",
+     "example": "Vado negli Stati Uniti.",
+     "csets": [
+      "ART-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART-USE"
+     ]
+    },
+    {
+     "case_id": "art.poss",
+     "label": "a mia madre / alla mia amica",
+     "example": "Scrivo a mia madre.",
+     "csets": [
+      "ART-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-ART-USE"
+     ]
+    },
+    {
+     "case_id": "art.partitive",
+     "label": "del pane, dello zucchero, degli amici",
+     "example": "Vorrei del pane.",
+     "csets": [
+      "ART-USE",
+      "PART"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART-USE"
+     ]
+    },
+    {
+     "case_id": "art.lang",
+     "label": "in italiano / nell'italiano di Roma",
+     "example": "Parlo in italiano.",
+     "csets": [
+      "ART-USE",
+      "LANG"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART-USE"
+     ]
+    },
+    {
+     "case_id": "art.person",
+     "label": "da Marco / dal medico",
+     "example": "Vado da Marco, dal dentista.",
+     "csets": [
+      "ART-USE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART-USE"
+     ]
+    },
+    {
+     "case_id": "art.date",
+     "label": "il 5 maggio, dal 5 al 10",
+     "example": "Parto il 5 maggio.",
+     "csets": [
+      "ART-USE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-ART-USE"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L14",
+   "module": "M3",
+   "module_title": "Miejsce i kierunek",
+   "title": "Miasta, kraje, regiony i wyspy",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "ind"
+   ],
+   "needs": [
+    "L13"
+   ],
+   "cases": [
+    {
+     "case_id": "geo.city.country",
+     "label": "a + miasto, in + kraj",
+     "example": "Vivo a Napoli, in Italia.",
+     "csets": [
+      "PLACE-GEO",
+      "GEO-ISLAND"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "geo.region",
+     "label": "in + region; na północy → nel Nord / al Nord",
+     "example": "in Toscana, nel Nord",
+     "csets": [
+      "PLACE-GEO"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "geo.continent",
+     "label": "in + kontynent",
+     "example": "in Europa",
+     "csets": [
+      "PLACE-GEO"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "geo.plural",
+     "label": "kraje w liczbie mnogiej (negli Stati Uniti)",
+     "example": "Vado nelle Filippine.",
+     "csets": [
+      "PLACE-GEO",
+      "ART-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "geo.island.small",
+     "label": "a + wiele wysp, zwłaszcza małych (a Capri, a Cuba): tendencja, nie reguła",
+     "example": "Vado a Capri.",
+     "csets": [
+      "GEO-ISLAND"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "geo.island.big",
+     "label": "in + duża wyspa (in Sicilia)",
+     "example": "Vivo in Sardegna.",
+     "csets": [
+      "GEO-ISLAND"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "geo.modified",
+     "label": "miasto z określeniem (nella Roma antica)",
+     "example": "nella Parigi del 1900",
+     "csets": [
+      "PLACE-GEO",
+      "ART-USE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "geo.origin",
+     "label": "vengo da + kraj",
+     "example": "Vengo dalla Germania.",
+     "csets": [
+      "ORIGIN"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.sopra"
+  },
+  {
+   "id": "L15",
+   "module": "M3",
+   "module_title": "Miejsce i kierunek",
+   "title": "Typowe miejsca: a casa, in ufficio, al bar",
+   "kind": "mixed",
+   "level": "A2",
+   "flags": [],
+   "needs": [
+    "L14"
+   ],
+   "cases": [
+    {
+     "case_id": "place.a.pattern",
+     "label": "a casa, a scuola, a lezione, a letto",
+     "example": "Sono a scuola.",
+     "csets": [
+      "HOME-PLACE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PLACE"
+     ]
+    },
+    {
+     "case_id": "place.in.pattern",
+     "label": "in ufficio, in banca, in campagna",
+     "example": "Lavoro in banca.",
+     "csets": [
+      "PLACE-INSIDE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PLACE"
+     ]
+    },
+    {
+     "case_id": "place.art.pattern",
+     "label": "al bar, al cinema, alla stazione",
+     "example": "Sono al bar.",
+     "csets": [
+      "PLACE-ART"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PLACE"
+     ]
+    },
+    {
+     "case_id": "place.street",
+     "label": "ulica i plac: in via Roma, in piazza",
+     "example": "Abito in via Garibaldi, vicino a piazza Duomo.",
+     "csets": [
+      "PLACE-INSIDE",
+      "ON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PLACE"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.davanti.a"
+  },
+  {
+   "id": "L16",
+   "module": "M3",
+   "module_title": "Miejsce i kierunek",
+   "title": "da + osoba, sklep, firma",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "si"
+   ],
+   "needs": [
+    "L14"
+   ],
+   "cases": [
+    {
+     "case_id": "da.pers.name",
+     "label": "da + imię (da Marco)",
+     "example": "Vado da Marco.",
+     "csets": [
+      "PERSON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.pers.prof",
+     "label": "dal medico, dalla dentista",
+     "example": "Vado dal medico.",
+     "csets": [
+      "PERSON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.pers.shop",
+     "label": "dal panettiere, dal parrucchiere",
+     "example": "Compro il pane dal panettiere.",
+     "csets": [
+      "PERSON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.pers.family",
+     "label": "dai nonni, dai miei genitori",
+     "example": "Sto dai miei genitori.",
+     "csets": [
+      "PERSON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.pers.at",
+     "label": "sto da Marco (jestem u Marka)",
+     "example": "Questa sera sto da Marco.",
+     "csets": [
+      "PERSON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.vs.a",
+     "label": "da Marco / a casa di Marco",
+     "example": "Vado da Marco / a casa di Marco.",
+     "csets": [
+      "PERSON",
+      "DIR"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.pers.come",
+     "label": "venire da + osoba (przyjdę do ciebie)",
+     "example": "Vengo da te alle otto.",
+     "csets": [
+      "PERSON"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.vicino.a"
+  },
+  {
+   "id": "L17",
+   "module": "M3",
+   "module_title": "Miejsce i kierunek",
+   "title": "Pochodzenie i droga",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "si"
+   ],
+   "needs": [
+    "L16"
+   ],
+   "cases": [
+    {
+     "case_id": "di.vs.da.org",
+     "label": "sono di Roma / vengo da Roma",
+     "example": "Sono di Roma, vengo da Roma.",
+     "csets": [
+      "ORIGIN"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-DI",
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "da.a.range",
+     "label": "da Roma a Milano",
+     "example": "Da Roma a Milano ci vogliono tre ore.",
+     "csets": [
+      "RANGE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "per.pass",
+     "label": "passare per Firenze, per la strada",
+     "example": "Il treno passa per Firenze.",
+     "csets": [
+      "PATH"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PER"
+     ]
+    },
+    {
+     "case_id": "attraverso",
+     "label": "attraverso il parco",
+     "example": "Passo attraverso il parco.",
+     "csets": [
+      "PATH"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PATH"
+     ]
+    },
+    {
+     "case_id": "lungo",
+     "label": "lungo il fiume",
+     "example": "Cammino lungo il fiume.",
+     "csets": [
+      "PATH"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PATH"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.dentro"
+  },
+  {
+   "id": "L18",
+   "module": "M3",
+   "module_title": "Miejsce i kierunek",
+   "title": "Stan, ruch i kierunek w jednym zdaniu",
+   "kind": "mixed",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L17",
+    "L15"
+   ],
+   "cases": [
+    {
+     "case_id": "place.a.in.contrast",
+     "label": "a scuola / in classe, al bar / in biblioteca",
+     "example": "Sono a scuola, in classe.",
+     "csets": [
+      "HOME-PLACE",
+      "PLACE-INSIDE",
+      "PLACE-ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PLACE"
+     ]
+    },
+    {
+     "case_id": "motion.state",
+     "label": "essere a / in oraz andare a / in",
+     "example": "Sono a Roma, vado a Roma.",
+     "csets": [
+      "PLACE-GEO",
+      "DIR",
+      "STATE-MOTION"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "arrivare.ain",
+     "label": "arrivare a Roma, arrivare in Italia",
+     "example": "Arrivo a Roma domani.",
+     "csets": [
+      "DIR",
+      "PLACE-GEO"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-GEO"
+     ]
+    },
+    {
+     "case_id": "q.place.mix",
+     "label": "Dove? Di dove? Da dove? (gdzie, skąd jesteś, skąd przychodzisz)",
+     "example": "Di dove sei? / Da dove vieni adesso?",
+     "csets": [
+      "Q-PREP",
+      "ORIGIN",
+      "STATE-MOTION"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-GEO",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.in.cima.a"
+  },
+  {
+   "id": "L19",
+   "module": "M3",
+   "module_title": "Miejsce i kierunek",
+   "title": "Powtórka M3",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L18"
+   ],
+   "cases": [],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L20",
+   "module": "M4",
+   "module_title": "Czas",
+   "title": "Punkt w czasie",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [
+    "ind"
+   ],
+   "needs": [
+    "L13"
+   ],
+   "cases": [
+    {
+     "case_id": "a.pass.time",
+     "label": "a Natale, a Pasqua, a mezzanotte",
+     "example": "A Natale vado dai nonni.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "in.year",
+     "label": "nel 2024, nel Novecento",
+     "example": "Sono nato nel 1990.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "di.parts",
+     "label": "di mattina, di sera, di notte (zwyczajowo)",
+     "example": "Di sera studio.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "in.part",
+     "label": "nel pomeriggio (dziś) / il pomeriggio, di pomeriggio (zwykle)",
+     "example": "Nel pomeriggio ho una lezione.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "a.hour.rev",
+     "label": "alle otto, a mezzogiorno",
+     "example": "Alle otto parto.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "art.date.time",
+     "label": "il 5 maggio, nel mese di maggio",
+     "example": "Il 5 maggio parto.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "in.season.rev",
+     "label": "in primavera, in estate",
+     "example": "In estate vado al mare.",
+     "csets": [
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "day.noprep",
+     "label": "dni tygodnia bez przyimka: lunedì (w ten poniedziałek) / il lunedì (w poniedziałki)",
+     "example": "Lunedì vado dal dentista. / Il lunedì lavoro a casa.",
+     "csets": [
+      "TIME-PT",
+      "PL-W"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.prima.di"
+  },
+  {
+   "id": "L21",
+   "module": "M4",
+   "module_title": "Czas",
+   "title": "Trwanie, początek, termin",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "ind",
+    "si"
+   ],
+   "needs": [
+    "L20"
+   ],
+   "cases": [
+    {
+     "case_id": "da.dur.rev",
+     "label": "da due anni",
+     "example": "Studio italiano da due anni.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "per.dur.rev",
+     "label": "per due anni",
+     "example": "Ho vissuto a Roma per due anni.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "in.dur.rev",
+     "label": "in due ore (w ciągu)",
+     "example": "Finisco in due ore.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "fra.fut.rev",
+     "label": "fra due ore (za dwie godziny)",
+     "example": "Arrivo fra due ore.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "fa.ago",
+     "label": "due anni fa (temu)",
+     "example": "Sono arrivato due anni fa.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "per.plan",
+     "label": "per + planowany czas (prenotare per due notti)",
+     "example": "Ho prenotato per due notti.",
+     "csets": [
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "q.time.mix",
+     "label": "Da quanto tempo? Per quanto tempo? Fra quanto? Quanto tempo fa?",
+     "example": "Da quanto tempo lavori qui?",
+     "csets": [
+      "Q-PREP",
+      "TIME-DUR"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME",
+      "R-Q"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L22",
+   "module": "M4",
+   "module_title": "Czas",
+   "title": "Od … do …",
+   "kind": "rule",
+   "level": "A2",
+   "flags": [],
+   "needs": [
+    "L21"
+   ],
+   "cases": [
+    {
+     "case_id": "dalle.alle",
+     "label": "dalle nove alle cinque",
+     "example": "Lavoro dalle nove alle cinque.",
+     "csets": [
+      "RANGE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "dal.al",
+     "label": "dal lunedì al venerdì, dal 1° al 10 agosto",
+     "example": "Apre dal lunedì al venerdì.",
+     "csets": [
+      "RANGE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "da.ora.a",
+     "label": "a + godzina vs da + godzina",
+     "example": "Parto alle otto / Lavoro dalle otto.",
+     "csets": [
+      "RANGE",
+      "TIME-PT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "tra.e",
+     "label": "tra le nove e le dieci",
+     "example": "Vengo tra le nove e le dieci.",
+     "csets": [
+      "RANGE",
+      "BETWEEN"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "merge.time",
+     "label": "alle / delle / dalle w wyrażeniach czasu",
+     "example": "dalle sette alle otto",
+     "csets": [
+      "ART"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.dopo"
+  },
+  {
+   "id": "L23",
+   "module": "M4",
+   "module_title": "Czas",
+   "title": "Powtórka M4 i polskie za, od, do, przez, w",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L22"
+   ],
+   "cases": [
+    {
+     "case_id": "pl.za",
+     "label": "polskie za: za dwa dni, za tydzień",
+     "example": "za dwa dni = fra due giorni",
+     "csets": [
+      "PL-ZA"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "pl.od",
+     "label": "polskie od: od poniedziałku, od dwóch lat",
+     "example": "od dwóch lat = da due anni",
+     "csets": [
+      "PL-OD"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "pl.do",
+     "label": "polskie do: do piątku, do ósmej",
+     "example": "do piątku = fino a venerdì",
+     "csets": [
+      "PL-DO"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "pl.przez",
+     "label": "polskie przez: przez dwa lata",
+     "example": "przez dwa lata = per due anni",
+     "csets": [
+      "PL-PRZEZ"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    },
+    {
+     "case_id": "pl.w",
+     "label": "polskie w: w poniedziałek, w maju",
+     "example": "w maju = in maggio / a maggio; w poniedziałek = lunedì",
+     "csets": [
+      "PL-W"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-TIME"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L24",
+   "module": "M5",
+   "module_title": "Inne znaczenia",
+   "title": "Sposób i środek",
+   "kind": "mixed",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L23"
+   ],
+   "cases": [
+    {
+     "case_id": "manner.a.piedi",
+     "label": "a piedi, a cavallo",
+     "example": "Vado al lavoro a piedi.",
+     "csets": [
+      "VEHICLE",
+      "MANNER"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MEANS"
+     ]
+    },
+    {
+     "case_id": "manner.in.mezzo",
+     "label": "in treno, in aereo, in bici",
+     "example": "Viaggio in aereo.",
+     "csets": [
+      "VEHICLE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-MEANS"
+     ]
+    },
+    {
+     "case_id": "manner.a.mano",
+     "label": "a mano, a macchina (o sposobie wykonania)",
+     "example": "Lavo i piatti a mano.",
+     "csets": [
+      "MANNER"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MEANS"
+     ]
+    },
+    {
+     "case_id": "manner.a.voce",
+     "label": "a voce alta, a voce bassa",
+     "example": "Parla a voce bassa.",
+     "csets": [
+      "MANNER"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MEANS"
+     ]
+    },
+    {
+     "case_id": "manner.in.fretta",
+     "label": "in fretta, in silenzio, in pace",
+     "example": "Mangio in fretta.",
+     "csets": [
+      "MANNER"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MEANS"
+     ]
+    },
+    {
+     "case_id": "manner.di.corsa",
+     "label": "di corsa, di nascosto",
+     "example": "Esco di corsa.",
+     "csets": [
+      "MANNER"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MEANS"
+     ]
+    },
+    {
+     "case_id": "manner.con.calma",
+     "label": "con calma, con attenzione, con piacere",
+     "example": "Rispondo con calma.",
+     "csets": [
+      "MANNER"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MEANS"
+     ]
+    },
+    {
+     "case_id": "manner.per",
+     "label": "per telefono, per posta (kanał)",
+     "example": "Ti chiamo per telefono.",
+     "csets": [
+      "MEANS"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-MEANS"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.durante"
+  },
+  {
+   "id": "L25",
+   "module": "M5",
+   "module_title": "Inne znaczenia",
+   "title": "Stałe wyrażenia z przyimkiem: di solito, per fortuna, in ritardo",
+   "kind": "lexical",
+   "level": "A2",
+   "flags": [],
+   "needs": [
+    "L24"
+   ],
+   "cases": [],
+   "pairs": [
+    "fix.di.solito",
+    "fix.di.nuovo",
+    "fix.per.fortuna",
+    "fix.per.caso",
+    "fix.per.esempio",
+    "fix.a.volte",
+    "fix.a.lungo",
+    "fix.in.ritardo"
+   ],
+   "drip": null
+  },
+  {
+   "id": "L26",
+   "module": "M5",
+   "module_title": "Inne znaczenia",
+   "title": "Przyczyna i cel",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "ind"
+   ],
+   "needs": [
+    "L25"
+   ],
+   "cases": [
+    {
+     "case_id": "cause.per",
+     "label": "per + przyczyna (per il freddo)",
+     "example": "Resto a casa per il freddo.",
+     "csets": [
+      "CAUSE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CAUSE"
+     ]
+    },
+    {
+     "case_id": "cause.di",
+     "label": "di + przyczyna emocjonalna (morire di fame)",
+     "example": "Piange di gioia.",
+     "csets": [
+      "CAUSE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CAUSE"
+     ]
+    },
+    {
+     "case_id": "cause.da",
+     "label": "da + przyczyna (tremare dal freddo)",
+     "example": "Tremo dal freddo.",
+     "csets": [
+      "CAUSE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CAUSE"
+     ]
+    },
+    {
+     "case_id": "cause.vs",
+     "label": "per / di / da: przyczyna",
+     "example": "Piange di gioia. / Trema dal freddo. / Resto a casa per la pioggia.",
+     "csets": [
+      "CAUSE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CAUSE"
+     ]
+    },
+    {
+     "case_id": "purpose.person",
+     "label": "per + osoba lub cel (lo faccio per te)",
+     "example": "Lo faccio per te.",
+     "csets": [
+      "PURPOSE",
+      "INDIRECT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CAUSE"
+     ]
+    },
+    {
+     "case_id": "purpose.noun",
+     "label": "per + rzeczownik (per lavoro, per studio)",
+     "example": "Sono a Roma per lavoro.",
+     "csets": [
+      "PURPOSE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CAUSE"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L27",
+   "module": "M5",
+   "module_title": "Inne znaczenia",
+   "title": "Materiał, zawartość, przeznaczenie",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "ind",
+    "si"
+   ],
+   "needs": [
+    "L26"
+   ],
+   "cases": [
+    {
+     "case_id": "mat.di",
+     "label": "di + materiał (di legno)",
+     "example": "un tavolo di legno",
+     "csets": [
+      "MAT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MAT"
+     ]
+    },
+    {
+     "case_id": "mat.in",
+     "label": "in + materiał (in cotone)",
+     "example": "una camicia in cotone",
+     "csets": [
+      "MAT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MAT"
+     ]
+    },
+    {
+     "case_id": "cont.di",
+     "label": "di + zawartość (una tazza di tè)",
+     "example": "una tazza di tè",
+     "csets": [
+      "CONT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MAT"
+     ]
+    },
+    {
+     "case_id": "purpose.da",
+     "label": "da + przeznaczenie (una tazza da tè)",
+     "example": "occhiali da sole",
+     "csets": [
+      "CONT",
+      "PURPOSE"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-MAT"
+     ]
+    },
+    {
+     "case_id": "pattern.a",
+     "label": "a righe, a quadri, a pois",
+     "example": "una camicia a righe",
+     "csets": [
+      "MANNER"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MAT"
+     ]
+    },
+    {
+     "case_id": "taste.a",
+     "label": "al limone, alla fragola, al cioccolato",
+     "example": "un gelato al limone",
+     "csets": [
+      "FOOD"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MAT"
+     ]
+    },
+    {
+     "case_id": "style.alla",
+     "label": "alla griglia, alla milanese, alla carbonara",
+     "example": "pollo alla griglia",
+     "csets": [
+      "FOOD"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-MAT"
+     ]
+    },
+    {
+     "case_id": "cont.vs.purpose",
+     "label": "di czy da: zawartość czy przeznaczenie",
+     "example": "una tazza di tè / da tè",
+     "csets": [
+      "CONT",
+      "PURPOSE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-MAT"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L28",
+   "module": "M5",
+   "module_title": "Inne znaczenia",
+   "title": "Sprawca, cecha, miara, cena",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L27"
+   ],
+   "cases": [
+    {
+     "case_id": "agent.da",
+     "label": "da + sprawca (scritto da, dipinto da)",
+     "example": "Il romanzo è stato scritto da Eco.",
+     "csets": [
+      "AGENT"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-DA"
+     ]
+    },
+    {
+     "case_id": "quality.da",
+     "label": "da + cecha (una ragazza dai capelli biondi)",
+     "example": "una ragazza dai capelli biondi",
+     "csets": [
+      "QUALITY"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-QUAL"
+     ]
+    },
+    {
+     "case_id": "quality.con",
+     "label": "con + cecha (un uomo con la barba)",
+     "example": "un uomo con la barba",
+     "csets": [
+      "QUALITY"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-QUAL"
+     ]
+    },
+    {
+     "case_id": "age.di",
+     "label": "di + wiek (una donna di trent'anni)",
+     "example": "una donna di trent'anni",
+     "csets": [
+      "QUALITY"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-QUAL"
+     ]
+    },
+    {
+     "case_id": "measure.di",
+     "label": "di + miara (un pacco di due chili)",
+     "example": "un pacco di due chili",
+     "csets": [
+      "QUALITY"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-QUAL"
+     ]
+    },
+    {
+     "case_id": "price.a",
+     "label": "a + cena (a tre euro al chilo)",
+     "example": "Costano tre euro al chilo.",
+     "csets": [
+      "PRICE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-QUAL"
+     ]
+    },
+    {
+     "case_id": "speed.a",
+     "label": "a + prędkość (a cento all'ora)",
+     "example": "Va a cento all'ora.",
+     "csets": [
+      "PRICE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-QUAL"
+     ]
+    },
+    {
+     "case_id": "freq.a",
+     "label": "a + częstotliwość (due volte alla settimana, też a settimana)",
+     "example": "Vado in palestra due volte alla settimana.",
+     "csets": [
+      "PRICE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-QUAL"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "loc.a.causa.di"
+  },
+  {
+   "id": "L29",
+   "module": "M5",
+   "module_title": "Inne znaczenia",
+   "title": "Partytyw i porównanie",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L28"
+   ],
+   "cases": [
+    {
+     "case_id": "part.di",
+     "label": "di + partytyw (del pane, un po' di)",
+     "example": "Vorrei un po' di zucchero.",
+     "csets": [
+      "PART"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PART"
+     ]
+    },
+    {
+     "case_id": "cmp.di",
+     "label": "più alto di me (di w porównaniu)",
+     "example": "Marco è più alto di me.",
+     "csets": [
+      "CMP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PART"
+     ]
+    },
+    {
+     "case_id": "cmp.che",
+     "label": "che w porównaniu (più bello che utile)",
+     "example": "È più bello che utile.",
+     "csets": [
+      "CMP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PART"
+     ]
+    },
+    {
+     "case_id": "cmp.vs",
+     "label": "di czy che?",
+     "example": "Più di dieci / più bello che utile",
+     "csets": [
+      "CMP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PART"
+     ]
+    },
+    {
+     "case_id": "sup.di",
+     "label": "il più alto della classe / tra tutti",
+     "example": "il più alto della classe",
+     "csets": [
+      "CMP",
+      "QUANT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PART"
+     ]
+    },
+    {
+     "case_id": "quant.di",
+     "label": "uno di noi, molti di loro",
+     "example": "Uno di noi parte domani.",
+     "csets": [
+      "QUANT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PART"
+     ]
+    },
+    {
+     "case_id": "num.di",
+     "label": "più di dieci, meno di venti",
+     "example": "più di dieci euro",
+     "csets": [
+      "CMP",
+      "QUANT"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-PART"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L30",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Gdzie polski ma przyimek, a włoski nie",
+   "kind": "lexical",
+   "level": "A2",
+   "flags": [],
+   "needs": [
+    "L29"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.aspettare",
+    "v.guardare",
+    "v.pagare",
+    "v.chiedere.qc",
+    "v.ringraziare",
+    "v.sposare",
+    "v.frequentare",
+    "v.raggiungere"
+   ],
+   "drip": "loc.fino.a"
+  },
+  {
+   "id": "L31",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Czasowniki + a (osoba)",
+   "kind": "lexical",
+   "level": "A2",
+   "flags": [],
+   "needs": [
+    "L30"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.telefonare",
+    "v.rispondere",
+    "v.scrivere",
+    "v.dire",
+    "v.dare",
+    "v.regalare",
+    "v.piacere",
+    "v.assomigliare",
+    "v.mancare"
+   ],
+   "drip": "loc.sotto"
+  },
+  {
+   "id": "L32",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Czasowniki + a (rzecz, czynność)",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L31"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.pensare.a",
+    "v.partecipare",
+    "v.assistere",
+    "v.rinunciare",
+    "v.credere.a",
+    "v.giocare",
+    "v.servire",
+    "v.abituarsi"
+   ],
+   "drip": "loc.dietro"
+  },
+  {
+   "id": "L33",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Czasowniki + di (I)",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L32"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.parlare.di",
+    "v.ricordarsi",
+    "v.dimenticarsi",
+    "v.accorgersi",
+    "v.occuparsi",
+    "v.fidarsi",
+    "v.trattarsi",
+    "v.rendersi.conto"
+   ],
+   "drip": "loc.lontano.da"
+  },
+  {
+   "id": "L34",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Czasowniki + di (II): uczucia i stany",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L33"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.innamorarsi",
+    "v.preoccuparsi",
+    "v.avere.bisogno",
+    "v.avere.paura",
+    "v.avere.voglia",
+    "v.vivere.di",
+    "v.soffrire",
+    "v.ridere",
+    "v.fare.a.meno"
+   ],
+   "drip": "loc.fuori"
+  },
+  {
+   "id": "L35",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Czasowniki + da, in, su, con",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L34"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.dipendere",
+    "v.guarire",
+    "v.credere.in",
+    "v.consistere",
+    "v.contare.su",
+    "v.sposarsi",
+    "v.litigare",
+    "v.essere.accordo"
+   ],
+   "drip": "loc.accanto.a"
+  },
+  {
+   "id": "L36",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Ten sam czasownik, różne przyimki",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L35"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.pensare.di",
+    "v.credere.di",
+    "v.chiedere.a",
+    "v.chiedere.di",
+    "v.parlare.con",
+    "v.partire.per",
+    "v.partire.da"
+   ],
+   "drip": null
+  },
+  {
+   "id": "L37",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Czasowniki ruchu i przyimki",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L36"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.entrare.in",
+    "v.uscire.da",
+    "v.salire.su",
+    "v.scendere.da",
+    "v.passare.da",
+    "v.tornare.a",
+    "v.tornare.da"
+   ],
+   "drip": "loc.entro"
+  },
+  {
+   "id": "L38",
+   "module": "M6",
+   "module_title": "Czasowniki + przyimek",
+   "title": "Powtórka M6",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L37"
+   ],
+   "cases": [],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L39",
+   "module": "M7",
+   "module_title": "Przymiotniki i rzeczowniki + przyimek",
+   "title": "Przymiotniki + di",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L38"
+   ],
+   "cases": [],
+   "pairs": [
+    "adj.contento",
+    "adj.pieno",
+    "adj.capace",
+    "adj.stanco",
+    "adj.sicuro",
+    "adj.orgoglioso",
+    "adj.geloso",
+    "adj.curioso"
+   ],
+   "drip": "loc.verso"
+  },
+  {
+   "id": "L40",
+   "module": "M7",
+   "module_title": "Przymiotniki i rzeczowniki + przyimek",
+   "title": "Przymiotniki + a, da, con, in",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L39"
+   ],
+   "cases": [],
+   "pairs": [
+    "adj.interessato",
+    "adj.abituato",
+    "adj.simile",
+    "adj.diverso",
+    "adj.contrario",
+    "adj.allergico",
+    "adj.arrabbiato",
+    "adj.bravo",
+    "adj.pronto"
+   ],
+   "drip": "loc.di.fronte.a"
+  },
+  {
+   "id": "L41",
+   "module": "M7",
+   "module_title": "Przymiotniki i rzeczowniki + przyimek",
+   "title": "Rzeczowniki + przyimek",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L40"
+   ],
+   "cases": [],
+   "pairs": [
+    "n.motivo",
+    "n.idea",
+    "n.possibilita",
+    "n.occasione",
+    "n.risposta",
+    "n.soluzione",
+    "n.differenza",
+    "n.richiesta"
+   ],
+   "drip": "loc.in.mezzo.a"
+  },
+  {
+   "id": "L42",
+   "module": "M7",
+   "module_title": "Przymiotniki i rzeczowniki + przyimek",
+   "title": "Powtórka M7",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L41"
+   ],
+   "cases": [],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L43",
+   "module": "M8",
+   "module_title": "Przyimek + bezokolicznik",
+   "title": "Bezokolicznik bez przyimka",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L42"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.volere",
+    "v.potere",
+    "v.dovere",
+    "v.sapere.inf",
+    "v.preferire",
+    "v.desiderare",
+    "v.lasciare",
+    "v.fare.caus"
+   ],
+   "drip": "loc.intorno.a"
+  },
+  {
+   "id": "L44",
+   "module": "M8",
+   "module_title": "Przyimek + bezokolicznik",
+   "title": "a + bezokolicznik",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L43"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.cominciare",
+    "v.continuare",
+    "v.riuscire",
+    "v.imparare",
+    "v.andare.a",
+    "v.aiutare",
+    "v.invitare",
+    "v.provare"
+   ],
+   "drip": "loc.in.fondo.a"
+  },
+  {
+   "id": "L45",
+   "module": "M8",
+   "module_title": "Przyimek + bezokolicznik",
+   "title": "di + bezokolicznik",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L44"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.finire.di",
+    "v.smettere",
+    "v.cercare.di",
+    "v.decidere",
+    "v.sperare",
+    "v.dimenticare.di",
+    "v.permettere",
+    "v.promettere",
+    "v.dire.di"
+   ],
+   "drip": "loc.a.destra.di"
+  },
+  {
+   "id": "L46",
+   "module": "M8",
+   "module_title": "Przyimek + bezokolicznik",
+   "title": "a, di i bez przyimka razem",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L45"
+   ],
+   "cases": [],
+   "pairs": [
+    "v.mettersi.a",
+    "v.stare.per",
+    "v.rifiutarsi",
+    "v.avere.intenzione"
+   ],
+   "drip": "loc.a.sinistra.di"
+  },
+  {
+   "id": "L47",
+   "module": "M8",
+   "module_title": "Przyimek + bezokolicznik",
+   "title": "per, da, senza, prima di, dopo + bezokolicznik",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L46"
+   ],
+   "cases": [
+    {
+     "case_id": "per.inf",
+     "label": "per + bezokolicznik (cel)",
+     "example": "Studio per imparare.",
+     "csets": [
+      "INF-PREP",
+      "PURPOSE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-INF"
+     ]
+    },
+    {
+     "case_id": "da.inf",
+     "label": "da + bezokolicznik (qualcosa da bere)",
+     "example": "Ho qualcosa da fare.",
+     "csets": [
+      "INF-PREP",
+      "PURPOSE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-INF"
+     ]
+    },
+    {
+     "case_id": "senza.inf",
+     "label": "senza + bezokolicznik",
+     "example": "Esco senza mangiare.",
+     "csets": [
+      "INF-PREP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-INF"
+     ]
+    },
+    {
+     "case_id": "prima.inf",
+     "label": "prima di + bezokolicznik",
+     "example": "Prima di uscire, chiamami.",
+     "csets": [
+      "INF-PREP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-INF"
+     ]
+    },
+    {
+     "case_id": "dopo.inf",
+     "label": "dopo + aver / essere + imiesłów",
+     "example": "Dopo aver mangiato, esco.",
+     "csets": [
+      "INF-PREP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-INF"
+     ]
+    },
+    {
+     "case_id": "da.inf.pass",
+     "label": "essere da + bezokolicznik (to trzeba zrobić)",
+     "example": "Questo lavoro è da finire entro lunedì.",
+     "csets": [
+      "INF-PREP"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-INF"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L48",
+   "module": "M9",
+   "module_title": "Zaimki z przyimkiem: ci, ne, cui",
+   "title": "ci zamiast a / in / su + miejsce lub rzecz",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "ind",
+    "si"
+   ],
+   "needs": [
+    "L47"
+   ],
+   "cases": [
+    {
+     "case_id": "ci.place",
+     "label": "ci = a / in + miejsce (Ci vado domani.)",
+     "example": "Vai a Roma? Sì, ci vado domani.",
+     "csets": [
+      "CI-NE",
+      "CI-USE"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-CI"
+     ]
+    },
+    {
+     "case_id": "ci.place.state",
+     "label": "ci = tam (stan: ci abito, ci sono stato)",
+     "example": "Conosci Napoli? Sì, ci ho abitato per due anni.",
+     "csets": [
+      "CI-NE",
+      "CI-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CI"
+     ]
+    },
+    {
+     "case_id": "ci.a.thing",
+     "label": "ci = a + rzecz (ci penso, ci credo, ci provo)",
+     "example": "Pensi all'esame? Sì, ci penso spesso.",
+     "csets": [
+      "CI-NE",
+      "CI-USE"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-CI"
+     ]
+    },
+    {
+     "case_id": "ci.riuscire",
+     "label": "ci = a + bezokolicznik (ci riesco, ci provo)",
+     "example": "Riesci a finire? No, non ci riesco.",
+     "csets": [
+      "CI-NE",
+      "CI-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CI"
+     ]
+    },
+    {
+     "case_id": "ci.su",
+     "label": "ci = su + coś (ci conto, puoi contarci)",
+     "example": "Posso contare su di te? Sì, ci puoi contare.",
+     "csets": [
+      "CI-NE",
+      "CI-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CI"
+     ]
+    },
+    {
+     "case_id": "ci.pos",
+     "label": "miejsce ci w zdaniu (ci vado / devo andarci / ci sono andato)",
+     "example": "Devo andarci domani. / Ci devo andare domani.",
+     "csets": [
+      "CI-USE"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CI"
+     ]
+    },
+    {
+     "case_id": "ci.vs.lo",
+     "label": "ci (a + coś) czy lo (bez przyimka)?",
+     "example": "Ci penso. / Lo vedo.",
+     "csets": [
+      "CI-NE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CI"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "fix.da.solo"
+  },
+  {
+   "id": "L49",
+   "module": "M9",
+   "module_title": "Zaimki z przyimkiem: ci, ne, cui",
+   "title": "ne zamiast di / da + coś",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "si"
+   ],
+   "needs": [
+    "L48"
+   ],
+   "cases": [
+    {
+     "case_id": "ne.di.topic",
+     "label": "ne = di + coś (ne parliamo)",
+     "example": "Parliamo del viaggio? Sì, ne parliamo stasera.",
+     "csets": [
+      "CI-NE",
+      "NE-USE"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-NE"
+     ]
+    },
+    {
+     "case_id": "ne.di.need",
+     "label": "ne = di + coś po czasowniku (ne ho bisogno, ne ho paura)",
+     "example": "Hai bisogno della macchina? Sì, ne ho bisogno.",
+     "csets": [
+      "CI-NE",
+      "NE-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-NE"
+     ]
+    },
+    {
+     "case_id": "ne.di.adj",
+     "label": "ne = di + coś po przymiotniku (ne sono contento)",
+     "example": "Sei contento del lavoro? Sì, ne sono contento.",
+     "csets": [
+      "CI-NE",
+      "NE-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-NE"
+     ]
+    },
+    {
+     "case_id": "ne.da",
+     "label": "ne = da + miejsce (ne esco, ne vengo)",
+     "example": "È entrato in banca e ne è uscito subito.",
+     "csets": [
+      "CI-NE",
+      "NE-USE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-NE"
+     ]
+    },
+    {
+     "case_id": "ne.part",
+     "label": "ne = di + ilość (ne voglio due)",
+     "example": "Quante mele vuoi? Ne voglio due.",
+     "csets": [
+      "NE-USE",
+      "QUANT",
+      "PART"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-NE"
+     ]
+    },
+    {
+     "case_id": "ne.vs.ci",
+     "label": "ci czy ne? (ci penso / ne parlo)",
+     "example": "Ci penso spesso. / Ne parlo con Anna.",
+     "csets": [
+      "CI-NE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CI",
+      "R-NE"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "fix.in.anticipo"
+  },
+  {
+   "id": "L50",
+   "module": "M9",
+   "module_title": "Zaimki z przyimkiem: ci, ne, cui",
+   "title": "Zaimek względny z przyimkiem: a cui, di cui, in cui, con cui",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "ind"
+   ],
+   "needs": [
+    "L49"
+   ],
+   "cases": [
+    {
+     "case_id": "cui.a",
+     "label": "a cui (la persona a cui scrivo)",
+     "example": "La ragazza a cui scrivo vive a Torino.",
+     "csets": [
+      "REL-PREP",
+      "REL-CHE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "cui.di",
+     "label": "di cui (il libro di cui parlo)",
+     "example": "Il libro di cui ti ho parlato è qui.",
+     "csets": [
+      "REL-PREP",
+      "REL-CHE"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "cui.in",
+     "label": "in cui (la città in cui vivo)",
+     "example": "La città in cui vivo è piccola.",
+     "csets": [
+      "REL-PREP",
+      "REL-DOVE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "cui.con",
+     "label": "con cui (l'amica con cui esco)",
+     "example": "L'amica con cui esco si chiama Giulia.",
+     "csets": [
+      "REL-PREP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "cui.per",
+     "label": "per cui (il motivo per cui)",
+     "example": "Il motivo per cui ti chiamo è semplice.",
+     "csets": [
+      "REL-PREP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "cui.da",
+     "label": "da cui (la città da cui vengo)",
+     "example": "Il paese da cui vengo è in Calabria.",
+     "csets": [
+      "REL-PREP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "che.vs.cui",
+     "label": "che (bez przyimka) czy przyimek + cui?",
+     "example": "Il film che ho visto / il film di cui parlo",
+     "csets": [
+      "REL-CHE",
+      "REL-PREP"
+     ],
+     "l1_contrast": true,
+     "si": true,
+     "gt": [
+      "R-CUI"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "fix.di.sicuro"
+  },
+  {
+   "id": "L51",
+   "module": "M9",
+   "module_title": "Zaimki z przyimkiem: ci, ne, cui",
+   "title": "il quale z przyimkiem, dove czy in cui, powtórka M9",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L50"
+   ],
+   "cases": [
+    {
+     "case_id": "cui.gov",
+     "label": "cui z czasownikiem z przyimkiem (pensare a → a cui penso)",
+     "example": "È una cosa a cui penso spesso.",
+     "csets": [
+      "REL-PREP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "cui.su.tra",
+     "label": "su cui, tra cui",
+     "example": "Il tavolo su cui lavoro è vecchio. / Molti amici, tra cui Marco",
+     "csets": [
+      "REL-PREP"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "quale.art",
+     "label": "il quale z przyimkiem zlanym (al quale, della quale, nel quale)",
+     "example": "La signora alla quale ho scritto è gentile.",
+     "csets": [
+      "REL-QUALE",
+      "ART"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "quale.vs.cui",
+     "label": "cui = il quale / la quale z przyimkiem (per cui = per la quale)",
+     "example": "la ditta per cui lavoro = la ditta per la quale lavoro",
+     "csets": [
+      "REL-QUALE",
+      "REL-PREP"
+     ],
+     "l1_contrast": false,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    },
+    {
+     "case_id": "dove.vs.in.cui",
+     "label": "in cui czy dove?",
+     "example": "la casa in cui abito = la casa dove abito",
+     "csets": [
+      "REL-DOVE"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-CUI"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L52",
+   "module": "M10",
+   "module_title": "Wyrażenia przyimkowe",
+   "title": "Przyczyna, temat, podstawa, wyjątek (I)",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L51"
+   ],
+   "cases": [],
+   "pairs": [
+    "loc.grazie.a",
+    "loc.a.proposito.di",
+    "loc.secondo",
+    "loc.tranne",
+    "loc.in.caso.di",
+    "loc.a.seconda.di"
+   ],
+   "drip": null
+  },
+  {
+   "id": "L53",
+   "module": "M10",
+   "module_title": "Wyrażenia przyimkowe",
+   "title": "Odniesienia i porównania (II)",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L52"
+   ],
+   "cases": [],
+   "pairs": [
+    "loc.per.via.di",
+    "loc.riguardo.a",
+    "loc.in.base.a",
+    "loc.eccetto",
+    "loc.invece.di",
+    "loc.rispetto.a",
+    "loc.a.differenza.di"
+   ],
+   "drip": null
+  },
+  {
+   "id": "L54",
+   "module": "M10",
+   "module_title": "Wyrażenia przyimkowe",
+   "title": "Formalne i abstrakcyjne (III)",
+   "kind": "lexical",
+   "level": "B1",
+   "flags": [
+    "CP",
+    "W"
+   ],
+   "needs": [
+    "L53"
+   ],
+   "cases": [],
+   "pairs": [
+    "loc.in.seguito.a",
+    "loc.a.parte",
+    "loc.al.posto.di",
+    "loc.oltre.a",
+    "loc.nonostante",
+    "loc.tramite",
+    "loc.presso"
+   ],
+   "drip": null
+  },
+  {
+   "id": "L55",
+   "module": "M11",
+   "module_title": "Polskie pułapki i całość",
+   "title": "Polskie do, z, u, od, dla",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L54"
+   ],
+   "cases": [
+    {
+     "case_id": "pl.do.map",
+     "label": "polskie do → a, in, da, per, fino a, entro",
+     "example": "do Rzymu / do lekarza / do piątku",
+     "csets": [
+      "PL-DO",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.z.map",
+     "label": "polskie z → con, di, da",
+     "example": "z Anią / z drewna / z Polski",
+     "csets": [
+      "PL-Z",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.u.map",
+     "label": "polskie u → da, presso",
+     "example": "u lekarza / u mnie",
+     "csets": [
+      "PL-U",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.od.map",
+     "label": "polskie od → da",
+     "example": "od poniedziałku / od Marka",
+     "csets": [
+      "PL-OD",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.dla.map",
+     "label": "polskie dla → per",
+     "example": "prezent dla ciebie",
+     "csets": [
+      "PL-DLA",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "fix.in.orario"
+  },
+  {
+   "id": "L56",
+   "module": "M11",
+   "module_title": "Polskie pułapki i całość",
+   "title": "Polskie w, na, o, za, przez",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L55"
+   ],
+   "cases": [
+    {
+     "case_id": "pl.w.map",
+     "label": "polskie w → in, a, su, da",
+     "example": "w domu / w maju / w pociągu",
+     "csets": [
+      "PL-W",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.na.map",
+     "label": "polskie na → su, a, in, di",
+     "example": "na stole / na dworcu / na Sycylii",
+     "csets": [
+      "PL-NA",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.o.map",
+     "label": "polskie o → di, su, a",
+     "example": "rozmawiać o / książka o",
+     "csets": [
+      "PL-O",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.za.map",
+     "label": "polskie za → per, fra, dietro albo bez przyimka (pagare il caffè)",
+     "example": "dziękuję za pomoc / za dwa dni / za domem / zapłacić za kawę = pagare il caffè",
+     "csets": [
+      "PL-ZA",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.przez.map",
+     "label": "polskie przez → per, attraverso, da",
+     "example": "przez park / przez dwa lata",
+     "csets": [
+      "PL-PRZEZ",
+      "PL-MAP",
+      "AGENT"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "fix.per.sempre"
+  },
+  {
+   "id": "L57",
+   "module": "M11",
+   "module_title": "Polskie pułapki i całość",
+   "title": "Polskie bez, według, mimo, dzięki, podczas, z powodu",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L56"
+   ],
+   "cases": [
+    {
+     "case_id": "pl.bez.map",
+     "label": "polskie bez → senza",
+     "example": "bez cukru",
+     "csets": [
+      "PL-BEZ",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.wedlug.map",
+     "label": "polskie według → secondo",
+     "example": "według mnie",
+     "csets": [
+      "PL-WEDLUG",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.mimo.map",
+     "label": "polskie mimo → nonostante",
+     "example": "mimo deszczu",
+     "csets": [
+      "PL-MIMO",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.dzieki.map",
+     "label": "polskie dzięki → grazie a",
+     "example": "dzięki tobie",
+     "csets": [
+      "PL-DZIEKI",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.podczas.map",
+     "label": "polskie podczas → durante",
+     "example": "podczas podróży",
+     "csets": [
+      "PL-PODCZAS",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.powod.map",
+     "label": "polskie z powodu → a causa di, per via di",
+     "example": "z powodu deszczu",
+     "csets": [
+      "PL-POWOD",
+      "PL-MAP"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    },
+    {
+     "case_id": "pl.przeciw.map",
+     "label": "polskie przeciw, przeciwko → contro",
+     "example": "Sono contro questa idea.",
+     "csets": [
+      "PL-MAP",
+      "OPINION"
+     ],
+     "l1_contrast": true,
+     "si": false,
+     "gt": [
+      "R-PL"
+     ]
+    }
+   ],
+   "pairs": [],
+   "drip": "fix.in.tempo"
+  },
+  {
+   "id": "L58",
+   "module": "M11",
+   "module_title": "Polskie pułapki i całość",
+   "title": "Całość I: wszystkie moduły razem",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [
+    "W"
+   ],
+   "needs": [
+    "L57"
+   ],
+   "cases": [],
+   "pairs": [],
+   "drip": "fix.in.realta"
+  },
+  {
+   "id": "L59",
+   "module": "M11",
+   "module_title": "Polskie pułapki i całość",
+   "title": "Całość II: błędy, które ci zostały",
+   "kind": "rule",
+   "level": "B1",
+   "flags": [],
+   "needs": [
+    "L58"
+   ],
+   "cases": [],
+   "pairs": [],
+   "drip": "fix.al.massimo"
+  },
+  {
+   "id": "L60",
+   "module": "M11",
+   "module_title": "Polskie pułapki i całość",
+   "title": "Test końcowy, część 1",
+   "kind": "test",
+   "level": "B1",
+   "flags": [
+    "FINAL"
+   ],
+   "needs": [
+    "L59"
+   ],
+   "cases": [],
+   "pairs": [],
+   "drip": null
+  },
+  {
+   "id": "L61",
+   "module": "M11",
+   "module_title": "Polskie pułapki i całość",
+   "title": "Test końcowy, część 2 i plan dalszej nauki",
+   "kind": "test",
+   "level": "B1",
+   "flags": [
+    "FINAL"
+   ],
+   "needs": [
+    "L60"
+   ],
+   "cases": [],
+   "pairs": [],
+   "drip": null
+  }
+ ]
+}

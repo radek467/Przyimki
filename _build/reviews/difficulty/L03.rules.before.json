@@ -1,0 +1,29 @@
+{
+ "part": "L03",
+ "title": "da",
+ "rule": [
+  "<b>Da</b> mówi, skąd ktoś przychodzi (*vengo da Milano*) i do kogo idzie (*vado da Marco*).",
+  "Z *da* mówisz też, od kiedy coś trwa: *abito qui da due anni*, *lavoro qui da lunedì scorso*, *da piccola*.",
+  "Po polsku „idę do Marka”, a po włosku *vado da Marco*: polskie „do” nie podpowie ci tu *da*."
+ ],
+ "examples": [
+  {
+   "it": "Vengo da Milano.",
+   "pl": "Przyjeżdżam z Mediolanu."
+  },
+  {
+   "it": "Vado da Marco.",
+   "pl": "Idę do Marka."
+  },
+  {
+   "it": "Abito qui da due anni.",
+   "pl": "Mieszkam tu od dwóch lat."
+  },
+  {
+   "it": "Da quando studi italiano?",
+   "pl": "Od kiedy uczysz się włoskiego?"
+  }
+ ],
+ "contrast": "Po polsku „mieszkam tu od dwóch lat” stoi w czasie teraźniejszym i po włosku też: *abito qui da due anni*. „Do Marka” to *da Marco*, nie *a Marco*.",
+ "induction": null
+}

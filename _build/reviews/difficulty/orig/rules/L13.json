@@ -1,0 +1,29 @@
+{
+ "part": "L13",
+ "title": "Kiedy rodzajnik znika, a kiedy jest",
+ "rule": [
+  "Bez rodzajnika stoją: kraj w liczbie pojedynczej (*in Italia*), język (*in italiano*), *a scuola*, *in casa* i nazwy krewnych w liczbie pojedynczej z zaimkiem dzierżawczym (*a mia madre*).",
+  "Z rodzajnikiem stoją: kraj w liczbie mnogiej albo z określeniem (*negli Stati Uniti*), język z określeniem (*nell'italiano di Roma*), data (*il 5 maggio*), zawód (*dal medico*) i *loro* (*al loro padre*).",
+  "Imię własne nie ma rodzajnika (*da Marco*), a nieokreśloną ilość wyraża *del pane*."
+ ],
+ "examples": [
+  {
+   "it": "Vivo in Italia.",
+   "pl": "Mieszkam we Włoszech."
+  },
+  {
+   "it": "Vado negli Stati Uniti.",
+   "pl": "Jadę do Stanów Zjednoczonych."
+  },
+  {
+   "it": "Scrivo a mia madre.",
+   "pl": "Piszę do mamy."
+  },
+  {
+   "it": "Parto il 5 maggio.",
+   "pl": "Wyjeżdżam 5 maja."
+  }
+ ],
+ "contrast": "Po polsku rodzajników nie ma, więc musisz zapamiętać, kiedy włoski ich nie chce (*a mia madre*) i kiedy chce (*alla mia amica*, *negli Stati Uniti*).",
+ "induction": null
+}

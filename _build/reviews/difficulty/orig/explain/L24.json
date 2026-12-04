@@ -1,0 +1,47 @@
+{
+  "part": "L24",
+  "sections": [
+    {
+      "h": "O co chodzi",
+      "p": [
+        "Ta lekcja uczy, jak powiedzieć, czym jedziesz, jak coś robisz i jakim kanałem się kontaktujesz. Włoski używa tu kilku przyimków, a wybór zależy od całej frazy.",
+        "Przykład: *Vado in treno*, *vado a piedi*, *vado di corsa*. Wszędzie mówisz „idę” albo „jadę”, ale przyimek się zmienia."
+      ]
+    },
+    {
+      "h": "Jak to jest po polsku",
+      "p": [
+        "Po polsku zwykle wystarcza jedno słowo: „pociągiem”, „ręcznie”, „po cichu”, „spokojnie”. Przyimka nie ma albo wybierasz go automatycznie.",
+        "Po włosku musisz dodać przyimek, więc polski nie podpowie ci, który. Dlatego uczysz się całych fraz, a nie pojedynczych przyimków."
+      ]
+    },
+    {
+      "h": "Zasada",
+      "p": [
+        "Pojazd poprzedza *in*: *in treno*, *in aereo*, *in bici*, *in autobus*. Wyjątki to *a piedi* (pieszo) i *a cavallo* (konno). Z rodzajnikiem możesz też użyć *con*: *con il treno*.",
+        "Sposób wykonania opisuje najczęściej *a* (*a mano*, *a voce bassa*), *in* (*in fretta*, *in silenzio*, *in pace*), *di* (*di corsa*, *di nascosto*) albo *con* (*con calma*, *con attenzione*, *con piacere*). Kanał kontaktu to *per*: *per telefono*, *per posta*, *per email*."
+      ]
+    },
+    {
+      "h": "Pułapki",
+      "p": [
+        "Po polsku „pociągiem” to narzędnik (*kim? czym?*), więc kusi cię *con treno*. Po włosku bez rodzajnika stoi *in treno*, a *con* wymaga rodzajnika: *con il treno*.",
+        "*A piedi* i *a cavallo* to wyjątki od *in*. Nie zamieniaj ich na *in*: pieszo to zawsze *a piedi*.",
+        "Przy pośpiechu pasują dwie frazy: *in fretta* i *di fretta*. Przy *corsa* stoi tylko *di*: *di corsa*.",
+        "Cicho po włosku to *a voce bassa* albo *a bassa voce*, czasem też *sottovoce*. Z kolei kanał kontaktu zawsze dostaje *per*: *per email*, *per telefono*, *per posta*."
+      ]
+    },
+    {
+      "h": "Przykłady",
+      "p": [
+        "Vado a Napoli in treno. – Jadę do Neapolu pociągiem.",
+        "Il centro si visita a piedi. – Centrum zwiedza się pieszo.",
+        "Questa sciarpa è fatta a mano. – Ten szalik jest zrobiony ręcznie.",
+        "Mangio in fretta. – Jem w pośpiechu.",
+        "Esco di corsa. – Wychodzę w pośpiechu.",
+        "Rispondo con calma. – Odpowiadam spokojnie.",
+        "Ti scrivo per posta. – Napiszę do ciebie pocztą."
+      ]
+    }
+  ]
+}

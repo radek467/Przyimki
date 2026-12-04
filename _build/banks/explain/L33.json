@@ -1,0 +1,48 @@
+{
+  "part": "L33",
+  "sections": [
+    {
+      "h": "O co chodzi",
+      "p": [
+        "Ta lekcja zbiera osiem wyrażeń, po których włoski wymaga *di*: *parlare di*, *ricordarsi di*, *dimenticarsi di*, *rendersi conto di*, *accorgersi di*, *occuparsi di*, *fidarsi di* i *si tratta di*.",
+        "Wszystkie dotyczą spraw w głowie i w rozmowie: pamięci, uwagi, zaufania, zajmowania się czymś. Przykład: *Il direttore parla del nuovo orario.*"
+      ]
+    },
+    {
+      "h": "Jak to jest po polsku",
+      "p": [
+        "Polskie odpowiedniki nie mają wspólnej reguły. „Mówić o” bierze miejscownik, „zajmować się” narzędnik, „ufać” celownik, a „zauważyć” zwykły biernik, bez przyimka.",
+        "Dlatego polski nie podpowie ci *di*. Uczysz się tych wyrażeń razem z *di*, jak jednego słowa."
+      ]
+    },
+    {
+      "h": "Zasada",
+      "p": [
+        "Po każdym z ośmiu wyrażeń stawiasz *di*. Z rodzajnikiem łączy się ono w jedną formę: *di* + *il* = *del*, *di* + *la* = *della*, *di* + *i* = *dei*, *di* + *l'* = *dell'*. Przed bezokolicznikiem zostaje samo *di*: *ricordarsi di chiudere*.",
+        "Gdy nie chcesz powtarzać rzeczy, *ne* zastępuje *di qualcosa*: *me ne occupo io*, *me ne ricordo*."
+      ]
+    },
+    {
+      "h": "Pułapki",
+      "p": [
+        "Po *rendersi conto* i *accorgersi* przed zdaniem z *che* nie ma *di*: *ti rendi conto che…*, *si accorge che…*. *Di* stawiasz tylko przed rzeczownikiem.",
+        "*Ricordare* i *dimenticare* bez *si* biorą rzecz bez przyimka: *ricordo il suo nome*, *ho dimenticato la borsa*. W mowie słychać też *mi sono dimenticato la borsa*. Wersja z *di* jest zawsze poprawna.",
+        "*Parlare di* mówi, o czym rozmawiasz. Osobę wskazuje *con*: *parlo con Elena di vacanze*.",
+        "*Si tratta di* jest tylko bezosobowe. O filmie lub książce powiedz *il libro parla di* albo *tratta di*, nie *il libro si tratta di*.",
+        "Przy *occuparsi* kusi *con*, jak w *lavorare con*. Po włosku stoi *di*: *si occupa dei turisti*."
+      ]
+    },
+    {
+      "h": "Przykłady",
+      "p": [
+        "Il direttore parla del nuovo orario. – Dyrektor mówi o nowym rozkładzie.",
+        "Ci siamo accorti del cambiamento troppo tardi. – Zauważyliśmy zmianę za późno.",
+        "Mi occupo io della cena stasera. – Dziś wieczorem to ja zajmuję się kolacją.",
+        "Non ti fidi dei vicini? – Nie ufasz sąsiadom?",
+        "Per il preventivo si tratta di una cifra alta. – W wycenie chodzi o wysoką kwotę.",
+        "Ti ricordi della password? Sì, me ne ricordo. – Pamiętasz hasło? Tak, pamiętam.",
+        "Mi rendo conto che hai ragione. – Zdaję sobie sprawę, że masz rację."
+      ]
+    }
+  ]
+}

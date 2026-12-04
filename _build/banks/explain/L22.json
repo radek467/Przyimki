@@ -1,0 +1,46 @@
+{
+  "part": "L22",
+  "sections": [
+    {
+      "h": "O co chodzi",
+      "p": [
+        "Przedział w czasie ma dwa końce. Najpierw decydujesz: jeden moment, początek trwania czy „między … a …”.",
+        "Przykład: *Il corso di tedesco è dalle sei alle otto.* – „Kurs niemieckiego jest od szóstej do ósmej.”"
+      ]
+    },
+    {
+      "h": "Jak to jest po polsku",
+      "p": [
+        "Polskie „o ósmej” i „od ósmej” różnią się jedną literą, a „od godziny” i „od pierwszej” mają to samo „od”. Po włosku to *alle otto*, *dalle otto*, *da un'ora*, *dall'una*.",
+        "W „między dziewiątą a dziesiątą” polskie „a” kusi, by dać *alle dieci*; po włosku stoi *e le dieci*."
+      ]
+    },
+    {
+      "h": "Zasada",
+      "p": [
+        "Jeśli godzina zaczyna przedział albo trwanie, które nadal trwa (*è aperto*, *sono qui*, *piove*), stoi *da* + *le* → *dalle*. Koniec przedziału to *a* + *le* → *alle*. Jeśli czasownik nazywa chwilę (*comincia*, *chiude*, *parte*), stoi samo *alle*.",
+        "Dni i daty mają rodzajnik męski: *dal 2 al 4 ottobre*, *dall'8 all'11*. Przy dniach tygodnia działa też *da giovedì a sabato*. Miesiące stoją bez rodzajnika: *da maggio a ottobre*.",
+        "Jeśli mówisz „między … a …”, używasz *tra* (albo *fra*) i *e*: *tra le quattro e le cinque*."
+      ]
+    },
+    {
+      "h": "Pułapki",
+      "p": [
+        "*Le otto* i *le undici* są w liczbie mnogiej, więc piszesz *dalle otto* i *alle undici*, bez apostrofu. Apostrof ma tylko *l'una*: *dall'una*, *all'una*.",
+        "*Mezzogiorno* i *mezzanotte* nie mają rodzajnika (jak w *a mezzogiorno*): *da mezzogiorno*, *a mezzanotte*.",
+        "Liczba z *ore* albo *minuti* to długość (lekcja 21): *da un'ora*, *fra due ore*. Bez *ore* to godzina: *dall'una*, *tra le due e le tre*.",
+        "Częste błędy: *da 3 al 10* (brak *il* przed datą) i *dal maggio* (rodzajnik przed miesiącem). Dni tygodnia mają dwie poprawne pary, ale ich nie mieszasz."
+      ]
+    },
+    {
+      "h": "Przykłady",
+      "p": [
+        "L'enoteca è aperta dalle cinque alle dieci di sera. – Winiarnia jest otwarta od piątej do dziesiątej wieczorem.",
+        "Il traghetto parte alle nove e venti. – Prom odpływa o dziewiątej dwadzieścia.",
+        "Il campeggio è aperto da maggio a ottobre. – Kemping jest otwarty od maja do października.",
+        "Il pediatra riceve da mezzogiorno all'una e mezza. – Pediatra przyjmuje od południa do wpół do drugiej.",
+        "Ti porto i libri tra le quattro e le cinque. – Przyniosę ci książki między czwartą a piątą."
+      ]
+    }
+  ]
+}

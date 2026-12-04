@@ -1,0 +1,29 @@
+{
+  "part": "L41",
+  "title": "Rzeczowniki + przyimek",
+  "rule": [
+    "Każdy z tych rzeczowników ma jeden stały przyimek: *di* po *motivo*, *idea*, *possibilità*, *occasione* i *richiesta*, *a* po *risposta* i *soluzione*, <b>tra</b> (albo *fra*) po *differenza*.",
+    "Po przyimku stoi rzeczownik, osoba albo bezokolicznik, a z rodzajnikiem powstaje forma zlana: *la risposta all'invito*, *il motivo del ritardo*.",
+    "Polski dopełniacz („powód spóźnienia”) ani „na”, „o”, „do” nie podpowiadają przyimka. Przy *richiesta* rzecz dostaje *di*, a osoba *a*: *una richiesta al preside*."
+  ],
+  "examples": [
+    {
+      "it": "Non vedo il motivo di tanta fretta.",
+      "pl": "Nie widzę powodu takiego pośpiechu."
+    },
+    {
+      "it": "I clienti hanno la possibilità di pagare a rate.",
+      "pl": "Klienci mogą płacić w ratach."
+    },
+    {
+      "it": "La risposta all'invito arriverà lunedì.",
+      "pl": "Odpowiedź na zaproszenie przyjdzie w poniedziałek."
+    },
+    {
+      "it": "Vedi la differenza tra una cartina e una mappa digitale?",
+      "pl": "Widzisz różnicę między papierową mapą a cyfrową?"
+    }
+  ],
+  "contrast": "Po polsku mówisz „powód wyjazdu”, „pomysł na”, „odpowiedź na”, „prośba o”, „okazja do” i „różnica między”: raz bez przyimka, raz z jednym z czterech różnych. Po włosku każdy rzeczownik trzyma się swojego przyimka: *di*, *a* albo *tra*.",
+  "induction": null
+}

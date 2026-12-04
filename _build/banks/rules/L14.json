@@ -1,0 +1,91 @@
+{
+  "part": "L14",
+  "title": "Miasta, kraje, regiony i wyspy",
+  "rule": [
+    "Przed miastem stawiasz <b>a</b>, a przed krajem, regionem i kontynentem *in* bez rodzajnika. Tak jest i przy „w”, i przy „do”: *a Napoli*, *in Italia*, *in Toscana*, *in Europa*; o części kraju *al Nord* albo *nel Nord*.",
+    "Rodzajnik dochodzi przy kraju w liczbie mnogiej (*negli Stati Uniti*, *nelle Filippine*), przy nazwie z określeniem (*nella Roma antica*) i często przy męskich regionach (*nel Lazio*, obok *in Lazio*); bez określenia go nie ma: *in Lombardia*, *in Asia*.",
+    "Polskie „na” przy wyspach nie daje *su*: duże wyspy zwykle *in* (*in Sicilia*), małe zwykle *a* (*a Capri*); przy pochodzeniu miasto ma *da* (*da Milano*), kraj *da* z rodzajnikiem (*dalla Germania*)."
+  ],
+  "examples": [
+    {
+      "it": "Vivo a Napoli, in Italia.",
+      "pl": "Mieszkam w Neapolu, we Włoszech."
+    },
+    {
+      "it": "Vado a Capri.",
+      "pl": "Jadę na Capri."
+    },
+    {
+      "it": "Vengo dalla Germania.",
+      "pl": "Pochodzę z Niemiec."
+    },
+    {
+      "it": "Vado negli Stati Uniti.",
+      "pl": "Jadę do Stanów Zjednoczonych."
+    }
+  ],
+  "contrast": "Po polsku „w Neapolu” i „we Włoszech”, „do Rzymu” i „do Polski” wyglądają tak samo, więc polski nie podpowie wyboru. „Na Sycylii”, „na Capri”, „na Filipinach” to nie *su*, tylko *in Sicilia*, *a Capri*, *nelle Filippine*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "Vivo a Napoli.",
+        "pl": "Mieszkam w Neapolu."
+      },
+      {
+        "it": "Vado a Torino.",
+        "pl": "Jadę do Turynu."
+      },
+      {
+        "it": "Vivo in Italia.",
+        "pl": "Mieszkam we Włoszech."
+      },
+      {
+        "it": "Vado in Toscana.",
+        "pl": "Jadę do Toskanii."
+      },
+      {
+        "it": "Vengo da Milano.",
+        "pl": "Pochodzę z Mediolanu."
+      },
+      {
+        "it": "Vengo dalla Germania.",
+        "pl": "Pochodzę z Niemiec."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Zgadnij na podstawie przykładów: jak powiesz „mieszkam w Paryżu”?",
+        "options": [
+          "Vivo a Parigi.",
+          "Vivo in Parigi.",
+          "Vivo da Parigi."
+        ],
+        "answer": "Vivo a Parigi."
+      },
+      {
+        "q": "Zgadnij: jak powiesz „jadę do Hiszpanii”?",
+        "options": [
+          "Vado a Spagna.",
+          "Vado in Spagna.",
+          "Vado da Spagna."
+        ],
+        "answer": "Vado in Spagna."
+      },
+      {
+        "q": "Zgadnij na podstawie przykładów: jak powiesz „pochodzę z Hiszpanii”?",
+        "options": [
+          "Vengo da Spagna.",
+          "Vengo dalla Spagna.",
+          "Vengo di Spagna."
+        ],
+        "answer": "Vengo dalla Spagna."
+      }
+    ],
+    "rule_options": [
+      "Miasto ma *a*, kraj i region mają *in*; przy pytaniu skąd miasto ma *da*, a kraj *da* z rodzajnikiem.",
+      "Miasto i kraj mają ten sam przyimek: *a*.",
+      "Wielkość miejsca zawsze decyduje: duże miejsca mają *in*, małe mają *a*."
+    ],
+    "answer": "Miasto ma *a*, kraj i region mają *in*; przy pytaniu skąd miasto ma *da*, a kraj *da* z rodzajnikiem."
+  }
+}

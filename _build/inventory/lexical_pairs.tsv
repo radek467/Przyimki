@@ -1,0 +1,178 @@
+id	lesson	construction	type	treccani_slug	pl_gloss	pl_government	congruent	node	syn_group	csets	drip
+v.aspettare	L30	aspettare qualcuno / qualcosa	v	aspettare	czekać na	czekać na + biernik (na kogoś, na coś)	n	Ø#attention			
+v.guardare	L30	guardare qualcuno / qualcosa	v	guardare	patrzeć na, oglądać	patrzeć na + biernik	n	Ø#attention			
+v.pagare	L30	pagare qualcosa	v	pagare	płacić za	płacić za + biernik	n	Ø#exchange			
+v.chiedere.qc	L30	chiedere qualcosa	v	chiedere	prosić o coś	prosić o + biernik	y	Ø#exchange			
+v.ringraziare	L30	ringraziare qualcuno per / di qualcosa	v	ringraziare	dziękować komuś za	dziękować komuś za + biernik	n	Ø#exchange			
+v.sposare	L30	sposare qualcuno	v	sposare	ożenić się z, wyjść za	ożenić się z + narzędnik	n	Ø#target			
+v.frequentare	L30	frequentare la scuola	v	frequentare	uczęszczać do	uczęszczać do + dopełniacz	n	Ø#target			
+v.raggiungere	L30	raggiungere un luogo	v	raggiungere	dotrzeć do	dotrzeć do + dopełniacz	n	Ø#target			
+v.telefonare	L31	telefonare a qualcuno	v	telefonare	dzwonić do	dzwonić do + dopełniacz	y	a#comm		IO	
+v.rispondere	L31	rispondere a qualcuno / a una domanda	v	rispondere	odpowiadać komuś, odpowiadać na	odpowiadać + celownik / na + biernik	p	a#comm		IO	
+v.scrivere	L31	scrivere a qualcuno	v	scrivere	pisać do / komuś	pisać do + dopełniacz / komuś (celownik)	y	a#comm		IO	
+v.dire	L31	dire qualcosa a qualcuno	v	dire	powiedzieć komuś	powiedzieć + celownik	y	a#give		IO	
+v.dare	L31	dare qualcosa a qualcuno	v	dare	dać komuś	dać + celownik	y	a#give		IO	
+v.regalare	L31	regalare qualcosa a qualcuno	v	regalare	podarować komuś	podarować + celownik	y	a#give		IO	
+v.piacere	L31	piacere a qualcuno	v	piacere	podobać się komuś	podobać się + celownik	y	a#stative		IO	
+v.assomigliare	L31	assomigliare a qualcuno	v	assomigliare	być podobnym do	być podobnym do + dopełniacz	y	a#stative			
+v.mancare	L31	mancare a qualcuno (mi manchi)	v	mancare	brakować komuś, tęsknić	brakować + celownik (brakuje mi ciebie)	y	a#stative		IO	
+v.pensare.a	L32	pensare a qualcuno / qualcosa	v	pensare	myśleć o	myśleć o + miejscownik	n	a#mental		THINK	
+v.partecipare	L32	partecipare a qualcosa	v	partecipare	uczestniczyć w	uczestniczyć w + miejscownik	n	a#event			
+v.assistere	L32	assistere a qualcosa	v	assistere	być obecnym na, oglądać	być obecnym na + miejscownik	n	a#event			
+v.rinunciare	L32	rinunciare a qualcosa	v	rinunciare	zrezygnować z	zrezygnować z + dopełniacz	n	a#use			
+v.credere.a	L32	credere a qualcuno / a qualcosa	v	credere	wierzyć komuś, uwierzyć w	wierzyć + celownik	y	a#mental		BELIEVE	
+v.giocare	L32	giocare a calcio, a carte	v	giocare	grać w	grać w + biernik	n	a#event			
+v.servire	L32	servire a qualcosa	v	servire	służyć do, przydać się do	służyć do + dopełniacz	y	a#use			
+v.abituarsi	L32	abituarsi a qualcosa	v	abituare	przyzwyczaić się do	przyzwyczaić się do + dopełniacz	y	a#mental			
+v.parlare.di	L33	parlare di qualcosa	v	parlare	mówić o	mówić o + miejscownik	n	di#mind		SPEAK	
+v.ricordarsi	L33	ricordarsi di qualcosa	v	ricordare	pamiętać o, przypomnieć sobie	pamiętać o + miejscownik / biernik	p	di#mind			
+v.dimenticarsi	L33	dimenticarsi di qualcosa	v	dimenticare	zapomnieć o	zapomnieć o + miejscownik	p	di#mind			
+v.accorgersi	L33	accorgersi di qualcosa	v	accorgersi	zauważyć	zauważyć + biernik (bez przyimka)	n	di#other			
+v.occuparsi	L33	occuparsi di qualcosa	v	occupare	zajmować się	zajmować się + narzędnik	n	di#other			
+v.fidarsi	L33	fidarsi di qualcuno	v	fidare	ufać	ufać + celownik	n	di#other			
+v.trattarsi	L33	si tratta di qualcosa	v	trattare	chodzić o, dotyczyć	chodzić o + biernik	n	di#other			
+v.rendersi.conto	L33	rendersi conto di qualcosa	phr	conto	zdawać sobie sprawę z	zdawać sobie sprawę z + dopełniacz	n	di#mind			
+v.innamorarsi	L34	innamorarsi di qualcuno	v	innamorare	zakochać się w	zakochać się w + miejscownik	n	di#verb			
+v.preoccuparsi	L34	preoccuparsi di qualcosa	v	preoccupare	martwić się o, przejmować się	martwić się o + biernik	n	di#verb			
+v.avere.bisogno	L34	avere bisogno di qualcosa	phr	bisogno	potrzebować	potrzebować + dopełniacz (bez przyimka)	n	di#avere			
+v.avere.paura	L34	avere paura di qualcosa	phr	paura	bać się	bać się + dopełniacz (bez przyimka)	n	di#avere			
+v.avere.voglia	L34	avere voglia di qualcosa	phr	voglia	mieć ochotę na	mieć ochotę na + biernik	n	di#avere			
+v.vivere.di	L34	vivere di qualcosa	v	vivere	żyć z, utrzymywać się z	żyć z + dopełniacz	p	di#verb			
+v.soffrire	L34	soffrire di qualcosa	v	soffrire	cierpieć na	cierpieć na + biernik	n	di#verb			
+v.ridere	L34	ridere di qualcosa	v	ridere	śmiać się z	śmiać się z + dopełniacz	n	di#verb			
+v.fare.a.meno	L34	fare a meno di qualcosa	phr	meno	obejść się bez	obejść się bez + dopełniacz	n	di#verb			
+v.dipendere	L35	dipendere da qualcosa	v	dipendere	zależeć od	zależeć od + dopełniacz	y	da			
+v.guarire	L35	guarire da una malattia	v	guarire	wyzdrowieć z	wyzdrowieć z + dopełniacz	p	da			
+v.credere.in	L35	credere in qualcosa	v	credere	wierzyć w	wierzyć w + biernik	y	in		BELIEVE	
+v.consistere	L35	consistere in qualcosa	v	consistere	polegać na	polegać na + miejscownik	n	in			
+v.contare.su	L35	contare su qualcuno	v	contare	liczyć na	liczyć na + biernik	y	su			
+v.sposarsi	L35	sposarsi con qualcuno	v	sposare	ożenić się z, wyjść za	ożenić się z + narzędnik	y	con			
+v.litigare	L35	litigare con qualcuno	v	litigare	kłócić się z	kłócić się z + narzędnik	y	con			
+v.essere.accordo	L35	essere d'accordo con qualcuno	phr	accordo	zgadzać się z	zgadzać się z + narzędnik	y	con			
+v.pensare.di	L36	pensare di + infinito	v	pensare	sądzić, zamierzać	sądzić / zamierzać + bezokolicznik	n	di		THINK	
+v.credere.di	L36	credere di + infinito	v	credere	wierzyć, że; sądzić	sądzić, że	n	di		BELIEVE	
+v.chiedere.a	L36	chiedere a qualcuno	v	chiedere	zapytać kogoś, poprosić kogoś	zapytać + biernik / poprosić + biernik	n	a		ASK	
+v.chiedere.di	L36	chiedere di qualcuno / di + infinito	v	chiedere	pytać o kogoś, prosić o	pytać o + biernik	n	di		ASK	
+v.parlare.con	L36	parlare con qualcuno	v	parlare	rozmawiać z	rozmawiać z + narzędnik	y	con		SPEAK	
+v.partire.per	L36	partire per + miejsce	v	partire	wyjechać do	wyjechać do + dopełniacz	n	per			
+v.partire.da	L36	partire da + miejsce	v	partire	wyjechać z	wyjechać z + dopełniacz	y	da			
+v.entrare.in	L37	entrare in un luogo	v	entrare	wejść do	wejść do + dopełniacz	n	in#move			
+v.uscire.da	L37	uscire da un luogo	v	uscire	wyjść z	wyjść z + dopełniacz	y	da#move			
+v.salire.su	L37	salire su un mezzo	v	salire	wsiąść do, wejść na	wsiąść do + dopełniacz	n	su#move			
+v.scendere.da	L37	scendere da un mezzo	v	scendere	wysiąść z, zejść z	wysiąść z + dopełniacz	y	da#move			
+v.passare.da	L37	passare da qualcuno / da un luogo	v	passare	wpaść do, przejść przez	wpaść do + dopełniacz	n	da#move			
+v.tornare.a	L37	tornare a casa	v	tornare	wrócić do	wrócić do + dopełniacz	y	a#move			
+v.tornare.da	L37	tornare da un luogo / da qualcuno	v	tornare	wrócić z, wrócić od	wrócić z + dopełniacz	y	da#move			
+adj.contento	L39	contento di qualcosa	adj	contento	zadowolony z	zadowolony z + dopełniacz	n	di#emotion			
+adj.pieno	L39	pieno di qualcosa	adj	pieno	pełen	pełen + dopełniacz (bez przyimka)	n	di#state			
+adj.capace	L39	capace di + infinito	adj	capace	zdolny do	zdolny do + dopełniacz	n	di#state			
+adj.stanco	L39	stanco di qualcosa	adj	stanco	zmęczony czymś, mieć dość	zmęczony + narzędnik	n	di#emotion			
+adj.sicuro	L39	sicuro di qualcosa	adj	sicuro	pewny	pewny + dopełniacz (bez przyimka)	n	di#state			
+adj.orgoglioso	L39	orgoglioso di qualcosa	adj	orgoglioso	dumny z	dumny z + dopełniacz	n	di#emotion			
+adj.geloso	L39	geloso di qualcuno	adj	geloso	zazdrosny o	zazdrosny o + biernik	n	di#emotion			
+adj.curioso	L39	curioso di + infinito	adj	curioso	ciekawy	ciekawy + dopełniacz (bez przyimka)	n	di#emotion			
+adj.interessato	L40	interessato a qualcosa	adj	interessare	zainteresowany czymś	zainteresowany + narzędnik	n	a			
+adj.abituato	L40	abituato a qualcosa	adj	abituare	przyzwyczajony do	przyzwyczajony do + dopełniacz	y	a			
+adj.simile	L40	simile a qualcosa	adj	simile	podobny do	podobny do + dopełniacz	y	a			
+adj.diverso	L40	diverso da qualcosa	adj	diverso	inny niż, różny od	inny niż / różny od	p	da			
+adj.contrario	L40	contrario a qualcosa	adj	contrario	przeciwny czemuś	przeciwny + celownik	y	a			
+adj.allergico	L40	allergico a qualcosa	adj	allergico	uczulony na	uczulony na + biernik	n	a			
+adj.arrabbiato	L40	arrabbiato con qualcuno	adj	arrabbiato	zły na kogoś	zły na + biernik	n	con			
+adj.bravo	L40	bravo in qualcosa	adj	bravo	dobry w	dobry w + miejscownik	y	in			
+adj.pronto	L40	pronto a + infinito / pronto per qualcosa	adj	pronto	gotowy do, gotowy na	gotowy do + dopełniacz / na + biernik	p	a			
+n.motivo	L41	il motivo di qualcosa	n	motivo	powód czegoś	powód + dopełniacz	n	di			
+n.idea	L41	l'idea di + infinito	n	idea	pomysł na, myśl o	pomysł na + biernik	n	di			
+n.possibilita	L41	la possibilità di + infinito	n	possibilità	możliwość + bezokolicznik	możliwość + dopełniacz	n	di			
+n.occasione	L41	l'occasione di + infinito	n	occasione	okazja do	okazja do + dopełniacz	n	di			
+n.risposta	L41	la risposta a qualcosa	n	risposta	odpowiedź na	odpowiedź na + biernik	n	a			
+n.soluzione	L41	la soluzione a un problema	n	soluzione	rozwiązanie czegoś	rozwiązanie + dopełniacz	n	a			
+n.differenza	L41	la differenza tra / fra due cose	n	differenza	różnica między	różnica między + narzędnik	y	tra			
+n.richiesta	L41	la richiesta di qualcosa	n	richiesta	prośba o	prośba o + biernik	n	di			
+v.volere	L43	volere + infinito	v	volere	chcieć	chcieć + bezokolicznik	y	Ø#modal			
+v.potere	L43	potere + infinito	v	potere	móc	móc + bezokolicznik	y	Ø#modal			
+v.dovere	L43	dovere + infinito	v	dovere	musieć	musieć + bezokolicznik	y	Ø#modal			
+v.sapere.inf	L43	sapere + infinito	v	sapere	umieć	umieć + bezokolicznik	y	Ø#modal			
+v.preferire	L43	preferire + infinito	v	preferire	woleć	woleć + bezokolicznik	y	Ø#other			
+v.desiderare	L43	desiderare + infinito	v	desiderare	pragnąć	pragnąć + bezokolicznik	y	Ø#other			
+v.lasciare	L43	lasciare + infinito	v	lasciare	pozwolić	pozwolić + bezokolicznik	y	Ø#other			
+v.fare.caus	L43	fare + infinito (kauzatywne)	v	fare	kazać, sprawić, że	kazać + bezokolicznik	y	Ø#other			
+v.cominciare	L44	cominciare a + infinito	v	cominciare	zacząć	zacząć + bezokolicznik	n	a#start			
+v.continuare	L44	continuare a + infinito	v	continuare	dalej coś robić	nadal + czasownik	n	a#start			
+v.riuscire	L44	riuscire a + infinito	v	riuscire	udać się, potrafić	udać się + bezokolicznik	n	a#start			
+v.imparare	L44	imparare a + infinito	v	imparare	nauczyć się	nauczyć się + bezokolicznik	n	a#help			
+v.andare.a	L44	andare a + infinito	v	andare	pójść zrobić coś	pójść + bezokolicznik	n	a#help			
+v.aiutare	L44	aiutare qualcuno a + infinito	v	aiutare	pomóc w, pomóc zrobić	pomóc + bezokolicznik	n	a#help			
+v.invitare	L44	invitare qualcuno a + infinito	v	invitare	zaprosić do	zaprosić do + dopełniacz	y	a#help			
+v.provare	L44	provare a + infinito	v	provare	próbować	próbować + bezokolicznik	n	a#start			
+v.finire.di	L45	finire di + infinito	v	finire	skończyć	skończyć + bezokolicznik	n	di#end			
+v.smettere	L45	smettere di + infinito	v	smettere	przestać	przestać + bezokolicznik	n	di#end			
+v.cercare.di	L45	cercare di + infinito	v	cercare	starać się, próbować	starać się + bezokolicznik	n	di#end			
+v.decidere	L45	decidere di + infinito	v	decidere	zdecydować	zdecydować + bezokolicznik	n	di#decide			
+v.sperare	L45	sperare di + infinito	v	sperare	mieć nadzieję	mieć nadzieję, że	n	di#decide			
+v.dimenticare.di	L45	dimenticare di + infinito	v	dimenticare	zapomnieć	zapomnieć + bezokolicznik	n	di#end			
+v.permettere	L45	permettere a qualcuno di + infinito	v	permettere	pozwolić komuś	pozwolić + bezokolicznik	n	di#decide			
+v.promettere	L45	promettere di + infinito	v	promettere	obiecać	obiecać + bezokolicznik	n	di#decide			
+v.dire.di	L45	dire a qualcuno di + infinito	v	dire	kazać komuś, powiedzieć komuś, żeby	powiedzieć komuś, żeby + czasownik	n	di#decide			
+v.mettersi.a	L46	mettersi a + infinito	v	mettere	zabrać się do, zacząć	zacząć + bezokolicznik	n	a			
+v.stare.per	L46	stare per + infinito	v	stare	zaraz (coś zrobić), właśnie ma	właśnie ma + bezokolicznik	n	per			
+v.rifiutarsi	L46	rifiutarsi di + infinito	v	rifiutare	odmówić	odmówić + bezokolicznik	n	di			
+v.avere.intenzione	L46	avere intenzione di + infinito	phr	intenzione	mieć zamiar	mieć zamiar + bezokolicznik	n	di			
+fix.di.solito	L25	di solito	loc	solito	zwykle, zazwyczaj	zwykle (przysłówek, bez przyimka)	n	di#fix			
+fix.di.nuovo	L25	di nuovo	loc	nuovo	znowu, ponownie	znowu (przysłówek)	n	di#fix			
+fix.per.fortuna	L25	per fortuna	loc	fortuna	na szczęście	na szczęście (na + miejscownik)	n	per#fix	SG-LUCK		
+fix.per.caso	L25	per caso	loc	caso	przypadkiem	przypadkiem (narzędnik)	n	per#fix			
+fix.per.esempio	L25	per esempio	loc	esempio	na przykład	na przykład (na + biernik)	n	per#fix			
+fix.a.volte	L25	a volte	loc	volta	czasami	czasami (przysłówek)	n	a#fix	SG-FREQ		
+fix.a.lungo	L25	a lungo	loc	lungo	długo	długo (przysłówek)	n	a#fix			
+fix.in.ritardo	L25	in ritardo	loc	ritardo	spóźniony, z opóźnieniem	spóźniony (bez przyimka)	n	in#fix	SG-PUNCT		
+fix.in.anticipo	L49	in anticipo	loc	anticipo	wcześniej, przed czasem	przed czasem	n	Ø	SG-PUNCT		yes
+fix.in.orario	L55	in orario	loc	orario	punktualnie, zgodnie z rozkładem	punktualnie (przysłówek)	n	Ø	SG-PUNCT		yes
+fix.in.tempo	L57	in tempo	loc	tempo	na czas (fare in tempo = zdążyć)	na czas (na + biernik)	n	Ø	SG-PUNCT		yes
+fix.da.solo	L48	da solo / da sola	loc	solo	sam, sama (bez pomocy)	sam (przymiotnik, bez przyimka)	n	Ø			yes
+fix.di.sicuro	L50	di sicuro	loc	sicuro	na pewno	na pewno (na + biernik)	n	Ø	SG-SURE		yes
+fix.per.sempre	L56	per sempre	loc	sempre	na zawsze	na zawsze (na + przysłówek)	n	Ø			yes
+fix.in.realta	L58	in realtà	loc	realtà	w rzeczywistości, tak naprawdę	w rzeczywistości	y	Ø			yes
+fix.al.massimo	L59	al massimo	loc	massimo	najwyżej, co najwyżej	najwyżej (przysłówek)	n	Ø			yes
+loc.grazie.a	L52	grazie a	loc	grazie	dzięki	dzięki + celownik	y	Ø#set	SG-CAUSE		
+loc.a.proposito.di	L52	a proposito di	loc	proposito	à propos, skoro mowa o	à propos + dopełniacz	n	Ø#set	SG-TOPIC		
+loc.secondo	L52	secondo	loc	secondo	według	według + dopełniacz	y	Ø#set	SG-BASIS	OPINION	
+loc.tranne	L52	tranne	loc	tranne	oprócz, z wyjątkiem	oprócz + dopełniacz	y	Ø#set	SG-EXCEPT		
+loc.in.caso.di	L52	in caso di	loc	caso	w razie	w razie + dopełniacz	n	Ø#misc			
+loc.a.seconda.di	L52	a seconda di	loc	seconda	zależnie od	zależnie od + dopełniacza	n	Ø#misc			
+loc.per.via.di	L53	per via di	loc	via	z powodu	z powodu + dopełniacza	n	Ø#set	SG-CAUSE		
+loc.riguardo.a	L53	riguardo a	loc	riguardo	w sprawie, odnośnie do	odnośnie do + dopełniacza	y	Ø#set	SG-TOPIC		
+loc.in.base.a	L53	in base a	loc	base	na podstawie	na podstawie + dopełniacza	n	Ø#set	SG-BASIS		
+loc.eccetto	L53	eccetto	loc	eccetto	z wyjątkiem	z wyjątkiem + dopełniacza	y	Ø#set	SG-EXCEPT		
+loc.invece.di	L53	invece di	loc	invece	zamiast	zamiast + dopełniacza	n	Ø#set	SG-INSTEAD		
+loc.rispetto.a	L53	rispetto a	loc	rispetto	w porównaniu z	w porównaniu z + narzędnik	n	Ø#misc			
+loc.a.differenza.di	L53	a differenza di	loc	differenza	w odróżnieniu od	w odróżnieniu od + dopełniacza	n	Ø#misc			
+loc.in.seguito.a	L54	in seguito a	loc	seguito	w następstwie, po	w następstwie + dopełniacza	n	Ø#set	SG-CAUSE		
+loc.a.parte	L54	a parte	loc	parte	poza, nie licząc	poza + narzędnik	y	Ø#set	SG-EXCEPT		
+loc.al.posto.di	L54	al posto di	loc	posto	zamiast, w miejsce	w miejsce + dopełniacza	n	Ø#set	SG-INSTEAD		
+loc.oltre.a	L54	oltre a	loc	oltre	oprócz, poza	oprócz + dopełniacz	n	Ø#misc			
+loc.nonostante	L54	nonostante	loc	nonostante	mimo	mimo + dopełniacz	y	Ø#misc			
+loc.tramite	L54	tramite	loc	tramite	za pośrednictwem	za pośrednictwem + dopełniacza	y	Ø#misc			
+loc.presso	L54	presso	loc	presso	u, w	u + dopełniacz	y	Ø#misc			
+loc.a.causa.di	L28	a causa di	loc	causa	z powodu	z powodu + dopełniacza	n	Ø	SG-CAUSE		yes
+loc.sopra	L14	sopra	loc	sopra	nad, na	nad + narzędnik / na + miejscownik	y	Ø	TS-SPACE		yes
+loc.davanti.a	L15	davanti a	loc	davanti	przed	przed + narzędnik	n	Ø	TS-SPACE		yes
+loc.vicino.a	L16	vicino a	loc	vicino	blisko	blisko + dopełniacza	n	Ø	TS-SPACE		yes
+loc.dentro	L17	dentro	loc	dentro	wewnątrz, w	wewnątrz + dopełniacza	y	Ø	TS-SPACE		yes
+loc.in.cima.a	L18	in cima a	loc	cima	na szczycie	na szczycie + dopełniacza	n	Ø	TS-SPACE		yes
+loc.sotto	L31	sotto	loc	sotto	pod	pod + narzędnik	y	Ø	TS-SPACE		yes
+loc.dietro	L32	dietro	loc	dietro	za, z tyłu	za + narzędnik	y	Ø	TS-SPACE		yes
+loc.lontano.da	L33	lontano da	loc	lontano	daleko od	daleko od + dopełniacza	y	Ø	TS-SPACE		yes
+loc.fuori	L34	fuori	loc	fuori	na zewnątrz, poza	na zewnątrz + dopełniacza	y	Ø	TS-SPACE		yes
+loc.accanto.a	L35	accanto a	loc	accanto	obok	obok + dopełniacza	n	Ø	TS-SPACE		yes
+loc.di.fronte.a	L40	di fronte a	loc	fronte	naprzeciw	naprzeciw + dopełniacza	n	Ø	TS-SPACE		yes
+loc.in.mezzo.a	L41	in mezzo a	loc	mezzo	pośrodku, w środku	pośród + dopełniacza	n	Ø	TS-SPACE		yes
+loc.intorno.a	L43	intorno a	loc	intorno	wokół	wokół + dopełniacza	n	Ø	TS-SPACE		yes
+loc.in.fondo.a	L44	in fondo a	loc	fondo	na końcu, na dnie	na końcu + dopełniacza	n	Ø	TS-SPACE		yes
+loc.a.destra.di	L45	a destra di	loc	destra	na prawo od	na prawo od + dopełniacza	n	Ø	TS-SPACE		yes
+loc.a.sinistra.di	L46	a sinistra di	loc	sinistra	na lewo od	na lewo od + dopełniacza	n	Ø	TS-SPACE		yes
+loc.prima.di	L20	prima di	loc	prima	przed	przed + narzędnik	n	Ø	TS-TIME		yes
+loc.dopo	L22	dopo	loc	dopo	po	po + miejscownik	y	Ø	TS-TIME		yes
+loc.durante	L24	durante	loc	durante	podczas	podczas + dopełniacza	y	Ø	TS-TIME		yes
+loc.fino.a	L30	fino a	loc	fino	aż do, do	do + dopełniacz	y	Ø	TS-TIME		yes
+loc.entro	L37	entro	loc	entro	najpóźniej do, w ciągu	do + dopełniacz	n	Ø	TS-TIME		yes
+loc.verso	L39	verso	loc	verso	około, ku	około + dopełniacz	y	Ø	TS-TIME		yes

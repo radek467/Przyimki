@@ -1,0 +1,29 @@
+{
+ "part": "L07",
+ "title": "per",
+ "rule": [
+  "<b>Per</b> stawiasz przed miastem, do którego jedziesz, po *partire* i po *treno*, *volo*, *biglietto* (*parto per Milano*, *un biglietto per Firenze*), przed odbiorcą przy rzeczowniku (*un regalo per te*), przed okresem skończonym albo planowanym (*ho lavorato lì per sei mesi*, *una camera per tre notti*), po *grazie* (*grazie per l'aiuto*), w *per me* („moim zdaniem”), przed kanałem kontaktu (*per email*, *per telefono*, *per posta*) i w *per cento*.",
+  "Granice: po *andare* i *arrivare* przed miastem stoi *a* (*vado a Torino*), a pociąg z miasta to *il treno da Roma*; *dare*, *regalare*, *mandare*, *scrivere* i *telefonare* łączą się z *a* (*do le chiavi ad Anna*); przy czynności, która trwa do dziś, stoi *da* (*abito qui da tre anni*), a przy czasie potrzebnym na całość – *in* (*l'ho letto in due giorni*).",
+  "Inne granice: *grazie a Marco* to „dzięki Marcowi”, *da me* to „u mnie”, *a me piace* stoi przy *piacere*, pojazd to *in autobus*, stosunek to *tre su dieci*, a po procencie rzecz bierze *di* (*il venti per cento di sconto*). Przy czasie trwania *per* można pominąć, po *grazie* można dać *di*, zamiast *per me* – *secondo me*, a zamiast *per email* – *via email*."
+ ],
+ "examples": [
+  {
+   "it": "Parto per Roma, ma mia sorella arriva da Roma con il treno delle sei.",
+   "pl": "Wyjeżdżam do Rzymu, a moja siostra przyjeżdża z Rzymu pociągiem o szóstej."
+  },
+  {
+   "it": "Ho un regalo per Anna: glielo do stasera. / Ho dato le chiavi ad Anna.",
+   "pl": "Mam prezent dla Anny: dam jej go dziś wieczorem. / Dałem Annie klucze."
+  },
+  {
+   "it": "Ho abitato a Roma per tre anni. / Abito a Bari da tre anni.",
+   "pl": "Mieszkałem w Rzymie przez trzy lata. / Mieszkam w Bari od trzech lat."
+  },
+  {
+   "it": "Grazie per l'aiuto. / Grazie a Marco ho finito in tempo.",
+   "pl": "Dziękuję za pomoc. / Dzięki Marcowi skończyłem na czas."
+  }
+ ],
+ "contrast": "Polskie „do”, „dla”, „przez” i „za” prowadzą czasem do *per*, a czasem nie. „Do Rzymu” to *per Roma* po *partire* i *treno*, ale *a Roma* po *andare*. „Dla Anny” przy rzeczowniku to *per Anna*, ale „dać Annie” to *dare ad Anna*. „Przez trzy lata” to *per tre anni*, ale „od trzech lat” to *da tre anni*, a „w dwa dni” to *in due giorni*. „Dziękuję za” to *grazie per*, ale „dzięki komuś” to *grazie a*. „Mailem” to *per email*, nie *con email*.",
+ "induction": null
+}

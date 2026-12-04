@@ -1,0 +1,29 @@
+{
+ "part": "L05",
+ "title": "con",
+ "rule": [
+  "<b>Con</b> stawiasz przed osobą, z którą coś robisz (*esco con Marta*, *con me*), przed narzędziem lub środkiem (*pago con la carta*, *con dieci euro*), sposobem (*con calma*), dodatkiem do dania (*un tè con il limone*) i okolicznością (*con questo tempo*).",
+  "*Con* nie pasuje, gdy jesteś u kogoś (*da me*), gdy coś jest zawartością (*una bottiglia d'acqua*) i przy pojeździe bez rodzajnika (*in treno*). Nie ma go też w *a mano*, *in fretta*, *grazie a Marta* ani po *sposare* i *pagare il conto*.",
+  "Polski narzędnik bez przyimka („nożem”, „kartą”) zwykle oznacza *con*, ale polskie „z” już nie zawsze. Najpierw sprawdź czasownik, potem to, czy chodzi o towarzystwo, narzędzie czy zawartość."
+ ],
+ "examples": [
+  {
+   "it": "Pago il conto con la carta.",
+   "pl": "Płacę rachunek kartą."
+  },
+  {
+   "it": "Vieni con me? / Stasera la cena è da me.",
+   "pl": "Idziesz ze mną? / Dziś kolacja jest u mnie."
+  },
+  {
+   "it": "una tazza di tè / un tè con il limone",
+   "pl": "filiżanka herbaty / herbata z cytryną"
+  },
+  {
+   "it": "Si è sposata con Luca. / Ha sposato Luca.",
+   "pl": "Wyszła za Lucę. (dwa sposoby)"
+  }
+ ],
+ "contrast": "Polski narzędnik kusi, żeby nic nie wstawić: *taglio il pane con il coltello*, a pojazd bez rodzajnika to *in treno* (z rodzajnikiem *con il treno*). Polskie „z” kusi, żeby wszędzie dać *con*: *una bottiglia d'acqua*, *ha sposato Luca*, *con l'aiuto di Marta*, ale *grazie a Marta*. „Za” przy cenie to *per*: *ho pagato venti euro per la maglietta*. „W taką pogodę” to *con questo tempo*, bo *in questo tempo* znaczy „w tym okresie”.",
+ "induction": null
+}

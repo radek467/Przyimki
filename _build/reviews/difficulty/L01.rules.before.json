@@ -1,0 +1,78 @@
+{
+  "part": "L01",
+  "title": "Czym jest przyimek + di",
+  "rule": [
+    "Przyimek to krótkie słowo, które łączy dwa wyrazy i mówi, jaki jest między nimi związek.",
+    "<b>Di</b> łączy rzeczownik z właścicielem, materiałem lub zawartością: *la macchina di Luca*, *una borsa di pelle*, *un bicchiere d'acqua*.",
+    "Z *di* mówisz też, skąd jesteś: *sono di Cracovia*."
+  ],
+  "examples": [
+    {
+      "it": "la macchina di Luca",
+      "pl": "samochód Luki"
+    },
+    {
+      "it": "una borsa di pelle",
+      "pl": "torba ze skóry"
+    },
+    {
+      "it": "Sono di Cracovia.",
+      "pl": "Jestem z Krakowa."
+    },
+    {
+      "it": "Di chi è questa borsa?",
+      "pl": "Czyja to torba?"
+    }
+  ],
+  "contrast": "Po polsku wystarczy dopełniacz (*samochód Luki*) albo „z” (*torba ze skóry*), a po włosku stawiasz *di*: *la macchina di Luca*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "la macchina di Luca",
+        "pl": "samochód Luki"
+      },
+      {
+        "it": "la porta di casa",
+        "pl": "drzwi domu"
+      },
+      {
+        "it": "una borsa di pelle",
+        "pl": "torba ze skóry"
+      },
+      {
+        "it": "un bicchiere d'acqua",
+        "pl": "szklanka wody"
+      },
+      {
+        "it": "Sono di Cracovia.",
+        "pl": "Jestem z Krakowa."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Po polsku każda z tych par wymaga innej formy: Luki, domu, ze skóry, wody, z Krakowa. Co robi po włosku to samo zadanie we wszystkich pięciu?",
+        "options": [
+          "jedno małe słowo bez zmiany rzeczownika",
+          "różne końcówki rzeczowników",
+          "pięć różnych przyimków"
+        ],
+        "answer": "jedno małe słowo bez zmiany rzeczownika"
+      },
+      {
+        "q": "Zgadnij na podstawie przykładów: jak powiesz „zdjęcie Anny”?",
+        "options": [
+          "la foto Anna di",
+          "la foto di Anna",
+          "la foto Anni"
+        ],
+        "answer": "la foto di Anna"
+      }
+    ],
+    "rule_options": [
+      "Przyimek *di* łączy rzeczownik z jego właścicielem, materiałem albo zawartością; rzeczownik nie zmienia końcówki.",
+      "Przyimek *di* stawiasz tylko po czasownikach i zawsze znaczy „o”.",
+      "Przyimek *di* zastępuje rodzajnik i znaczy „w”."
+    ],
+    "answer": "Przyimek *di* łączy rzeczownik z jego właścicielem, materiałem albo zawartością; rzeczownik nie zmienia końcówki."
+  }
+}

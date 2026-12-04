@@ -1,0 +1,29 @@
+{
+ "part": "L13",
+ "title": "Kiedy rodzajnik znika, a kiedy jest",
+ "rule": [
+  "Bez rodzajnika stoją: kraj w liczbie pojedynczej bez określenia (*in Italia*), sam język (*in italiano*), *a scuola*, *in casa*, sam miesiąc (*a giugno*), imię (*da Marco*) i krewny w liczbie pojedynczej z *mio*, *mia* (*a mia madre*).",
+  "Z rodzajnikiem stoją: kraj w liczbie mnogiej albo z określeniem (*negli Stati Uniti*), język z określeniem (*nell'italiano di Roma*), data i rok (*il 5 maggio*, *nel 2019*), zawód (*dal medico*), krewni w liczbie mnogiej i *loro* (*alle mie zie*, *al loro padre*).",
+  "Nieokreśloną ilość wyrażasz przez *del pane* albo *un po' di pane*, a po *un po'* stoi samo *di*."
+ ],
+ "examples": [
+  {
+   "it": "Vivo in Italia.",
+   "pl": "Mieszkam we Włoszech."
+  },
+  {
+   "it": "Vado negli Stati Uniti.",
+   "pl": "Jadę do Stanów Zjednoczonych."
+  },
+  {
+   "it": "Scrivo a mia madre.",
+   "pl": "Piszę do mamy."
+  },
+  {
+   "it": "Torno il 12 giugno.",
+   "pl": "Wracam 12 czerwca."
+  }
+ ],
+ "contrast": "Po polsku rodzajników nie ma, a polskie „do” i „od … do” kuszą złym przyimkiem: nie *vado a Paola*, tylko *vado da Paola*; nie *da 2 a 9 marzo*, tylko *dal 2 al 9 marzo*.",
+ "induction": null
+}

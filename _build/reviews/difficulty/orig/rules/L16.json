@@ -1,0 +1,29 @@
+{
+ "part": "L16",
+ "title": "da + osoba, sklep, firma",
+ "rule": [
+  "Gdy idziesz do kogoś, jesteś u kogoś albo przychodzisz do kogoś, mówisz <b>da</b> + osoba: *vado da Marco*, *sto da Marco*, *vengo da te*.",
+  "Przed zawodem i sklepem prowadzonym przez osobę *da* zlewa się z rodzajnikiem: *dal medico*, *dalla dentista*, *dal panettiere*, *dai nonni*.",
+  "Przed imieniem i przed krewnym w liczbie pojedynczej z *mio*, *mia* rodzajnika nie ma: *da Marco*, *da mia zia*; *da Marco* to to samo co *a casa di Marco*."
+ ],
+ "examples": [
+  {
+   "it": "Vado da Marco.",
+   "pl": "Idę do Marka."
+  },
+  {
+   "it": "Compro il pane dal panettiere.",
+   "pl": "Kupuję chleb u piekarza."
+  },
+  {
+   "it": "Sto dai miei genitori.",
+   "pl": "Jestem u rodziców."
+  },
+  {
+   "it": "Vengo da te alle otto.",
+   "pl": "Przyjdę do ciebie o ósmej."
+  }
+ ],
+ "contrast": "Po polsku mówisz „do Marka”, „u Marka”, „do lekarza” i „u dziadków”, więc używasz różnych przyimków. Po włosku w każdym z tych zdań stoi *da*: nie *a Marco*, nie *al medico*.",
+ "induction": null
+}

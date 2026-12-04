@@ -1,0 +1,82 @@
+{
+  "part": "L10",
+  "title": "a i di zlane z rodzajnikiem",
+  "rule": [
+    "Gdy po *a* albo *di* stoi rodzajnik określony, przyimek i rodzajnik łączą się w jedno słowo, formę zlaną (*preposizione articolata*): *a + il = al*, *di + la = della*.",
+    "Najpierw ustal rodzajnik rzeczownika, potem połącz go z przyimkiem: *al, allo, all', alla, ai, agli, alle* oraz *del, dello, dell', della, dei, degli, delle*.",
+    "Bez rodzajnika nie ma formy zlanej: przed imieniem, nazwą miasta i *casa* w znaczeniu „mój dom” zostaje samo *a* albo *di* (*scrivo a Laura*, *la casa di Luca*, *torno a casa*)."
+  ],
+  "examples": [
+    {
+      "it": "Vado al mare.",
+      "pl": "Jadę nad morze."
+    },
+    {
+      "it": "Telefono agli amici.",
+      "pl": "Dzwonię do przyjaciół."
+    },
+    {
+      "it": "il libro del professore",
+      "pl": "książka profesora"
+    },
+    {
+      "it": "la casa della nonna",
+      "pl": "dom babci"
+    }
+  ],
+  "contrast": "Po polsku mówisz „do kina” i „książka profesora”, bez rodzajnika. Po włosku rzeczownik zwykle ma rodzajnik, a ten zlewa się z przyimkiem: *al cinema*, *del professore*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "Vado a Roma.",
+        "pl": "Jadę do Rzymu."
+      },
+      {
+        "it": "Vado al mare.",
+        "pl": "Jadę nad morze."
+      },
+      {
+        "it": "Telefono agli amici.",
+        "pl": "Dzwonię do przyjaciół."
+      },
+      {
+        "it": "la casa di Luca",
+        "pl": "dom Luki"
+      },
+      {
+        "it": "la casa del vicino",
+        "pl": "dom sąsiada"
+      },
+      {
+        "it": "la casa della nonna",
+        "pl": "dom babci"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Przewidź na podstawie przykładów: jak powiesz „idę na stadion” (*a + lo stadio*)?",
+        "options": [
+          "Vado a lo stadio.",
+          "Vado al stadio.",
+          "Vado allo stadio."
+        ],
+        "answer": "Vado allo stadio."
+      },
+      {
+        "q": "Ktoś twierdzi: „po *a* i *di* zawsze stoi forma zlana”. Który przykład temu przeczy?",
+        "options": [
+          "Vado al mare.",
+          "la casa di Luca",
+          "Telefono agli amici."
+        ],
+        "answer": "la casa di Luca"
+      }
+    ],
+    "rule_options": [
+      "Gdy po *a* albo *di* stoi rodzajnik określony, oba słowa zlewają się w jedną formę: *a + il = al*, *di + la = della*. Bez rodzajnika (*a Roma*, *di Luca*) zostaje sam przyimek.",
+      "Przyimek *a* albo *di* zawsze stoi osobno, a rodzajnik dopisujemy po nim: *a il mare*.",
+      "Po *a* i *di* zawsze stoi forma zlana, także przed imieniem: *al Marco*, *del Luca*."
+    ],
+    "answer": "Gdy po *a* albo *di* stoi rodzajnik określony, oba słowa zlewają się w jedną formę: *a + il = al*, *di + la = della*. Bez rodzajnika (*a Roma*, *di Luca*) zostaje sam przyimek."
+  }
+}

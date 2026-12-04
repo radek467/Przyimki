@@ -1,0 +1,82 @@
+{
+  "part": "L20",
+  "title": "Punkt w czasie",
+  "rule": [
+    "Przy punkcie w czasie święto i godzina dostają <b>a</b> (*a Natale*, *alle otto*), a rok i pora roku dostają *in* (*nel 1990*, *in estate*).",
+    "Zwykłą porę dnia wyraża *di* (*di sera*), data ma rodzajnik *il* (*il 5 maggio*), a dzień tygodnia stoi bez przyimka (*lunedì vado dal dentista*).",
+    "Po polsku prawie wszędzie mówisz „w” albo „o”, więc polski nie podpowie ci wyboru."
+  ],
+  "examples": [
+    {
+      "it": "A Natale vado dai nonni.",
+      "pl": "Na Boże Narodzenie jadę do dziadków."
+    },
+    {
+      "it": "Alle otto parto.",
+      "pl": "O ósmej wyjeżdżam."
+    },
+    {
+      "it": "Mia madre è nata nel 1962.",
+      "pl": "Moja mama urodziła się w 1962 roku."
+    },
+    {
+      "it": "In estate vado al mare.",
+      "pl": "Latem jeżdżę nad morze."
+    }
+  ],
+  "contrast": "Po polsku „w poniedziałek”, „w 1990” i „w lecie” zaczynają się od „w”. Po włosku jest *lunedì* bez przyimka, *nel 1990* i *in estate*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "A Natale vado dai nonni.",
+        "pl": "Na Boże Narodzenie jadę do dziadków."
+      },
+      {
+        "it": "Alle otto parto.",
+        "pl": "O ósmej wyjeżdżam."
+      },
+      {
+        "it": "Mia madre è nata nel 1962.",
+        "pl": "Moja mama urodziła się w 1962 roku."
+      },
+      {
+        "it": "In estate vado al mare.",
+        "pl": "Latem jeżdżę nad morze."
+      },
+      {
+        "it": "Lunedì vado dal dentista.",
+        "pl": "W poniedziałek idę do dentysty."
+      },
+      {
+        "it": "Di sera studio.",
+        "pl": "Wieczorem się uczę."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Zgadnij na podstawie przykładów: jak powiesz „mój ojciec urodził się w 1958 roku”?",
+        "options": [
+          "Mio padre è nato a 1958.",
+          "Mio padre è nato nel 1958.",
+          "Mio padre è nato di 1958."
+        ],
+        "answer": "Mio padre è nato nel 1958."
+      },
+      {
+        "q": "Zgadnij: jak powiesz „w środę idę do biura” (bez przyimka)?",
+        "options": [
+          "Mercoledì vado in ufficio.",
+          "In mercoledì vado in ufficio.",
+          "A mercoledì vado in ufficio."
+        ],
+        "answer": "Mercoledì vado in ufficio."
+      }
+    ],
+    "rule_options": [
+      "Przyimek zależy od rodzaju wyrażenia: święto i godzina mają *a*, rok i pora roku mają *in*, zwykła pora dnia ma *di*, a dzień tygodnia nie ma przyimka.",
+      "W czasie zawsze stawiasz *in*, tak jak po polsku „w”: *in Natale*, *in lunedì*, *in otto*.",
+      "Przyimek zależy tylko od długości czasu: krótki moment ma *a*, długi okres ma *in*."
+    ],
+    "answer": "Przyimek zależy od rodzaju wyrażenia: święto i godzina mają *a*, rok i pora roku mają *in*, zwykła pora dnia ma *di*, a dzień tygodnia nie ma przyimka."
+  }
+}

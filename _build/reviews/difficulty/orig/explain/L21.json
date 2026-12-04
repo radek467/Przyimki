@@ -1,0 +1,49 @@
+{
+  "part": "L21",
+  "sections": [
+    {
+      "h": "O co chodzi",
+      "p": [
+        "Ta lekcja uczy, jak po włosku powiedzieć, ile czasu coś trwa, od kiedy trwa i za ile się stanie. Do tego służy kilka przyimków: *da*, *per*, *in*, *fra* i słowo *fa*.",
+        "Przykład: *Studio italiano da due anni. Arrivo fra due ore.* – „Uczę się włoskiego od dwóch lat. Będę za dwie godziny.”"
+      ]
+    },
+    {
+      "h": "Jak to jest po polsku",
+      "p": [
+        "Po polsku „za”, „przez” i „od” pasują do kilku sytuacji naraz, więc sam polski przyimek nie podpowiada, który włoski wybrać. Po włosku trzeba najpierw ustalić, czy czynność trwa nadal, czy się skończyła i czy chodzi o przyszłość.",
+        "Dlatego „od dwóch lat” to *da due anni*, „przez dwa lata” to *per due anni*, a „za dwa lata” to *fra due anni*."
+      ]
+    },
+    {
+      "h": "Zasada",
+      "p": [
+        "Najpierw pytasz: czy czynność trwa do dziś? Jeśli tak, stoi *da*: *abito qui da tre anni*. Jeśli się skończyła, stoi *per* albo żaden przyimek: *ho abitato a Roma per tre anni*.",
+        "Gdy mówisz, ile czasu zajęło zrobienie czegoś, stoi *in*: *ho finito in due ore*. Gdy liczysz odstęp od teraz do przyszłości, stoi *fra* albo *tra*: *arrivo fra due ore*. Gdy liczysz wstecz od teraz, dodajesz *fa* po liczbie: *tre anni fa*.",
+        "Gdy mówisz, na jak długo coś zaplanowano, stoi *per*: *ho prenotato per due notti*. Pytania mają ten sam podział: *Da quanto tempo?* („od jak dawna”), *Per quanto tempo?* („na jak długo”), *Fra quanto?* („za ile”) i *Quanto tempo fa?* („ile czasu temu”)."
+      ]
+    },
+    {
+      "h": "Pułapki",
+      "p": [
+        "Nie mów *per due ore* na „za dwie godziny”. *Per* mówi o długości trwania, a „za dwie godziny” to *fra due ore*.",
+        "Nie mów *di due anni* ani *per due anni* na „od dwóch lat”, gdy to nadal trwa. Wtedy stoi *da due anni*.",
+        "W tej lekcji przy *da* czasownik stoi w czasie teraźniejszym: *studio da due anni*. Przy zakończonej czynności używasz *per*: *ho studiato per due anni*.",
+        "Przy zakończonej czynności możesz pominąć *per*: *ho vissuto a Roma due anni*. Obie formy są poprawne.",
+        "Słowo *fa* stoi po liczbie, nie przed nią: *due anni fa*, nie *fa due anni*."
+      ]
+    },
+    {
+      "h": "Przykłady",
+      "p": [
+        "Lavoro in questa banca da tre anni. – Pracuję w tym banku od trzech lat.",
+        "Ho lavorato in Svizzera per sei mesi. – Pracowałem w Szwajcarii sześć miesięcy.",
+        "Il cuoco ha preparato la cena in un'ora. – Kucharz przygotował kolację w godzinę.",
+        "Il treno parte fra dieci minuti. – Pociąg odjeżdża za dziesięć minut.",
+        "Ho visto Paolo due settimane fa. – Widziałem Paola dwa tygodnie temu.",
+        "Ho prenotato per due notti. – Zarezerwowałem na dwie noce.",
+        "Da quanto tempo lavori qui? – Od jak dawna tu pracujesz?"
+      ]
+    }
+  ]
+}

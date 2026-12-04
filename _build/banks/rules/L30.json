@@ -1,0 +1,29 @@
+{
+  "part": "L30",
+  "title": "Gdzie polski ma przyimek, a włoski nie",
+  "rule": [
+    "Po ośmiu czasownikach z tej lekcji dopełnienie stoi bez przyimka, choć po polsku jest „na”, „za”, „do”, „z” albo „o”: <b>aspettare</b>, *guardare*, *pagare*, *chiedere*, *ringraziare*, *sposare*, *frequentare*, *raggiungere*.",
+    "Przyimek pojawia się tylko przy drugim elemencie: osoba przy *chiedere* dostaje <b>a</b> (*chiedo un consiglio a Marta*), a kwota i powód dostają *per*.",
+    "Polskie „czekam na”, „płacę za”, „dotrę do” nie mają tu odpowiednika, więc nie dopisuj przyimka z pamięci."
+  ],
+  "examples": [
+    {
+      "it": "Aspetto il treno delle otto.",
+      "pl": "Czekam na pociąg o ósmej."
+    },
+    {
+      "it": "Pago il caffè alla cassa.",
+      "pl": "Płacę za kawę przy kasie."
+    },
+    {
+      "it": "Chiedo un consiglio a Marta.",
+      "pl": "Proszę Martę o radę."
+    },
+    {
+      "it": "Ringrazio Luca per il regalo.",
+      "pl": "Dziękuję Luce za prezent."
+    }
+  ],
+  "contrast": "Po polsku mówisz *czekam na autobus*, *płacę za kawę*, *patrzę na dom*, *dziękuję za pomoc*, *dotrę do celu*, *żenię się z Eleną*. Po włosku czasownik bierze dopełnienie wprost: *aspetto l'autobus*, *pago il caffè*, *guardo la casa*, *sposo Elena*. Wyjątek to osoba po *chiedere* (*a*) oraz powód i kwota (*per*). Stałe wyrażenia i granice: *guardare qualcuno negli occhi*, *ringraziare qualcuno di/per* + bezokolicznik, a *arrivare* bierze przyimek (*arrivo a Roma*).",
+  "induction": null
+}

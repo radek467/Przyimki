@@ -1,0 +1,91 @@
+{
+  "part": "L27",
+  "title": "Materiał, zawartość, przeznaczenie",
+  "rule": [
+    "Materiał podajesz przez <b>di</b> (też *in*): *un anello d'oro*, *una sedia in ferro*.",
+    "Zawartość wyraża <b>di</b> (*un vaso di fiori*), a przeznaczenie *da* (*un vaso da fiori*, *sala da pranzo*, *camera da letto*, *occhiali da sole*, *scarpe da ginnastica*).",
+    "Wzór, smak i sposób przyrządzenia wprowadza <b>a</b>, często zlane z rodzajnikiem: *a strisce*, *al miele*, *alla bolognese*."
+  ],
+  "examples": [
+    {
+      "it": "un anello d'oro",
+      "pl": "pierścionek ze złota"
+    },
+    {
+      "it": "un vaso di fiori",
+      "pl": "wazon z kwiatami"
+    },
+    {
+      "it": "un vaso da fiori",
+      "pl": "wazon na kwiaty"
+    },
+    {
+      "it": "una torta alla nocciola",
+      "pl": "ciasto orzechowe"
+    }
+  ],
+  "contrast": "Po polsku „pierścionek ze złota” i „wazon z kwiatami” mają to samo „z”, a „wazon na kwiaty” ma „na”. Po włosku: *d'oro* (materiał, też *in oro*), *di fiori* (zawartość), *da fiori* (przeznaczenie).",
+  "induction": {
+    "examples": [
+      {
+        "it": "un anello d'oro",
+        "pl": "pierścionek ze złota"
+      },
+      {
+        "it": "una sedia in ferro",
+        "pl": "krzesło z żelaza"
+      },
+      {
+        "it": "un vaso di fiori",
+        "pl": "wazon z kwiatami w środku"
+      },
+      {
+        "it": "un vaso da fiori",
+        "pl": "wazon przeznaczony na kwiaty"
+      },
+      {
+        "it": "una cravatta a strisce",
+        "pl": "krawat w paski"
+      },
+      {
+        "it": "una torta alla nocciola",
+        "pl": "ciasto orzechowe"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Zgadnij: jak powiesz „pudełko do butów”, kupione puste?",
+        "options": [
+          "una scatola di scarpe",
+          "una scatola da scarpe",
+          "una scatola a scarpe"
+        ],
+        "answer": "una scatola da scarpe"
+      },
+      {
+        "q": "Zgadnij: jak powiesz „obrus w kwiaty”?",
+        "options": [
+          "una tovaglia a fiori",
+          "una tovaglia di fiori",
+          "una tovaglia da fiori"
+        ],
+        "answer": "una tovaglia a fiori"
+      },
+      {
+        "q": "Zgadnij: jak powiesz „koszyk pełen jabłek”?",
+        "options": [
+          "un cesto di mele",
+          "un cesto da mele",
+          "un cesto a mele"
+        ],
+        "answer": "un cesto di mele"
+      }
+    ],
+    "rule_options": [
+      "*Di* podaje materiał i zawartość, *da* przeznaczenie, a *a* wzór, smak i sposób przyrządzenia.",
+      "*Di* podaje wszystko: materiał, zawartość, przeznaczenie i wzór, tak jak polskie „z”.",
+      "*Da* podaje materiał, *di* przeznaczenie, a *a* zawartość."
+    ],
+    "answer": "*Di* podaje materiał i zawartość, *da* przeznaczenie, a *a* wzór, smak i sposób przyrządzenia."
+  }
+}

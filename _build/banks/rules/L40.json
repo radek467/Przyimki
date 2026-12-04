@@ -1,0 +1,29 @@
+{
+  "part": "L40",
+  "title": "Przymiotniki + a, da, con, in",
+  "rule": [
+    "Przymiotnik łączy się z jednym przyimkiem i uczysz się go razem z nim: *interessato*, *abituato*, *simile*, *contrario*, *allergico* i *pronto* biorą <b>a</b>.",
+    "*Diverso* bierze <b>da</b>, a *arrabbiato* bierze *con*, bo wskazujesz osobę.",
+    "Granice: *bravo* bierze *in* przed nazwą przedmiotu i *a* przed bezokolicznikiem, a *pronto* przed rzeczownikiem bierze <b>per</b>."
+  ],
+  "examples": [
+    {
+      "it": "Mario è molto interessato all'arte moderna.",
+      "pl": "Mario jest bardzo zainteresowany sztuką nowoczesną."
+    },
+    {
+      "it": "Le sue idee sono diverse dalle mie.",
+      "pl": "Jego pomysły są inne niż moje."
+    },
+    {
+      "it": "Ilaria è brava in geografia.",
+      "pl": "Ilaria jest dobra z geografii."
+    },
+    {
+      "it": "Il capo è contrario agli straordinari.",
+      "pl": "Szef jest przeciwny nadgodzinom."
+    }
+  ],
+  "contrast": "Po polsku „zainteresowany czymś” i „przeciwny czemuś” nie mają przyimka, „uczulony na” i „zły na” mają „na”, a „inny niż” ma „niż”. Po włosku każdy przymiotnik ma własny przyimek: *a*, *con*, *da*, *in*. Ani *su*, ani *che*, ani *di*.",
+  "induction": null
+}

@@ -1,0 +1,29 @@
+{
+  "part": "L24",
+  "title": "Sposób i środek",
+  "rule": [
+    "Przed nazwą pojazdu stawiamy <b>in</b>: *in treno*, *in aereo*, *in bici*. Pieszo i konno mówisz inaczej: *a piedi*, *a cavallo*.",
+    "Sposób wykonania opisuje najczęściej *a* (*a mano*, *a voce bassa*), *in* (*in fretta*, *in silenzio*), *di* (*di corsa*, *di nascosto*) albo *con* (*con calma*, *con piacere*). Każdą frazę zapamiętujesz w całości.",
+    "Kanał kontaktu to <b>per</b>: *per telefono*, *per posta*, *per email*."
+  ],
+  "examples": [
+    {
+      "it": "Torno a casa in taxi.",
+      "pl": "Wracam do domu taksówką."
+    },
+    {
+      "it": "Taglio il pane a mano.",
+      "pl": "Kroję chleb ręcznie."
+    },
+    {
+      "it": "Guido con prudenza.",
+      "pl": "Jadę ostrożnie."
+    },
+    {
+      "it": "Vi avviso per telefono.",
+      "pl": "Powiadomię was telefonicznie."
+    }
+  ],
+  "contrast": "Po polsku wystarcza narzędnik (*kim? czym?*) albo przysłówek: „pociągiem”, „ręcznie”, „spokojnie”. Po włosku każda fraza ma swój przyimek: *in treno*, *a mano*, *con calma*.",
+  "induction": null
+}

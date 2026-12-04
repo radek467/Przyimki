@@ -1,0 +1,29 @@
+{
+  "part": "L18",
+  "title": "Stan, ruch i kierunek w jednym zdaniu",
+  "rule": [
+    "Przed miastem i małą wyspą stawiasz <b>a</b>, przed krajem, regionem i dużą wyspą *in*, tak samo przy pobycie i przy ruchu (*sono*, *vado*, *arrivo*, *torno*): *a Siena*, *in Toscana*; miasto na dużej wyspie dalej ma *a* (*a Catania*), a kraj w liczbie mnogiej bierze rodzajnik (*nelle Filippine*).",
+    "Skąd wracasz albo przyjeżdżasz, mówisz *da* (przed krajem z rodzajnikiem: *dalla Francia*), a skąd pochodzisz, mówisz *di* (*è di Lecce*); gdy pytasz o samo miejsce, przed *dove* nie ma przyimka (*dove lavori?*).",
+    "Przy codziennych miejscach uczysz się całych wyrażeń: *a scuola*, *a casa* (też *in casa*), ale *in classe*, *in ufficio*, *in banca*; z rodzajnikiem *al bar*, *al cinema*; u kogoś to *da Laura* albo *a casa di Laura*, a chory leży *a letto*, choć książka leży *sul letto*."
+  ],
+  "examples": [
+    {
+      "it": "Sono a Roma, vado a Roma.",
+      "pl": "Jestem w Rzymie, jadę do Rzymu."
+    },
+    {
+      "it": "Il treno arriva in Austria stasera.",
+      "pl": "Pociąg przyjeżdża do Austrii dziś wieczorem."
+    },
+    {
+      "it": "Di dov'è Paolo? / Da dove torna Paolo?",
+      "pl": "Skąd jest Paolo? / Skąd wraca Paolo?"
+    },
+    {
+      "it": "Sono a scuola, in classe.",
+      "pl": "Jestem w szkole, w klasie."
+    }
+  ],
+  "contrast": "Po polsku „jestem w Rzymie” i „jadę do Rzymu” mają różne słowa, a „skąd jesteś” i „skąd wracasz” to samo „skąd”. Po włosku odwrotnie: stan i ruch mają to samo *a* (*sono a Roma*, *vado a Roma*), a „skąd” rozpada się na *di dove* i *da dove*.",
+  "induction": null
+}

@@ -1,0 +1,47 @@
+set	member	antonym_partner	lesson	mode
+(drip)	da solo / da sola		L48	drip
+(drip)	per sempre		L56	drip
+(drip)	in realtà		L58	drip
+(drip)	al massimo		L59	drip
+SG-BASIS	secondo		L52	content
+SG-BASIS	in base a		L53	content
+SG-CAUSE	a causa di		L28	drip
+SG-CAUSE	grazie a		L52	content
+SG-CAUSE	per via di		L53	content
+SG-CAUSE	in seguito a		L54	content
+SG-EXCEPT	tranne		L52	content
+SG-EXCEPT	eccetto		L53	content
+SG-EXCEPT	a parte		L54	content
+SG-FREQ	a volte		L25	content
+SG-INSTEAD	invece di	al posto di	L53	content
+SG-INSTEAD	al posto di	invece di	L54	content
+SG-LUCK	per fortuna		L25	content
+SG-PUNCT	in ritardo		L25	content
+SG-PUNCT	in anticipo		L49	drip
+SG-PUNCT	in orario		L55	drip
+SG-PUNCT	in tempo		L57	drip
+SG-SURE	di sicuro		L50	drip
+SG-TOPIC	a proposito di		L52	content
+SG-TOPIC	riguardo a		L53	content
+TS-SPACE	sopra	sotto	L14	drip
+TS-SPACE	davanti a	dietro	L15	drip
+TS-SPACE	vicino a	lontano da	L16	drip
+TS-SPACE	dentro	fuori	L17	drip
+TS-SPACE	in cima a	in fondo a	L18	drip
+TS-SPACE	sotto	sopra	L31	drip
+TS-SPACE	dietro	davanti a	L32	drip
+TS-SPACE	lontano da	vicino a	L33	drip
+TS-SPACE	fuori	dentro	L34	drip
+TS-SPACE	accanto a		L35	drip
+TS-SPACE	di fronte a		L40	drip
+TS-SPACE	in mezzo a		L41	drip
+TS-SPACE	intorno a		L43	drip
+TS-SPACE	in fondo a	in cima a	L44	drip
+TS-SPACE	a destra di	a sinistra di	L45	drip
+TS-SPACE	a sinistra di	a destra di	L46	drip
+TS-TIME	prima di	dopo	L20	drip
+TS-TIME	dopo	prima di	L22	drip
+TS-TIME	durante		L24	drip
+TS-TIME	fino a		L30	drip
+TS-TIME	entro		L37	drip
+TS-TIME	verso		L39	drip

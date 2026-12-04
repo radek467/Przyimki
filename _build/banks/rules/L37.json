@@ -1,0 +1,17 @@
+{
+  "part": "L37",
+  "title": "Czasowniki ruchu i przyimki",
+  "rule": [
+    "Przyimek wybierasz razem z czasownikiem: *entrare* bierze <b>in</b>, *salire* bierze *su*, a *uscire*, *scendere*, *tornare* (skąd) i *passare* (do kogoś) biorą *da*.",
+    "*Tornare* do domu i do miasta bierze <b>a</b> (*a casa*, *a Parma*), a do kraju lub regionu *in* (*in Svezia*).",
+    "Granice: *a scuola*, *al cinema*, *uscire di casa* i *salire in macchina* mają inne przyimki, a przy miejscu zamiast *passare da* możesz powiedzieć <b>passare per</b>."
+  ],
+  "examples": [
+    {"it": "Gli ospiti entrano nel salone.", "pl": "Goście wchodzą do salonu."},
+    {"it": "Il cane scende dal divano.", "pl": "Pies schodzi z kanapy."},
+    {"it": "Stasera passo da Sandra.", "pl": "Dziś wieczorem wpadnę do Sandry."},
+    {"it": "Tornano in Svezia a giugno.", "pl": "Wracają do Szwecji w czerwcu."}
+  ],
+  "contrast": "Po polsku „wejść do”, „wsiąść do” i „wpaść do” mają to samo „do”, które kusi, żeby powiedzieć *a*; po włosku to trzy różne przyimki: *entrare in*, *salire su*, *passare da*. „Wyjść z”, „wysiąść z” i „wrócić z” to po włosku *da*, nie *con*.",
+  "induction": null
+}

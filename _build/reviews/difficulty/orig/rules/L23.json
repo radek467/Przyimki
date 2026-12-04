@@ -1,0 +1,29 @@
+{
+  "part": "L23",
+  "title": "Powtórka M4 i polskie za, od, do, przez, w",
+  "rule": [
+    "Polskie „za” przed czasem to <b>fra</b>, „od” to *da*, „przez” to *per*, a „do” to *fino a* albo *entro*.",
+    "Polskie „w” przed dniem tygodnia znika: *lunedì*. Przed miesiącem zostaje *a* albo *in*: *a maggio*.",
+    "Wybór zależy od tego, czy czynność trwa nadal, czy się skończyła, i czy podajesz czas trwania, czy termin."
+  ],
+  "examples": [
+    {
+      "it": "Parto fra due giorni.",
+      "pl": "Wyjeżdżam za dwa dni."
+    },
+    {
+      "it": "Abito qui da due anni.",
+      "pl": "Mieszkam tu od dwóch lat."
+    },
+    {
+      "it": "Resto fino a venerdì. Consegno entro venerdì.",
+      "pl": "Zostaję do piątku. Oddaję do piątku."
+    },
+    {
+      "it": "Lunedì ho un esame.",
+      "pl": "W poniedziałek mam egzamin."
+    }
+  ],
+  "contrast": "Po polsku „do piątku” znaczy „aż do piątku” (*fino a venerdì*) albo „najpóźniej w piątek” (*entro venerdì*). Po włosku to dwa różne wyrażenia.",
+  "induction": null
+}

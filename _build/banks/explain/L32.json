@@ -1,0 +1,47 @@
+{
+  "part": "L32",
+  "sections": [
+    {
+      "h": "O co chodzi",
+      "p": [
+        "Ta lekcja zbiera osiem czasowników, po których włoski wymaga przyimka *a*: *pensare a*, *partecipare a*, *assistere a*, *rinunciare a*, *credere a*, *giocare a*, *servire a* i *abituarsi a*.",
+        "Przykład: *Elisa pensa a un nuovo progetto.*"
+      ]
+    },
+    {
+      "h": "Jak to jest po polsku",
+      "p": [
+        "Polski nie ma tu żadnej wspólnej reguły. „Myśleć o”, „uczestniczyć w”, „grać w”, „zrezygnować z”, „przyzwyczaić się do”: każde z tych słów ma inny przyimek, a „wierzyć komuś” nie ma go wcale.",
+        "Dlatego nie dobierasz przyimka na podstawie polskiego zdania. Po włosku jest prościej: uczysz się tych ośmiu czasowników razem z *a*, jak jednego słowa."
+      ]
+    },
+    {
+      "h": "Zasada",
+      "p": [
+        "Po każdym z ośmiu czasowników stawiasz *a*. Gdy po nim stoi rodzajnik, przyimek łączy się z nim: *a* + *il* = *al*, *a* + *la* = *alla*, *a* + *i* = *ai*, *a* + *le* = *alle*.",
+        "Przed bezokolicznikiem wystarczy samo *a*: *rinunciare a partire*, *abituarsi a vivere da soli*. Po *servire* możesz też użyć *per*: *serve a tagliare* albo *serve per tagliare*."
+      ]
+    },
+    {
+      "h": "Pułapki",
+      "p": [
+        "*Partecipare* i *giocare* kuszą polskim „w”, więc łatwo powiedzieć *in*. Po włosku zawsze *a*: *partecipare a un corso*, *giocare a tennis*.",
+        "*Assistere a* znaczy „być obecnym i patrzeć”. Samo *assistere qualcuno*, bez przyimka, znaczy „opiekować się kimś”: *l'infermiera assiste il malato*.",
+        "*Giocare a* używasz tylko do gier i sportów. Instrument to *suonare*: *suono il pianoforte*. Przy sporcie rodzajnik jest dowolny: *a calcio* i *al calcio*.",
+        "*Pensare a* znaczy „mieć kogoś w myślach”. *Pensare di qualcuno* znaczy „mieć o kimś zdanie” (*che ne pensi di lui?*), więc tej konstrukcji uczysz się osobno, w jednej z następnych lekcji.",
+        "*Credere a* odnosi się do tego, co ktoś mówi: *non credo a questa storia*. Wiara w istnienie, jak „wierzyć w Boga”, ma inny przyimek i dostanie własną lekcję."
+      ]
+    },
+    {
+      "h": "Przykłady",
+      "p": [
+        "Elisa partecipa a un convegno a Bologna. – Elisa uczestniczy w konferencji w Bolonii.",
+        "Abbiamo assistito a un'asta di quadri. – Byliśmy na aukcji obrazów.",
+        "Marta rinuncia a un dolce per la dieta. – Marta rezygnuje z ciastka z powodu diety.",
+        "Il medico non crede a questa diagnosi. – Lekarz nie wierzy w tę diagnozę.",
+        "Mi sto abituando alla nuova scuola. – Przyzwyczajam się do nowej szkoły.",
+        "Questo cavo serve a collegare la stampante. – Ten kabel służy do podłączenia drukarki."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "part": "L43",
+  "title": "Bezokolicznik bez przyimka",
+  "rule": [
+    "Po czasownikach <b>volere</b>, *potere*, *dovere* i *sapere* bezokolicznik stoi bez przyimka: *devo partire*, *sai nuotare*.",
+    "Tak samo po *preferire*, *desiderare*, *lasciare* i *fare*: *preferisco restare*, *lascio entrare*, *faccio riparare*.",
+    "Granica: *cominciare*, *provare*, *andare* biorą <b>a</b>, a *finire*, *smettere*, *cercare*, *decidere* biorą *di*; nie mów *voglio di partire*."
+  ],
+  "examples": [
+    {
+      "it": "Domenica Sara vuole visitare il castello.",
+      "pl": "W niedzielę Sara chce zwiedzić zamek."
+    },
+    {
+      "it": "Stefano non può rispondere adesso.",
+      "pl": "Stefano nie może teraz odpowiedzieć."
+    },
+    {
+      "it": "La nonna lascia giocare i nipoti in giardino.",
+      "pl": "Babcia pozwala wnukom bawić się w ogrodzie."
+    },
+    {
+      "it": "Faccio riparare la bici dal meccanico.",
+      "pl": "Oddaję rower do naprawy mechanikowi."
+    }
+  ],
+  "contrast": "Po polsku „chcę”, „muszę”, „umiem” i „wolę” też łączą się z bezokolicznikiem bez przyimka, więc ten wzór jest znajomy. Błąd bierze się z analogii do *cerco di*, *finisco di* i *comincio a*: ręka dopisuje przyimek tam, gdzie go nie ma.",
+  "induction": null
+}

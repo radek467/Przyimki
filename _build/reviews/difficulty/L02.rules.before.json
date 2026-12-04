@@ -1,0 +1,29 @@
+{
+ "part": "L02",
+ "title": "a",
+ "rule": [
+  "<b>A</b> stawiasz przed nazwą miasta (*vado a Roma*, *abito a Torino*), przed osobą, która coś dostaje (*scrivo a Marta*) i przed godziną (*alle sette*).",
+  "Z *a* mówisz też *a casa*, *a scuola*, *a letto*, *a colazione*, *a pranzo*, *a cena* i *a vent'anni*.",
+  "Po polsku przed miastem raz stoi „do”, raz „w”, a po włosku w obu wypadkach stoi *a*."
+ ],
+ "examples": [
+  {
+   "it": "Vado a Roma.",
+   "pl": "Jadę do Rzymu."
+  },
+  {
+   "it": "Abito a Torino.",
+   "pl": "Mieszkam w Turynie."
+  },
+  {
+   "it": "Scrivo a Marta.",
+   "pl": "Piszę do Marty."
+  },
+  {
+   "it": "Mi alzo alle sette.",
+   "pl": "Wstaję o siódmej."
+  }
+ ],
+ "contrast": "Polskie „do Rzymu” i „w Rzymie” to po włosku to samo: *a Roma*. „Piszę Marcie” to *scrivo a Marta*, bez końcówki celownika.",
+ "induction": null
+}

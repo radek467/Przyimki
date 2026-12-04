@@ -1,0 +1,29 @@
+{
+  "part": "L34",
+  "title": "Czasowniki + di (II): uczucia i stany",
+  "rule": [
+    "Po dziewięciu wyrażeniach stoi <b>di</b>: *innamorarsi di*, *preoccuparsi di*, *avere bisogno di*, *avere paura di*, *avere voglia di*, *vivere di*, *soffrire di*, *ridere di*, *fare a meno di*.",
+    "Gdy po *di* jest rodzajnik, łączą się w jedno słowo: *di* + *il* → *del*, *di* + *la* → *della*, *di* + *i* → *dei*; przed bezokolicznikiem stoi samo *di*.",
+    "Po polsku mówisz „w”, „o”, „na”, „z”, „bez” albo nie używasz przyimka (*potrzebuję pomocy*), więc polski nie podpowie ci *di*."
+  ],
+  "examples": [
+    {
+      "it": "Dopo anni a Berlino Pietro si è innamorato della musica elettronica.",
+      "pl": "Po latach w Berlinie Pietro zakochał się w muzyce elektronicznej."
+    },
+    {
+      "it": "Il piccolo Leo ha paura dei temporali.",
+      "pl": "Mały Leo boi się burz."
+    },
+    {
+      "it": "La mamma di Chiara ha bisogno di riposo.",
+      "pl": "Mama Chiary potrzebuje odpoczynku."
+    },
+    {
+      "it": "Non posso fare a meno di una passeggiata dopo cena.",
+      "pl": "Nie mogę obejść się bez spaceru po kolacji."
+    }
+  ],
+  "contrast": "Po polsku: „zakochać się w”, „martwić się o”, „potrzebować”, „bać się”, „mieć ochotę na”, „żyć z”, „cierpieć na”, „śmiać się z”, „obejść się bez”. Po włosku wszędzie *di*. Granice: *preoccuparsi* przyjmuje też *per*, ale przed bezokolicznikiem tylko *di*; *avere paura per* znaczy „bać się o kogoś”; przy kwocie *vivere con*; *soffrire per* podaje przyczynę cierpienia; *ridere con* znaczy „śmiać się razem z kimś”.",
+  "induction": null
+}

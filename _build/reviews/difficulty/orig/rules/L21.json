@@ -1,0 +1,77 @@
+{
+  "part": "L21",
+  "title": "Trwanie, początek, termin",
+  "rule": [
+    "Gdy czynność trwa do dziś, stoi <b>da</b>: *studio italiano da due anni*. Gdy się skończyła, stoi *per* albo nic: *ho vissuto a Roma per due anni*.",
+    "Czas potrzebny na zrobienie czegoś to <b>in</b>: *finisco in due ore*. Odstęp od teraz to *fra*: *arrivo fra due ore*. Słowo *fa* zawsze stoi po liczbie: *due anni fa*.",
+    "Po polsku „przez dwa lata” i „od dwóch lat” różnią się tylko przyimkiem, więc najpierw sprawdź, czy czynność nadal trwa."
+  ],
+  "examples": [
+    {
+      "it": "Studio italiano da due anni.",
+      "pl": "Uczę się włoskiego od dwóch lat."
+    },
+    {
+      "it": "Ho vissuto a Roma per due anni.",
+      "pl": "Mieszkałem w Rzymie dwa lata."
+    },
+    {
+      "it": "Finisco il lavoro in due ore.",
+      "pl": "Skończę pracę w dwie godziny."
+    },
+    {
+      "it": "Arrivo fra due ore.",
+      "pl": "Będę za dwie godziny."
+    }
+  ],
+  "contrast": "Polskie „za dwie godziny” to po włosku *fra due ore*. Nie mów *per due ore*, bo *per* mówi o długości trwania.",
+  "induction": {
+    "examples": [
+      {
+        "it": "Abito a Torino da cinque anni.",
+        "pl": "Mieszkam w Turynie od pięciu lat."
+      },
+      {
+        "it": "Ho abitato a Torino per cinque anni.",
+        "pl": "Mieszkałem w Turynie pięć lat."
+      },
+      {
+        "it": "Ho preparato la cena in un'ora.",
+        "pl": "Przygotowałem kolację w godzinę."
+      },
+      {
+        "it": "La cena è pronta fra un'ora.",
+        "pl": "Kolacja będzie gotowa za godzinę."
+      },
+      {
+        "it": "Sono arrivata un'ora fa.",
+        "pl": "Przyjechałam godzinę temu."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Które zdanie mówi, że mieszkanie w Turynie trwa nadal?",
+        "options": [
+          "Abito a Torino da cinque anni.",
+          "Ho abitato a Torino per cinque anni."
+        ],
+        "answer": "Abito a Torino da cinque anni."
+      },
+      {
+        "q": "Zgadnij: jak powiesz „przyjadę za dwa dni”?",
+        "options": [
+          "Arrivo in due giorni.",
+          "Arrivo fra due giorni.",
+          "Arrivo per due giorni."
+        ],
+        "answer": "Arrivo fra due giorni."
+      }
+    ],
+    "rule_options": [
+      "*Da* mówi o czymś, co trwa do dziś; *per* o czymś, co się skończyło; *in* o czasie potrzebnym na zrobienie; *fra* o odstępie od teraz; *fa* stoi po liczbie i znaczy „temu”.",
+      "Wszystkie te wyrażenia mają ten sam przyimek *per*, tak jak po polsku „przez” albo „za”.",
+      "Przyimek zależy od liczby: do trzech lat stoi *da*, od czterech lat stoi *per*."
+    ],
+    "answer": "*Da* mówi o czymś, co trwa do dziś; *per* o czymś, co się skończyło; *in* o czasie potrzebnym na zrobienie; *fra* o odstępie od teraz; *fa* stoi po liczbie i znaczy „temu”."
+  }
+}

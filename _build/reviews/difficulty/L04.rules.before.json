@@ -1,0 +1,29 @@
+{
+ "part": "L04",
+ "title": "in",
+ "rule": [
+  "Przed nazwą kraju lub regionu stawiamy <b>in</b>: *vivo in Italia*, *vado in Toscana*.",
+  "To samo *in* pasuje do pomieszczeń, środków transportu, miesięcy, pór roku i języków: *in cucina*, *in treno*, *in maggio*, *in estate*, *in italiano*.",
+  "*In due ore* znaczy „w ciągu dwóch godzin”; przed nazwą miasta nadal stoi *a*."
+ ],
+ "examples": [
+  {
+   "it": "Vivo in Italia.",
+   "pl": "Mieszkam we Włoszech."
+  },
+  {
+   "it": "È in cucina.",
+   "pl": "Jest w kuchni."
+  },
+  {
+   "it": "Viaggio in treno.",
+   "pl": "Podróżuję pociągiem."
+  },
+  {
+   "it": "Finisco in due ore.",
+   "pl": "Skończę w dwie godziny."
+  }
+ ],
+ "contrast": "Po polsku raz stoi „do”, raz „w”, raz narzędnik („pociągiem”), raz „po” („po włosku”). Po włosku w tych wszystkich sytuacjach wystarczy *in*: *in Italia*, *in treno*, *in italiano*.",
+ "induction": null
+}

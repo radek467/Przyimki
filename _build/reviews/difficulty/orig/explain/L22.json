@@ -1,0 +1,46 @@
+{
+  "part": "L22",
+  "sections": [
+    {
+      "h": "O co chodzi",
+      "p": [
+        "Ta lekcja uczy, jak zapisać przedział w czasie: godziny, dni i daty. Poznasz też różnicę między jednym momentem a początkiem trwania.",
+        "Przykład: *Lavoro dalle nove alle cinque.* – „Pracuję od dziewiątej do piątej.”"
+      ]
+    },
+    {
+      "h": "Jak to jest po polsku",
+      "p": [
+        "Po polsku mówisz „od … do …” i „o …”. Różnica to jedna litera: „o ósmej” i „od ósmej”. Łatwo je pomylić, a po włosku to dwa różne zapisy.",
+        "„O ósmej” to *alle otto*, a „od ósmej” to *dalle otto*."
+      ]
+    },
+    {
+      "h": "Zasada",
+      "p": [
+        "Początek przedziału godzin ma *da* z rodzajnikiem, więc piszesz *dalle*, a koniec ma *a*, więc piszesz *alle*. Całość brzmi *dalle nove alle cinque*.",
+        "Dni tygodnia i daty mają rodzajnik, więc piszesz *dal lunedì al venerdì* albo *dal 10 al 25 settembre*. Możesz też powiedzieć *da lunedì a venerdì*. Obie formy są poprawne.",
+        "Gdy mówisz „między … a …”, używasz *tra* i *e*: *tra le nove e le dieci*. Zamiast *tra* możesz powiedzieć *fra*."
+      ]
+    },
+    {
+      "h": "Pułapki",
+      "p": [
+        "Nie mów *alle nove fino alle cinque*. Początek trwania to *dalle nove*, a *alle nove* oznacza jeden moment.",
+        "Po *tra le tre* nie stoi *alle*, tylko *e*: *tra le tre e le quattro*.",
+        "Przy dniach i datach rodzajnik jest rodzaju męskiego, więc piszesz *dal* i *al*. Przy godzinach rodzajnik jest w liczbie mnogiej (*le nove*), więc piszesz *dalle* i *alle*.",
+        "Między *tra* i *fra* nie ma różnicy w znaczeniu, więc *fra le nove e le dieci* też jest poprawne."
+      ]
+    },
+    {
+      "h": "Przykłady",
+      "p": [
+        "La biblioteca è aperta dalle nove alle venti. – Biblioteka jest otwarta od dziewiątej do dwudziestej.",
+        "Il treno parte alle nove. – Pociąg odjeżdża o dziewiątej.",
+        "Siamo in vacanza dal 3 al 9 agosto. – Jesteśmy na wakacjach od 3 do 9 sierpnia.",
+        "Passo da te tra le sei e le sette. – Wpadnę do ciebie między szóstą a siódmą.",
+        "Il negozio è aperto dalle due alle sei. – Sklep jest otwarty od drugiej do szóstej."
+      ]
+    }
+  ]
+}

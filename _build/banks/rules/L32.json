@@ -1,0 +1,29 @@
+{
+  "part": "L32",
+  "title": "Czasowniki + a (rzecz, czynność)",
+  "rule": [
+    "Po ośmiu czasownikach stoi <b>a</b>: *pensare a*, *partecipare a*, *assistere a*, *rinunciare a*, *credere a*, *giocare a*, *servire a*, *abituarsi a*.",
+    "Gdy po *a* jest rodzajnik, łączą się w jedno słowo: *a* + *il* → *al*, *a* + *la* → *alla*, *a* + *i* → *ai*.",
+    "Po polsku każdy z nich ma inny przyimek („o”, „w”, „z”, „do”) albo żaden, więc polski nie podpowie ci *a*."
+  ],
+  "examples": [
+    {
+      "it": "Pensiamo spesso al nostro viaggio in Grecia.",
+      "pl": "Często myślimy o naszej podróży do Grecji."
+    },
+    {
+      "it": "I bambini giocano a nascondino in cortile.",
+      "pl": "Dzieci bawią się w chowanego na podwórku."
+    },
+    {
+      "it": "A che cosa serve questa chiave piccola?",
+      "pl": "Do czego służy ten mały klucz?"
+    },
+    {
+      "it": "Ci siamo abituati al caldo di luglio.",
+      "pl": "Przyzwyczailiśmy się do lipcowych upałów."
+    }
+  ],
+  "contrast": "Po polsku mówisz „myśleć o”, „uczestniczyć w”, „grać w”, „zrezygnować z”, „przyzwyczaić się do”. Po włosku wszędzie *a*. Granice: *assistere* bez *a* znaczy „opiekować się” (*assistere un malato*); instrument to *suonare*, nie *giocare a*; po *servire* możesz też powiedzieć *per*; po *rinunciare*, *servire* i *abituarsi* może stać też bezokolicznik z *a*.",
+  "induction": null
+}

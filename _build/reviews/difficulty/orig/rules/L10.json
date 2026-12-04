@@ -1,0 +1,82 @@
+{
+  "part": "L10",
+  "title": "a i di zlane z rodzajnikiem",
+  "rule": [
+    "Gdy po *a* albo *di* stoi rodzajnik określony, przyimek i rodzajnik zlewają się w jedno słowo, czyli w formę zlaną (*preposizione articolata*): *a + il = al*, *di + la = della*.",
+    "Forma zależy od rodzajnika: *al, allo, all', alla, ai, agli, alle* oraz *del, dello, dell', della, dei, degli, delle*.",
+    "Po polsku nie ma rodzajników, więc nie ma też takich form: „do morza” to *al mare*."
+  ],
+  "examples": [
+    {
+      "it": "Vado al mare.",
+      "pl": "Jadę nad morze."
+    },
+    {
+      "it": "Telefono agli amici.",
+      "pl": "Dzwonię do przyjaciół."
+    },
+    {
+      "it": "il libro del professore",
+      "pl": "książka profesora"
+    },
+    {
+      "it": "la casa della nonna",
+      "pl": "dom babci"
+    }
+  ],
+  "contrast": "Po polsku mówisz „do kina” i „książka profesora”, bez rodzajnika. Po włosku rodzajnik jest obowiązkowy i zlewa się z przyimkiem: *al cinema*, *del professore*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "Vado a Roma.",
+        "pl": "Jadę do Rzymu."
+      },
+      {
+        "it": "Vado al mare.",
+        "pl": "Jadę nad morze."
+      },
+      {
+        "it": "Telefono agli amici.",
+        "pl": "Dzwonię do przyjaciół."
+      },
+      {
+        "it": "la casa di Luca",
+        "pl": "dom Luki"
+      },
+      {
+        "it": "la casa del vicino",
+        "pl": "dom sąsiada"
+      },
+      {
+        "it": "la casa della nonna",
+        "pl": "dom babci"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Zgadnij na podstawie przykładów: jak powiesz „jadę do kina” (a + il cinema)?",
+        "options": [
+          "Vado a il cinema.",
+          "Vado al cinema.",
+          "Vado ai cinema."
+        ],
+        "answer": "Vado al cinema."
+      },
+      {
+        "q": "Zgadnij: jak powiesz „dzwonię do koleżanek” (a + le amiche)?",
+        "options": [
+          "Telefono alle amiche.",
+          "Telefono agli amiche.",
+          "Telefono ale amiche."
+        ],
+        "answer": "Telefono alle amiche."
+      }
+    ],
+    "rule_options": [
+      "Gdy po *a* albo *di* stoi rodzajnik określony, oba słowa zlewają się w jedną formę: *a + il = al*, *di + la = della*.",
+      "Przyimek *a* albo *di* zawsze stoi osobno, a rodzajnik dopisujemy po nim: *a il mare*.",
+      "Rodzajnik znika po *a* i *di*: *vado mare*, *casa nonna*."
+    ],
+    "answer": "Gdy po *a* albo *di* stoi rodzajnik określony, oba słowa zlewają się w jedną formę: *a + il = al*, *di + la = della*."
+  }
+}

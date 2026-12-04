@@ -1,0 +1,29 @@
+{
+  "part": "L22",
+  "title": "Od … do …",
+  "rule": [
+    "Godziny mają rodzajnik *le*, więc przedział to <b>dalle … alle …</b>. Dni i daty mają *il*, więc stoi *dal … al …* (*dal 2 al 4 ottobre*, *dall'8 all'11*). Przy dniach tygodnia możesz też użyć *da … a …* bez rodzajnika, ale nie mieszaj obu par. Miesiące stoją bez rodzajnika: *da maggio a ottobre*.",
+    "Czasownik chwili (*parte*, *arriva*, *chiude*) bierze samo *alle*; początek trwania (*è aperto*, *sono qui*, *piove*) bierze *dalle*. „Między … a …” to *tra le … e le …*: polskie „a” zamienia się w *e*. *Fra due ore* i *da un'ora* (lekcja 21) to odstęp i czas trwania, nie godzina.",
+    "*Le otto* i *le undici* są w liczbie mnogiej, więc piszesz *dalle otto* i *alle undici*, bez apostrofu. Apostrof ma tylko *l'una*: *dall'una*, *all'una*. *Mezzogiorno* i *mezzanotte* nie mają rodzajnika: *da mezzogiorno*, *a mezzanotte*."
+  ],
+  "examples": [
+    {
+      "it": "In biblioteca studio dalle tre alle sette.",
+      "pl": "W bibliotece uczę się od trzeciej do siódmej."
+    },
+    {
+      "it": "Il convegno è dal 2 al 4 ottobre.",
+      "pl": "Konferencja jest od 2 do 4 października."
+    },
+    {
+      "it": "Il supermercato apre alle otto ed è aperto fino a mezzanotte.",
+      "pl": "Supermarket otwiera się o ósmej i jest otwarty do północy."
+    },
+    {
+      "it": "Vengo tra le nove e le dieci.",
+      "pl": "Przyjdę między dziewiątą a dziesiątą."
+    }
+  ],
+  "contrast": "Po polsku „o ósmej” i „od ósmej” różnią się jedną literą, a „od godziny” i „od pierwszej” mają to samo „od”. Po włosku to *alle otto* / *dalle otto* i *da un'ora* / *dall'una*; w „między … a …” polskie „a” to *e*, nie *alle*.",
+  "induction": null
+}

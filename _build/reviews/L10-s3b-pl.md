@@ -1,0 +1,42 @@
+# L10 — Polish editor pass (s3b)
+
+Status: started 2026-11-24.
+
+## Batch log
+- Batch 1 (L10-001..012): 13 strings changed. expl 003/004 („Rodzaj żeński/męski przed samogłoską → *l'*” suggested gender decides; the explanation says it does not) and 005 now give the reason (elision). Hints 001/003/004/005 all read „Jaką literą zaczyna się rzeczownik?” (one formula = cue, Q2): now each names the word (*zaino*, *università*, *ufficio*). 006/007 TF prompts „Zamień na plural/singular” → „na liczbę mnogą/pojedynczą” (English in a Polish instruction; only L10 used it). 006 hint was a rule statement. l1_contrast 011/012 were copies of 009 („do kina”); now each names its own calque (*insegnare a*, *chiedere a*: Polish has no preposition). tr 003 „To uczelnia Anny” → „A to…” (renders *Ecco*).
+- Batch 2 (L10-013..024): 19 strings changed. Hint 018 (CT, D-HINT2 „czasownik czy rzeczownik?” maps 1:1 to *al*/*del*): now names the two words to read (*Telefono* / *Il telefono*). Hint 016 (SI) „do kogoś czy o kimś?” restated both options (Q2): now asks which preposition *al* comes from. Hint 021 „konkretny dom czy powrót do siebie?” maps to *alla*/*a* (Q2): now „Co stoi zaraz po *casa*?”. Hints 013/023 shared one long formula; 017/020 repeated „Jak zaczyna się…”; varied. 014 (SF ok=true) had no hint: added a neutral comparison. l1_contrast: the „do kina albo do babci” boilerplate sat on 009–024 unchanged; now each item names its own Polish phrase (013, 015, 019, 020, 023, 024), and it is blank on 016 (SI) and 017 (TF), where Polish does not predict the error (FORMATS: else ""). expl 016 tidied.
+- Batch 3 (L10-025..036): 23 strings changed. Hints 026 and 035 (CT, D-HINT2 „czasownik czy rzeczownik?”): now name the line openings (*Rispondo* / *Il numero*) or ask how *Dico* and *giocattoli* relate to *bambini*, without a two-way label. 027 hint „czy Marco i Giulia coś dostają?” described the *a* category (Q2) → points to the clause after the colon; its l1_contrast still quoted the old item („zaproszeni do Marka”) → „idziemy do Marka”. 025/034 hints stated rules; 028/030/031/033 varied away from „Jaki rodzajnik ma X?”. 034 TF prompt „na plural” → „na liczbę mnogą”. l1_contrast boilerplate replaced item by item (028–031, 033: the real calque is the Polish dative with no preposition, *rispondere/dire/regalare a*), blank on TF 025/034. tr 032 *agli zii* → „wujostwu” (*zii* = uncle and aunt). Hint added to SF ok=true 032.
+- Batch 4 (L10-037..050): 28 strings changed. Hint 043 (SI) „do kogoś czy o kimś?” restated both options (Q2) → „Rozłóż *del* na dwa słowa.” Hint 040 reused the SF formula „między czasownikiem a rzeczownikiem”, but the error sits between two nouns (*libro di il professore*): now points to that fragment. 048 „Jaki rodzaj ma *casa*?” named the category that picks among *della/del/delle* → points to the word's start and end. 044/046 hints stated rules; 037/038/039/042/045/047/049 varied (the bank had „Jaki rodzajnik ma X?” / „Jak zaczyna się X?” some 20 times). SF ok=true 041/050 got neutral hints. expl 050 dropped „rodzaju żeńskiego” (gender is irrelevant before *l'*, as the explanation says); 043 tidied. 044 TF prompt „na plural” → „na liczbę mnogą”. l1_contrast: the „książka profesora” boilerplate (036–049) tailored on 037, 039, 040, 045, 048, 049 (each item's own Polish phrase; 039/049 name the trap option *di*, *di l'*), blank on 038, 042, 043, 044, 046.
+- Batch 5 (L10-051..063): 25 strings changed. Hint 063 (CT, D-HINT2 „czasownik czy rzeczownik?”) → names *I libri* and *risponde*. Hint 059 reused the SF formula „między czasownikiem a rzeczownikiem” although the error sits after a noun (*orari dei spettacoli*). 052/062 hints stated rules („Liczba mnoga zmienia przyimek zlany”); the rest varied. 052/062 TF prompts „na singular/plural” → Polish. l1_contrast: „książka profesora” boilerplate tailored on 054, 057, 058 (real calque „zdjęcia z wakacji” → *da*), 059; blank on 051, 052, 055, 056, 061, 062. tr 052 „klucze” → „kluczyki” (car), 060 *degli zii* → „o wujostwie”. 053 kept: its hint already points to the verb. SF ok=true 060 got a neutral hint.
+- Batch 6 (rule card + explanation): rule s1 „zlewają się w jedną formę zlaną” (tautology) → „łączą się w jedno słowo, formę zlaną”; s2 „wybierz rodzajnik…, potem go dołącz” → „ustal…, potem połącz go z przyimkiem”; s3 „imiona, miasta i *casa* biorą samo *a*” → „przed imieniem, nazwą miasta i *casa*… zostaje samo *a*”. Contrast „rodzajnik jest obowiązkowy” overstated (the card itself lists names without one) → „rzeczownik zwykle ma rodzajnik”. Induction q1 „Zgadnij” → „Przewidź” (Q8/Q9 tone). Explanation: p1 „zlewają się” → „łączą się” (one verb per idea), trap 2 „*l'* jest i męskie, i żeńskie” → „stoi i przed męskim, i przed żeńskim rzeczownikiem”, trap 3 adds the plural *gli* → *degli studenti* (items 055, 059, 044 test it, the text did not show it). About 213 words without Przykłady.
+
+## Summary
+Editor: Polish editor (BRIEF_pl_editor, STYLE_PL, DIFFICULTY Q2/Q9/Q12). Italian, `answer`, `variants`, `options`, `type`, `target` untouched; only the Polish instruction part of six TF prompts changed.
+
+Strings checked: about 290 (grammar bank about 250: 63 items x expl/hint/tr, 43 non-empty l1_contrast, 7 PS situations, 6 TF instructions, 2 SI questions + 4 SI options; rule card 3 sentences + contrast + 10 example translations + 2 induction questions + 9 options; explanation 14 paragraphs).
+Strings changed: 116 (about 40 %): hints 50, l1_contrast 39 (24 tailored, 15 blanked), expl 8, tr 5, TF instructions 6, rule card 5, explanation 3.
+Checks: check_style 0 hits (3 files), check_bank 0 errors (3 files), check_difficulty 0 errors / 0 warnings (was 4 D-HINT2). No hint text repeats; no l1_contrast text repeats.
+
+Main problems: (1) the four CT hints „czasownik czy rzeczownik?” map 1:1 to *a*-form / *di*-form (D-HINT2); (2) one hint formula („Jaki rodzajnik ma X?” / „Jak zaczyna się X?” / „Jaką literą zaczyna się rzeczownik?”) on about 30 items, itself a cue; (3) two l1_contrast texts copied onto 40 items regardless of the item; (4) SI hints restating both options.
+
+## Typical before -> after
+| where | before | after | why |
+|---|---|---|---|
+| 018 CT hint | Spójrz, co stoi przed luką w każdym wierszu: czasownik czy rzeczownik? | W pierwszym wierszu przeczytaj *Telefono*, w drugim *Il telefono*. | D-HINT2 |
+| 035 CT hint | (same formula) | Przeczytaj *Dico* i *giocattoli*: co łączy każde z tych słów z *bambini*? | D-HINT2 |
+| 016 SI hint | Czy mówisz do kogoś, czy o kimś? | Z jakiego przyimka powstała forma *al*? | restated options |
+| 021 GF hint | Chodzi o jakiś konkretny dom czy po prostu o powrót do siebie? | Co stoi zaraz po *casa*? | Q2 either/or |
+| 027 GF hint | Po polsku „do”, ale czy Marco i Giulia coś dostają? | Przeczytaj drugą część zdania, po dwukropku. | names the *a* category |
+| 040 SF hint | Sprawdź każdą formę między czasownikiem a rzeczownikiem… | Przeczytaj uważnie fragment między *libro* a *professore*. | wrong pointer (no verb there) |
+| 029 l1_contrast | Po polsku „do kina” albo „do babci”… (copy) | Po polsku „daję koleżankom”, sam celownik (*komu? czemu?*), bez przyimka. Po włosku *a* z rodzajnikiem: *alle colleghe*. | item's own calque |
+| 003 expl | Rodzaj żeński przed samogłoską → *l'* | Przed samogłoską rodzajnik skraca się do *l'*: *l'università*. | reason, gender irrelevant |
+| 006 TF | Zamień na plural: | Zamień na liczbę mnogą: | English in Polish |
+| 032 tr | Zanoszę prezenty wujkom z Rzymu. | Zanoszę prezenty wujostwu z Rzymu. | *zii* = uncle + aunt |
+
+## Open points
+- l1_contrast now blank on 35 items (FORMATS: blank where Polish does not predict the error). If the engine is expected to show a Polish contrast after every article-merger error, the author may prefer more of them filled.
+- Many hints still point to the start of the noun (vowel / *z* / *s*+consonant). That is the evidence for the article, so they were varied, not removed; they stay strong pointers.
+- SF ok=true items 014, 032, 041, 050, 060 had empty hints; neutral pointers added („Sprawdź formę przed…”). Revert if empty hints on ok=true SF are intended.
+- Rule card does not name the *da* + visited person boundary (item 027); the explanation's trap 5 and L03 cover it (Q6b).
+- tr narrator gender: none forced; items with *Marta/Marco* as subject keep their names.
+- Italian: nothing wrong noticed. 052 TF *Le chiavi delle macchine* → singular is fine; 060 *zii* is ambiguous (uncles / uncle and aunt), rendered „wujostwo”.

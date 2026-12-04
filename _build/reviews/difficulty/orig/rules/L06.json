@@ -1,0 +1,29 @@
+{
+ "part": "L06",
+ "title": "su",
+ "rule": [
+  "Gdy coś leży, stoi albo dzieje się na wierzchu czegoś, stawiasz <b>su</b>: *su un tavolo*, *su una panchina*, *su questa strada*.",
+  "To samo *su* stoi przed tematem (*un libro su Verdi*), internetem (*su internet*), pojazdem (*su un autobus*) i w ułamkach (*tre su cinque*).",
+  "Z rodzajnikiem określonym powstaje forma zlana (*sul tavolo*), którą poznasz później; na razie ćwiczysz *su* z *un*, *questo*, *quel*."
+ ],
+ "examples": [
+  {
+   "it": "Il gatto è su un tavolo.",
+   "pl": "Kot jest na stole."
+  },
+  {
+   "it": "Un libro su Verdi.",
+   "pl": "Książka o Verdim."
+  },
+  {
+   "it": "Cerco la ricetta su internet.",
+   "pl": "Szukam przepisu w internecie."
+  },
+  {
+   "it": "Tre su cinque sono d'accordo.",
+   "pl": "Trzech z pięciu się zgadza."
+  }
+ ],
+ "contrast": "Po polsku „na stole”, „o Verdim”, „w internecie” i „w autobusie” mają różne przyimki. Po włosku wszędzie pasuje *su*: *su un tavolo*, *su Verdi*, *su internet*, *su un autobus*.",
+ "induction": null
+}

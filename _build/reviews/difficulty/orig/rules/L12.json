@@ -1,0 +1,29 @@
+{
+ "part": "L12",
+ "title": "su, con i tabela zbiorcza",
+ "rule": [
+  "Przyimek *su* łączy się z rodzajnikiem tak samo jak *in*: *sul tavolo*, *sullo scaffale*, *sull'albero*, *sulla sedia*, *sui muri*, *sugli scaffali*, *sulle mensole*.",
+  "Z *con* masz dwie krótsze formy: *con il* → <b>col</b> i *con i* → *coi*, a przed innymi rodzajnikami zwykle piszesz osobno: *con la*, *con gli*.",
+  "Pięć przyimków – *a*, *di*, *da*, *in*, *su* – łączy się z każdym rodzajnikiem, a o wyborze przyimka decyduje sens: *della macchina*, *dalla macchina*, *nella macchina*."
+ ],
+ "examples": [
+  {
+   "it": "Il libro è sul tavolo.",
+   "pl": "Książka leży na stole."
+  },
+  {
+   "it": "Parlo con i nonni.",
+   "pl": "Rozmawiam z dziadkami."
+  },
+  {
+   "it": "Scendo dalla macchina.",
+   "pl": "Wysiadam z samochodu."
+  },
+  {
+   "it": "Le chiavi della macchina sono qui.",
+   "pl": "Klucze od samochodu są tutaj."
+  }
+ ],
+ "contrast": "Po polsku „na stole” i „na krześle” mają ten sam przyimek, a rodzajnika nie ma. Po włosku forma zlana zdradza rodzaj i liczbę rzeczownika: *sul tavolo*, *sulle sedie*.",
+ "induction": null
+}

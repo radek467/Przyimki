@@ -1,0 +1,29 @@
+{
+ "part": "L07",
+ "title": "per",
+ "rule": [
+  "Przyimek *per* oznacza cel podróży (*un treno per Roma*), odbiorcę (*un regalo per te*) i czas trwania (*per tre ore*).",
+  "Używasz go też w podziękowaniach (*grazie per l'aiuto*), w opinii (*per me*), przy sposobie kontaktu (*per email*) i w procentach (*dieci per cento*).",
+  "Po polsku mówisz tu „do”, „dla”, „przez” albo „za”, więc polski przyimek nie podpowie ci wyboru."
+ ],
+ "examples": [
+  {
+   "it": "C'è un treno per Roma alle sei.",
+   "pl": "O szóstej jest pociąg do Rzymu."
+  },
+  {
+   "it": "Questo regalo è per te.",
+   "pl": "Ten prezent jest dla ciebie."
+  },
+  {
+   "it": "Ho dormito per dieci ore.",
+   "pl": "Spałem dziesięć godzin."
+  },
+  {
+   "it": "Grazie per l'aiuto.",
+   "pl": "Dziękuję za pomoc."
+  }
+ ],
+ "contrast": "Po polsku „do Rzymu”, „dla ciebie”, „przez dziesięć godzin”, „za pomoc”. Po włosku we wszystkich czterech miejscach stoi *per*.",
+ "induction": null
+}

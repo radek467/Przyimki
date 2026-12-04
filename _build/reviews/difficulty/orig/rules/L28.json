@@ -1,0 +1,29 @@
+{
+ "part": "L28",
+ "title": "Sprawca, cecha, miara, cena",
+ "rule": [
+  "W stronie biernej *da* wskazuje, kto coś zrobił: <b>da</b> + sprawca, np. *scritto da Eco*, *aperto da volontari*.",
+  "Cechę, którą ktoś ma, wyrażasz przez *con*: *un uomo con la barba*. Wygląd opisujesz przez *da* z rodzajnikiem: *dai capelli biondi*. Wiek i wagę podajesz przez *di*: *di trent'anni*, *di due chili*.",
+  "Cenę, prędkość i częstotliwość podajesz przez *a*: *a tre euro al chilo*, *a cento all'ora*, *due volte alla settimana*."
+ ],
+ "examples": [
+  {
+   "it": "Il romanzo è stato scritto da Eco.",
+   "pl": "Powieść napisał Eco."
+  },
+  {
+   "it": "Cerco una camera con bagno privato.",
+   "pl": "Szukam pokoju z prywatną łazienką."
+  },
+  {
+   "it": "Una donna di trent'anni ha vinto il premio.",
+   "pl": "Trzydziestoletnia kobieta wygrała nagrodę."
+  },
+  {
+   "it": "Le fragole costano sei euro al chilo.",
+   "pl": "Truskawki kosztują sześć euro za kilogram."
+  }
+ ],
+ "contrast": "Po polsku sprawcę wskazuje „przez” („napisane przez Annę”), a po włosku *da*: *scritto da Anna*. *Per Anna* znaczy „dla Anny”. Polskie „w tygodniu” przy częstotliwości to po włosku *alla settimana*.",
+ "induction": null
+}

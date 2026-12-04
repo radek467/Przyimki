@@ -1,0 +1,47 @@
+{
+  "part": "L23",
+  "sections": [
+    {
+      "h": "O co chodzi",
+      "p": [
+        "Ta lekcja zbiera polskie przyimki czasu: „za”, „od”, „do”, „przez” i „w”. Każdy z nich ma po włosku kilka odpowiedników, a polski nie podpowiada, który wybrać.",
+        "Przykład: *Parto fra due giorni. Abito qui da due anni.* – „Wyjeżdżam za dwa dni. Mieszkam tu od dwóch lat.”"
+      ]
+    },
+    {
+      "h": "Jak to jest po polsku",
+      "p": [
+        "Po polsku jedno słowo robi dużo pracy. „Do piątku” może znaczyć, że coś trwa aż do piątku, albo że masz termin na piątek. „W” stoi przed dniem tygodnia, miesiącem i rokiem.",
+        "Po włosku każde z tych znaczeń ma swoje słowo, dlatego przed wyborem sprawdź, co dokładnie chcesz powiedzieć."
+      ]
+    },
+    {
+      "h": "Zasada",
+      "p": [
+        "„Za dwa dni” to *fra due giorni*. „Od dwóch lat”, gdy to trwa nadal, to *da due anni*. „Przez dwa lata”, gdy to się skończyło, to *per due anni* albo samo *due anni*.",
+        "„Do piątku” to *fino a venerdì*, gdy coś trwa aż do piątku, a *entro venerdì*, gdy piątek jest terminem.",
+        "„W poniedziałek” to po prostu *lunedì*. „W maju” to *a maggio* albo *in maggio*."
+      ]
+    },
+    {
+      "h": "Pułapki",
+      "p": [
+        "Nie mów *per due giorni* na „za dwa dni”. *Per* mówi o długości trwania, a „za dwa dni” to *fra due giorni*.",
+        "Nie mów *di due anni* na „od dwóch lat”. Wtedy stoi *da due anni*.",
+        "Nie mów *a venerdì* na „do piątku”. Wybierz *fino a venerdì* albo *entro venerdì*.",
+        "Nie mów *in lunedì* na „w poniedziałek”. Dzień tygodnia stoi bez przyimka: *lunedì vado dal medico*."
+      ]
+    },
+    {
+      "h": "Przykłady",
+      "p": [
+        "Il treno parte fra cinque minuti. – Pociąg odjeżdża za pięć minut.",
+        "Non mangio carne da lunedì. – Nie jem mięsa od poniedziałku.",
+        "Ha nevicato per tre giorni. – Śnieg padał przez trzy dni.",
+        "Resto a casa di mia zia fino a venerdì. – Zostaję u cioci do piątku.",
+        "Devo consegnare il compito entro venerdì. – Muszę oddać zadanie do piątku.",
+        "A maggio vado in Sicilia. – W maju jadę na Sycylię."
+      ]
+    }
+  ]
+}

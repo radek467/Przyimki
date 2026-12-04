@@ -1,0 +1,29 @@
+{
+  "part": "L25",
+  "title": "Stałe wyrażenia z przyimkiem: di solito, per fortuna, in ritardo",
+  "rule": [
+    "Osiem wyrażeń uczysz się jako całości: <b>di solito</b>, *di nuovo*, *per fortuna*, *per caso*, *per esempio*, *a volte*, *a lungo*, *in ritardo*.",
+    "Po polsku to zwykle jedno słowo („zwykle”, „znowu”, „czasami”, „długo”) albo „na” + rzeczownik („na szczęście”, „na przykład”), więc polski nie podpowie ci przyimka.",
+    "Nie wybieraj przyimka osobno, tylko zapamiętaj całą frazę."
+  ],
+  "examples": [
+    {
+      "it": "Di solito pranzo in ufficio.",
+      "pl": "Zwykle jem obiad w biurze."
+    },
+    {
+      "it": "Per fortuna oggi non piove.",
+      "pl": "Na szczęście dziś nie pada."
+    },
+    {
+      "it": "A volte vado in bici.",
+      "pl": "Czasami jeżdżę rowerem."
+    },
+    {
+      "it": "Il treno è in ritardo.",
+      "pl": "Pociąg jest spóźniony."
+    }
+  ],
+  "contrast": "Po polsku „zwykle”, „znowu” i „długo” nie mają przyimka, a „na szczęście” i „na przykład” zaczynają się od „na”. Po włosku stoją tu *di*, *per*, *a* i *in*.",
+  "induction": null
+}

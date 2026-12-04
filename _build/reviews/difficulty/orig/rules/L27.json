@@ -1,0 +1,89 @@
+{
+  "part": "L27",
+  "title": "Materiał, zawartość, przeznaczenie",
+  "rule": [
+    "Materiał podajesz przez <b>di</b> albo *in*: *un tavolo di legno*, *una camicia in cotone*.",
+    "Zawartość wyraża <b>di</b> (*una tazza di tè*), a przeznaczenie *da* (*una tazza da tè*, *occhiali da sole*).",
+    "Wzór, smak i sposób przyrządzenia wprowadza <b>a</b>, często zlane z rodzajnikiem: *a righe*, *al limone*, *alla griglia*."
+  ],
+  "examples": [
+    {
+      "it": "un tavolo di legno",
+      "pl": "stół z drewna"
+    },
+    {
+      "it": "una tazza di tè",
+      "pl": "kubek herbaty"
+    },
+    {
+      "it": "una tazza da tè",
+      "pl": "kubek do herbaty"
+    },
+    {
+      "it": "un gelato al limone",
+      "pl": "lody cytrynowe"
+    }
+  ],
+  "contrast": "Po polsku „stół z drewna”, „kubek herbaty” i „kubek do herbaty” mają różne końcówki i słowa. Po włosku „z drewna” to *di legno*, „herbaty” to *di tè*, a „do herbaty” to *da tè*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "un tavolo di legno",
+        "pl": "stół z drewna"
+      },
+      {
+        "it": "una camicia in cotone",
+        "pl": "koszula z bawełny"
+      },
+      {
+        "it": "una tazza di tè",
+        "pl": "kubek herbaty (herbata jest w środku)"
+      },
+      {
+        "it": "una tazza da tè",
+        "pl": "kubek do herbaty (rodzaj naczynia)"
+      },
+      {
+        "it": "una camicia a righe",
+        "pl": "koszula w paski"
+      },
+      {
+        "it": "un gelato al limone",
+        "pl": "lody cytrynowe"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Co mówi *una tazza di tè* o kubku?",
+        "options": [
+          "jest w nim herbata",
+          "służy do herbaty"
+        ],
+        "answer": "jest w nim herbata"
+      },
+      {
+        "q": "Co mówi *una tazza da tè* o kubku?",
+        "options": [
+          "jest w nim herbata",
+          "służy do herbaty"
+        ],
+        "answer": "służy do herbaty"
+      },
+      {
+        "q": "Zgadnij: jak powiesz „koszula w kratkę”?",
+        "options": [
+          "una camicia a quadri",
+          "una camicia di quadri",
+          "una camicia da quadri"
+        ],
+        "answer": "una camicia a quadri"
+      }
+    ],
+    "rule_options": [
+      "*Di* podaje materiał i zawartość, *da* przeznaczenie, a *a* wzór, smak i sposób przyrządzenia.",
+      "*Di* podaje wszystko: materiał, zawartość, przeznaczenie i wzór, tak jak polskie „z”.",
+      "*Da* podaje materiał, *di* przeznaczenie, a *a* zawartość."
+    ],
+    "answer": "*Di* podaje materiał i zawartość, *da* przeznaczenie, a *a* wzór, smak i sposób przyrządzenia."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "part": "L17",
+  "title": "Pochodzenie i droga",
+  "rule": [
+    "Gdy mówisz, skąd ktoś pochodzi, stawiasz <b>di</b>: *sono di Roma*; gdy mówisz, skąd przyjeżdża albo wraca, stawiasz *da*: *vengo da Roma*.",
+    "Drogę opisujesz tak: *da Roma a Milano* (początek i koniec), *passare per Firenze* (po drodze), *attraverso il parco* (na drugą stronę), *lungo il fiume* (wzdłuż).",
+    "Po polsku „jestem z Rzymu” i „wracam z Rzymu” mają to samo „z”, więc polski nie podpowie ci wyboru między *di* i *da*."
+  ],
+  "examples": [
+    {
+      "it": "Sono di Torino.",
+      "pl": "Jestem z Turynu."
+    },
+    {
+      "it": "Il treno viene da Napoli.",
+      "pl": "Pociąg jedzie z Neapolu."
+    },
+    {
+      "it": "Da Roma a Milano ci vogliono tre ore.",
+      "pl": "Z Rzymu do Mediolanu jedzie się trzy godziny."
+    },
+    {
+      "it": "Il treno passa per Firenze.",
+      "pl": "Pociąg jedzie przez Florencję."
+    }
+  ],
+  "contrast": "Po polsku „przez Florencję” i „przez park” to to samo „przez”. Po włosku pierwsze to *per Firenze* (po drodze), drugie *attraverso il parco* (na drugą stronę).",
+  "induction": null
+}

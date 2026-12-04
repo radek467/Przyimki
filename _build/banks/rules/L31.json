@@ -1,0 +1,29 @@
+{
+  "part": "L31",
+  "title": "Czasowniki + a (osoba)",
+  "rule": [
+    "Przy dziewięciu czasownikach tej lekcji osoba, do której coś kierujesz albo której coś dotyczy, stoi po <b>a</b>: *telefonare*, *rispondere*, *scrivere*, *dire*, *dare*, *regalare*, *piacere*, *assomigliare*, *mancare*.",
+    "Po polsku ta osoba bywa w celowniku („dać komuś”), po „do” („dzwonić do”) albo po „na” („odpowiadać na pytanie”), więc polski nie podpowie ci przyimka.",
+    "Uczysz się czasownika razem z *a* jako jednej frazy, a przed rodzajnikiem pamiętasz o formie zlanej: *al*, *alla*, *ai*."
+  ],
+  "examples": [
+    {
+      "it": "Telefono al dentista.",
+      "pl": "Dzwonię do dentysty."
+    },
+    {
+      "it": "Rispondo a una mail.",
+      "pl": "Odpowiadam na maila."
+    },
+    {
+      "it": "Il pane piace a Sandro.",
+      "pl": "Sandro lubi chleb."
+    },
+    {
+      "it": "Il suo cane manca a Sandro.",
+      "pl": "Sandro tęskni za swoim psem."
+    }
+  ],
+  "contrast": "Po polsku mówisz „dzwonię do lekarza” i „odpowiadam na pytanie”, a po włosku w obu przypadkach stoi *a*, nigdy *su*. „Lubię” i „tęsknię” mają inny podmiot niż po polsku: *il pane piace a Sandro*, *il cane manca a Sandro*. *Chiamare* nie ma przyimka: *chiamo Marta*, ale *telefono a Marta*.",
+  "induction": null
+}

@@ -1,0 +1,17 @@
+{
+ "part": "L04",
+ "title": "in",
+ "rule": [
+  "<b>In</b> stawiasz przed krajem i regionem (*in Spagna*, *in Sicilia*), pokojem i miejscem pracy (*in cucina*, *in ufficio*, *in classe*), pojazdem (*in treno*), miesiącem, porą roku (*in maggio*, *in estate*) i językiem rozmowy (*scrivo in inglese*).",
+  "*In* + czas mówi, ile trwało zrobienie czegoś do końca (*l'ho finito in due ore*), a gdy coś trwa do dziś, stawiasz *da* (*studio qui da due anni*).",
+  "Granice: miasto oraz słowa *casa*, *scuola* i *letto* biorą *a*, „pieszo” to *a piedi*, a dzień tygodnia stoi bez przyimka (*lunedì*). Przedmiot nauki dostaje *di* (*insegnante di inglese*). Obok *in maggio* i *in estate* poprawne są też *a maggio* i *d'estate*."
+ ],
+ "examples": [
+  {"it": "Abito a Bari, in Puglia, ma lavoro in Germania.", "pl": "Mieszkam w Bari, w Apulii, ale pracuję w Niemczech."},
+  {"it": "Lavoro in banca, ma oggi sono a casa.", "pl": "Pracuję w banku, ale dziś jestem w domu."},
+  {"it": "Vado in ufficio in autobus, ma torno a piedi.", "pl": "Do biura jeżdżę autobusem, ale wracam pieszo."},
+  {"it": "Studio il tedesco da un anno e ho letto il primo libro in un mese.", "pl": "Uczę się niemieckiego od roku, a pierwsza książka zajęła mi miesiąc."}
+ ],
+ "contrast": "Polskie „do”, „w”, „na”, „po” i narzędnik nie wskażą ci *in*: „do Rzymu” to *a Roma*, „na Sycylii” to *in Sicilia*, „po angielsku” to *in inglese*, „samochodem” to *in macchina*, a „w poniedziałek” to samo *lunedì*.",
+ "induction": null
+}

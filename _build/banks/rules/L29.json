@@ -1,0 +1,29 @@
+{
+ "part": "L29",
+ "title": "Partytyw i porównanie",
+ "rule": [
+  "Przed częścią, ilością i liczbą stawiasz <b>di</b>: *un po' di zucchero*, *uno di noi*, *più di dieci euro*.",
+  "W porównaniu drugi element (osobę, rzecz, nazwę) wprowadza *di*: *più alto di me*. Między dwiema cechami lub czynnościami stoi *che*: *più bello che utile*.",
+  "Po najwyższym stopniu grupę wskazujesz przez *di* z rodzajnikiem: *il più alto della classe*. Przy liczbie mnogiej pasuje też *tra* i *fra*."
+ ],
+ "examples": [
+  {
+   "it": "Vorrei un po' di zucchero.",
+   "pl": "Poproszę odrobinę cukru."
+  },
+  {
+   "it": "Marco è più alto di me.",
+   "pl": "Marco jest wyższy ode mnie."
+  },
+  {
+   "it": "È più bello che utile.",
+   "pl": "Jest ładniejszy niż użyteczny."
+  },
+  {
+   "it": "Uno di noi parte domani.",
+   "pl": "Jeden z nas wyjeżdża jutro."
+  }
+ ],
+ "contrast": "Po polsku w obu porównaniach mówisz „niż” („wyższy niż ja”, „ładniejszy niż użyteczny”). Po włosku wybierasz: *di me*, ale *che utile*.",
+ "induction": null
+}

@@ -1,0 +1,29 @@
+{
+ "part": "L05",
+ "title": "con",
+ "rule": [
+  "Gdy coś robisz razem z kimś, czymś lub w jakiś sposób, stawiasz <b>con</b>: *esco con Marta*, *scrivo con la penna*, *con calma*.",
+  "To samo *con* stoi przed składnikiem (*la pasta con il pesto*), okolicznością (*con questo caldo*), kwotą (*con dieci euro*) i pomocą (*con l'aiuto di*).",
+  "Z zaimkami też *con*: *con me*, *con te*, *con lui*; w pytaniach *con chi?* i *con che cosa?*"
+ ],
+ "examples": [
+  {
+   "it": "Esco con Marta.",
+   "pl": "Wychodzę z Martą."
+  },
+  {
+   "it": "Scrivo con la penna.",
+   "pl": "Piszę piórem."
+  },
+  {
+   "it": "Vieni con me?",
+   "pl": "Idziesz ze mną?"
+  },
+  {
+   "it": "Con questo caldo non esco.",
+   "pl": "Przy takim upale nie wychodzę."
+  }
+ ],
+ "contrast": "Po polsku „z Martą” to narzędnik z przyimkiem, a „piórem” to sam narzędnik, bez przyimka. Po włosku w obu wypadkach potrzebujesz *con*: *con Marta*, *con la penna*.",
+ "induction": null
+}

@@ -1,0 +1,29 @@
+{
+  "part": "L02",
+  "title": "a",
+  "rule": [
+    "Przed nazwą miasta stawiasz <b>a</b>, i gdy tam jedziesz, i gdy tam jesteś: *vado a Roma*, *abito a Roma*. Przed krajem stoi *in*, przed osobą, do której idziesz, *da*, a pochodzenie to *sono di Roma*.",
+    "*A* wskazuje też odbiorcę (*scrivo a Marta*, *ad Anna*), godzinę (*alle otto*, *all'una*, *a mezzogiorno*), wiek, w którym coś się stało (*a vent'anni*), posiłek (*a cena*) i trzy miejsca bez rodzajnika: *a casa*, *a scuola*, *a letto*.",
+    "Granice: *chiamare*, *ringraziare* i *vedere* łączą się z osobą bez przyimka; biuro i bank to *in ufficio*, *in banca*; dzień tygodnia stoi bez przyimka; wiek jako cecha osoby to *di* (*una donna di trent'anni*)."
+  ],
+  "examples": [
+    {
+      "it": "Abito a Torino, ma sono di Bari.",
+      "pl": "Mieszkam w Turynie, ale jestem z Bari."
+    },
+    {
+      "it": "Ho chiesto a Paolo l'indirizzo, poi ho chiamato Marta.",
+      "pl": "Zapytałam Paola o adres, potem zadzwoniłam do Marty."
+    },
+    {
+      "it": "Il treno parte all'una, il negozio apre alle nove.",
+      "pl": "Pociąg odjeżdża o pierwszej, a sklep jest czynny od dziewiątej."
+    },
+    {
+      "it": "Mi sono sposato a trent'anni.",
+      "pl": "Ożeniłem się w wieku trzydziestu lat."
+    }
+  ],
+  "contrast": "Polskie „do” i „w” nie rozstrzygają wyboru: „do Rzymu” i „w Rzymie” to *a Roma*, „do Polski” to *in Polonia*, „do Marka” to *da Marco*. Polski przypadek też nie pomaga: „pytam Annę” to *chiedo ad Anna*, a „dziękuję Annie” to *ringrazio Anna*.",
+  "induction": null
+}

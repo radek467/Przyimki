@@ -1,0 +1,87 @@
+{
+  "part": "L01",
+  "title": "Czym jest przyimek + di",
+  "rule": [
+    "Gdy jeden rzeczownik określa drugi (właściciel, materiał, zawartość), stawiasz między nimi <b>di</b>: *la chiave di casa*, *un bicchiere d'acqua*.",
+    "Po *essere* *di* mówi, skąd ktoś jest (*sono di Cracovia*); po czasowniku ruchu stoi *da*, a przed miejscem pobytu *a* lub *in*.",
+    "Polskie „z”, „do” i dopełniacz nie zawsze dają *di*: *con la barba*, *occhiali da sole*, *telefono a Giulia*."
+  ],
+  "examples": [
+    {
+      "it": "Ho una borsa di pelle e un bicchiere d'acqua.",
+      "pl": "Mam skórzaną torbę i szklankę wody."
+    },
+    {
+      "it": "Sono di Cracovia, ma abito a Varsavia.",
+      "pl": "Jestem z Krakowa, ale mieszkam w Warszawie."
+    },
+    {
+      "it": "una foto di lui / una foto con lui",
+      "pl": "jego zdjęcie / zdjęcie z nim"
+    },
+    {
+      "it": "una tazza di tè / una tazza da tè",
+      "pl": "filiżanka herbaty / filiżanka do herbaty"
+    }
+  ],
+  "contrast": "Po polsku dopełniacz (*samochód Pawła*, *szklanka wody*) nie ma przyimka, a po włosku stawiasz *di*. Polskie „z” daje za to różne przyimki: *z wełny* to *di lana*, *z brodą* to *con la barba*, a *z Warszawy* po czasowniku ruchu to *da Varsavia*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "la macchina di Luca",
+        "pl": "samochód Luki"
+      },
+      {
+        "it": "una borsa di pelle",
+        "pl": "torba ze skóry"
+      },
+      {
+        "it": "un bicchiere d'acqua",
+        "pl": "szklanka wody"
+      },
+      {
+        "it": "Sono di Cracovia.",
+        "pl": "Jestem z Krakowa."
+      },
+      {
+        "it": "un signore con la barba",
+        "pl": "pan z brodą"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Przewidź na podstawie przykładów: jak powiesz „zdjęcie Anny”?",
+        "options": [
+          "la foto Anna",
+          "la foto di Anna",
+          "la foto con Anna"
+        ],
+        "answer": "la foto di Anna"
+      },
+      {
+        "q": "Ktoś ułożył regułę: „polskie z to zawsze *di*”. Który przykład ją obala?",
+        "options": [
+          "una borsa di pelle",
+          "Sono di Cracovia.",
+          "un signore con la barba"
+        ],
+        "answer": "un signore con la barba"
+      },
+      {
+        "q": "Przewidź: jak powiesz „klucz do domu”?",
+        "options": [
+          "la chiave a casa",
+          "la chiave di casa",
+          "la chiave casa"
+        ],
+        "answer": "la chiave di casa"
+      }
+    ],
+    "rule_options": [
+      "*Di* łączy rzeczownik z rzeczownikiem, który go określa (właściciel, materiał, zawartość), i po *essere* podaje pochodzenie; towarzystwo i cechę wyglądu wyraża *con*.",
+      "*Di* stawiasz wszędzie tam, gdzie po polsku stoi „z”.",
+      "*Di* stawiasz tylko tam, gdzie po polsku jest dopełniacz."
+    ],
+    "answer": "*Di* łączy rzeczownik z rzeczownikiem, który go określa (właściciel, materiał, zawartość), i po *essere* podaje pochodzenie; towarzystwo i cechę wyglądu wyraża *con*."
+  }
+}

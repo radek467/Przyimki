@@ -1,0 +1,29 @@
+{
+  "part": "L22",
+  "title": "Od … do …",
+  "rule": [
+    "Przedział godzin zapisujesz przez <b>dalle … alle …</b>: *lavoro dalle nove alle cinque*. Przedział dni lub dat ma *dal … al …*: *apre dal lunedì al venerdì*.",
+    "Jeden moment to *alle otto*, a początek trwania to *dalle otto*. „Między … a …” to *tra le nove e le dieci*.",
+    "Przed godzinami od dwóch wzwyż przyimek zlewa się z rodzajnikiem *le*: *da* + *le nove* to *dalle nove*, *a* + *le cinque* to *alle cinque*."
+  ],
+  "examples": [
+    {
+      "it": "Lavoro dalle nove alle cinque.",
+      "pl": "Pracuję od dziewiątej do piątej."
+    },
+    {
+      "it": "Il museo apre dal martedì al sabato.",
+      "pl": "Muzeum jest otwarte od wtorku do soboty."
+    },
+    {
+      "it": "Il film comincia alle otto.",
+      "pl": "Film zaczyna się o ósmej."
+    },
+    {
+      "it": "Vengo tra le nove e le dieci.",
+      "pl": "Przyjdę między dziewiątą a dziesiątą."
+    }
+  ],
+  "contrast": "Po polsku „o ósmej” i „od ósmej” różnią się jedną literą. Po włosku to *alle otto* i *dalle otto*, a „od … do …” to zawsze para *dalle … alle …*.",
+  "induction": null
+}

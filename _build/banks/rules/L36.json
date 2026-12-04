@@ -1,0 +1,17 @@
+{
+  "part": "L36",
+  "title": "Ten sam czasownik, różne przyimki",
+  "rule": [
+    "Przyimek zmienia znaczenie czasownika: *pensare a* to „myśleć o kimś”, a <b>pensare di</b> + bezokolicznik to „zamierzać” albo „sądzić”.",
+    "Osoba, którą pytasz, dostaje *a* (*chiedere a Elena*), a pytanie o kogoś i prośba o zrobienie dostają <b>di</b>: *chiedere di Elena*, *chiedere di uscire*.",
+    "Rozmowę z kimś wyrażasz przez <b>parlare con</b> (temat to *parlare di*); w podróży cel to *partire per*, a początek to *partire da*."
+  ],
+  "examples": [
+    {"it": "Laura pensa di cambiare lavoro in primavera.", "pl": "Laura zamierza zmienić pracę wiosną."},
+    {"it": "Alla reception hanno chiesto di Anna.", "pl": "W recepcji pytano o Annę."},
+    {"it": "Chiedo a Elena di aspettare.", "pl": "Proszę Elenę, żeby poczekała."},
+    {"it": "Il pullman parte da Siena per Livorno.", "pl": "Autobus odjeżdża ze Sieny do Livorno."}
+  ],
+  "contrast": "Polskie „pytać o” i „zapytać kogoś” brzmią blisko, a po włosku to dwa wzorce: *chiedere di qualcuno* i *chiedere a qualcuno*. „Wyjechać do” to *partire per*, nie *a* ani *in*. „Sądzić, że” przy tym samym podmiocie to *credere di* + bezokolicznik, bez „że”.",
+  "induction": null
+}

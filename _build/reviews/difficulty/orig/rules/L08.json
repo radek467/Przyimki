@@ -1,0 +1,29 @@
+{
+ "part": "L08",
+ "title": "tra / fra",
+ "rule": [
+  "Przyimki *tra* i *fra* znaczą to samo: „między” miejscami lub osobami (*tra le due case*, *fra amici*) oraz „za” przy czasie (*fra due giorni*).",
+  "Wybierz ten, który lepiej brzmi, i unikaj powtórzenia początku następnego słowa: lepiej *fra tre anni* i *tra fratelli* niż *tra tre anni* i *fra fratelli*.",
+  "Po polsku „za dwa dni” to *fra due giorni*, a „na dwa dni” to *per due giorni*."
+ ],
+ "examples": [
+  {
+   "it": "Il bar è tra la banca e la posta.",
+   "pl": "Bar jest między bankiem a pocztą."
+  },
+  {
+   "it": "Parto fra due giorni.",
+   "pl": "Wyjeżdżam za dwa dni."
+  },
+  {
+   "it": "Resta fra noi.",
+   "pl": "To zostaje między nami."
+  },
+  {
+   "it": "Vengo tra le otto e le nove.",
+   "pl": "Przyjdę między ósmą a dziewiątą."
+  }
+ ],
+ "contrast": "Po polsku „za dwa dni” i „między domami” to dwa różne słowa. Po włosku oba znaczenia ma jeden przyimek: *tra* albo *fra*.",
+ "induction": null
+}

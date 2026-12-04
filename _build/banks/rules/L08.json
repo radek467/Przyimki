@@ -1,0 +1,29 @@
+{
+ "part": "L08",
+ "title": "tra / fra",
+ "rule": [
+  "<b>Tra</b> (albo *fra*, to samo słowo) stawiasz, gdy coś leży między dwoma punktami (*tra la banca e la posta*, *tra le nove e le dieci*, *tra me e te*), w grupie (*tra noi*, *chi tra voi*) albo gdy liczysz czas od teraz do przodu (*fra due giorni*, *Fra quanto?*).",
+  "Najpierw sprawdź, co stoi po przyimku: dwa punkty łączy zawsze *e*, nigdy *a*; jedna godzina to *a mezzogiorno*, czyjś dom – *da noi*, a osoba, z którą coś robisz – *con*.",
+  "Przy czasie zapytaj: kiedy, licząc od teraz (*tra*), od jak dawna (*da*), ile coś zajmuje (*in*), na jak długo (*per*), czy może liczysz od chwili w przeszłości (*dopo due giorni*)."
+ ],
+ "examples": [
+  {
+   "it": "Il bar è tra la banca e la posta.",
+   "pl": "Bar jest między bankiem a pocztą."
+  },
+  {
+   "it": "Parto fra una settimana. / Parto per una settimana.",
+   "pl": "Wyjeżdżam za tydzień. / Wyjeżdżam na tydzień."
+  },
+  {
+   "it": "Arrivo tra due ore. / Arrivo in due ore. / Sono qui da due ore.",
+   "pl": "Będę za dwie godziny. / Dojadę w dwie godziny. / Jestem tu od dwóch godzin."
+  },
+  {
+   "it": "Resta tra noi. / La festa è da noi.",
+   "pl": "To zostaje między nami. / Impreza jest u nas."
+  }
+ ],
+ "contrast": "Polskie „między X a Y” kusi, żeby wstawić *a*: po włosku *tra me e mia sorella*, a po przyimku *me*, nie *io*. Polskie „za” ma trzy odpowiedniki: za tydzień → *tra una settimana*, zapłacić za pokój → *per la camera*, „po dwóch dniach” w opowieści → *dopo due giorni*. „Kto z was” to *chi tra voi* albo *chi di voi*, nigdy *da voi*. *Tra di noi* i *tra tre anni* są poprawne, choć *tra noi* i *fra tre anni* brzmią lepiej.",
+ "induction": null
+}

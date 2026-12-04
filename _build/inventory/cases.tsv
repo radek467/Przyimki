@@ -1,0 +1,235 @@
+case_id	lesson	label_pl	example_it	csets	flags	gt_rules
+di.poss	L01	di: posiadanie i należenie	la macchina di Luca	DI-SPEC	pl	R-DI
+di.spec	L01	di: określenie (rzeczownik + di + rzeczownik)	la porta di casa	DI-SPEC	pl	R-DI
+di.pron	L01	di + zaimek: o kim jest zdjęcie, opowieść (una foto di lui)	una foto di lui	DI-SPEC	pl	R-DI
+di.org	L01	essere di + miasto (skąd jestem)	Sono di Cracovia.	ORIGIN		R-DI
+di.q	L01	Di dove sei? (pytanie o pochodzenie)	Di dove è Marta?	ORIGIN		R-DI
+di.mat	L01	di + materiał	una borsa di pelle	MAT	pl	R-DI
+di.cont	L01	di + zawartość i ilość	un bicchiere d'acqua	CONT	pl	R-DI
+di.elis	L01	elizja: d' przed samogłoską	un po' d'acqua	EUPH		R-DI
+q.di.chi	L01	pytanie: Di chi è? (czyje to jest?)	Di chi è questa borsa?	Q-PREP,DI-SPEC	pl	R-DI,R-Q
+a.city	L02	a + miasto (kierunek)	Vado a Roma.	PLACE-GEO,DIR	pl	R-A
+a.stay	L02	a + miasto (stan: gdzie jestem)	Abito a Torino.	PLACE-GEO	pl	R-A
+a.fixed	L02	a casa, a scuola, a letto	Sono a casa.	HOME-PLACE		R-A
+a.io	L02	a + osoba (dopełnienie dalsze)	Scrivo a Marta.	INDIRECT	pl	R-A
+a.hour	L02	a + godzina	Mi alzo alle sette.	TIME-PT		R-A
+a.age	L02	a + wiek	a vent'anni	TIME-PT		R-A
+a.ed	L02	ad przed a- (ad Alberto); a Alberto też poprawne	ad Alberto	EUPH		R-A
+a.meal	L02	a colazione, a pranzo, a cena	a pranzo	TIME-PT		R-A
+q.a	L02	pytania: A che ora? A chi?	A che ora parte il treno? / A chi scrivi?	Q-PREP,TIME-PT,INDIRECT	pl	R-A,R-Q
+da.org	L03	venire da (pochodzenie)	Vengo da Milano.	ORIGIN	pl,si	R-DA
+da.pers	L03	da + osoba (gdzie / dokąd: u kogoś)	Vado da Marco.	PERSON	pl,si	R-DA
+da.pers.pron	L03	da me, da te, da noi	Vieni da me?	PERSON	pl	R-DA
+da.since.dur	L03	da + czas trwania (od dwóch lat)	Abito qui da due anni.	TIME-DUR	pl,si	R-DA
+da.since.date	L03	da + punkt początku (od poniedziałku)	Lavoro qui da lunedì scorso.	TIME-DUR	pl,si	R-DA
+da.adv	L03	da qui, da lì, da dove	Da dove vieni?	ADV-LOC,ORIGIN		R-DA
+da.quando	L03	da quando? (od kiedy)	Da quando studi italiano?	TIME-DUR	pl	R-DA
+da.bambino	L03	da bambino, da piccolo	Da piccola vivevo a Roma.	TIME-DUR		R-DA
+q.da	L03	pytania: Da dove? Da quanto tempo?	Da quanto tempo abiti qui?	Q-PREP,TIME-DUR,ORIGIN	pl	R-DA,R-Q
+in.country	L04	in + kraj	Vivo in Italia.	PLACE-GEO	pl	R-IN
+in.region	L04	in + region	Vado in Toscana.	PLACE-GEO	pl	R-IN
+in.room	L04	in + pomieszczenie (in cucina)	È in cucina.	PLACE-INSIDE	pl	R-IN
+in.vehicle	L04	in treno, in macchina, in bici	Viaggio in treno.	VEHICLE	pl	R-IN
+in.month	L04	in + miesiąc (in maggio, też a maggio)	Parto in maggio. / Parto a maggio.	TIME-PT	pl	R-IN
+in.season	L04	in + pora roku	in estate	TIME-PT		R-IN
+in.within	L04	in + czas wykonania (w dwie godziny)	Finisco in due ore.	TIME-DUR	pl	R-IN
+in.lang	L04	in + język	Scrivo in italiano.	LANG	pl	R-IN
+q.in	L04	pytania: In che anno? In quale città?	In che anno sei nato?	Q-PREP,TIME-PT	pl	R-IN,R-Q
+con.comp	L05	con + osoba (towarzystwo)	Esco con Marta.	COMP	pl	R-CON
+con.pron	L05	con me, con te, con lui	Vieni con me?	COMP		R-CON
+con.instr	L05	con + narzędzie	Scrivo con la penna.	INSTR	pl	R-CON
+con.manner	L05	con + sposób (con calma)	con piacere	MANNER		R-CON
+con.food	L05	con + składnik (pasta con il pesto)	la pasta con il pesto	FOOD	pl	R-CON
+con.circ	L05	con + okoliczność (con questo caldo)	Con questo caldo non esco.	CAUSE		R-CON
+con.quant	L05	con + kwota lub środek (con dieci euro)	Con dieci euro compro il pane.	INSTR		R-CON
+con.help	L05	con + pomoc (con l'aiuto di)	con l'aiuto di un amico	INSTR		R-CON
+q.con	L05	pytania: Con chi? Con che cosa?	Con chi vai al cinema?	Q-PREP,COMP	pl	R-CON,R-Q
+su.surface	L06	su + powierzchnia (sul tavolo)	Il libro è sul tavolo.	ON	pl	R-SU
+su.topic	L06	su + temat (un libro su Verdi)	un film sulla guerra	TOPIC	pl	R-SU
+su.media	L06	su internet, su Instagram, sul giornale	L'ho letto su internet.	MEDIA,ON	pl	R-SU
+su.ratio	L06	su + ułamek (tre su cinque)	Tre su cinque sono d'accordo.	QUANT		R-SU
+su.place	L06	su + miejsce (sul balcone, sulla spiaggia)	Siamo sulla spiaggia.	ON,PLACE-INSIDE	pl	R-SU
+su.road	L06	su + droga lub planeta jako powierzchnia (sulla strada, sulla Terra)	C'è ghiaccio sulla strada.	ON		R-SU
+su.vehicle	L06	su + pojazd (sull'autobus)	Sono sull'autobus.	VEHICLE	pl	R-SU
+q.su	L06	pytanie: Su che cosa? (o czym jest książka?)	Su quale argomento scrivi la tesi?	Q-PREP,TOPIC		R-SU,R-Q
+per.dest	L07	per + kierunek (un treno per Roma)	Parto per Milano.	DIR	pl	R-PER
+per.rec	L07	per + odbiorca (un regalo per te)	un regalo per te	INDIRECT	pl	R-PER
+per.dur	L07	per + czas trwania (per tre ore)	Studio per tre ore.	TIME-DUR	pl	R-PER
+per.thank	L07	grazie per…	Grazie per l'aiuto.	CAUSE	pl	R-PER
+per.opin	L07	per me, per te (moim zdaniem)	Per me ha ragione Marco.	OPINION		R-PER
+per.chan	L07	per telefono, per email, per posta	Ti scrivo per email.	MEANS	pl	R-PER
+per.cent	L07	per cento	dieci per cento	QUANT		R-PER
+q.per	L07	pytania: Per chi? Per quanto tempo?	Per quanto tempo resti a Roma?	Q-PREP,TIME-DUR,INDIRECT	pl	R-PER,R-Q
+tra.pos	L08	tra/fra + położenie	tra le due case	BETWEEN		R-TRA
+tra.fut	L08	fra due giorni (za dwa dni)	Parto fra due giorni.	TIME-DUR	pl,si	R-TRA
+tra.group	L08	fra amici, tra noi	Resta fra noi.	BETWEEN		R-TRA
+tra.range	L08	tra le otto e le nove	Vengo tra le otto e le nove.	BETWEEN,RANGE		R-TRA
+tra.pron	L08	tra me e te	Tra me e te c'è un accordo.	BETWEEN		R-TRA
+tra.choice	L08	tra czy fra? (to samo, dbaj o brzmienie)	fra tre anni / tra fratelli	BETWEEN		R-TRA
+q.fra	L08	pytanie: Fra quanto? (za ile?)	Fra quanto arriva l'autobus?	Q-PREP,TIME-DUR	pl	R-TRA,R-Q
+art.choice	L10	wybór rodzajnika (il, lo, l', la, i, gli, le)	lo zaino, l'amico, gli studenti	ART		R-ART
+a.art.sg.m	L10	a + il, lo, l' → al, allo, all'	Vado al mare.	ART	pl,si	R-ART
+a.art.sg.f	L10	a + la, l' → alla, all'	Vado alla stazione.	ART	pl	R-ART
+a.art.pl	L10	a + i, gli, le → ai, agli, alle	Telefono agli amici.	ART	pl	R-ART
+di.art.sg.m	L10	di + il, lo, l' → del, dello, dell'	il libro del professore	ART	pl	R-ART
+di.art.sg.f	L10	di + la, l' → della, dell'	la casa della nonna	ART	pl	R-ART
+di.art.pl	L10	di + i, gli, le → dei, degli, delle	i figli dei vicini	ART	pl	R-ART
+da.art.sg.m	L11	da + il, lo, l' → dal, dallo, dall'	Torno dal lavoro.	ART	pl	R-ART
+da.art.sg.f	L11	da + la, l' → dalla, dall'	Vengo dalla Polonia.	ART	pl	R-ART
+da.art.pl	L11	da + i, gli, le → dai, dagli, dalle	Vado dai nonni.	ART	pl	R-ART
+in.art.sg.m	L11	in + il, lo, l' → nel, nello, nell'	nel giardino	ART	pl	R-ART
+in.art.sg.f	L11	in + la, l' → nella, nell'	nella borsa	ART	pl	R-ART
+in.art.pl	L11	in + i, gli, le → nei, negli, nelle	negli Stati Uniti	ART	pl	R-ART
+in.art.year	L11	nel 2024, nel mese di maggio	Sono nato nel 1990.	ART		R-ART
+su.art.sg.m	L12	su + il, lo, l' → sul, sullo, sull'	sul tavolo	ART	pl	R-ART
+su.art.sg.f	L12	su + la, l' → sulla, sull'	sulla sedia	ART	pl	R-ART
+su.art.pl	L12	su + i, gli, le → sui, sugli, sulle	sugli scaffali	ART	pl	R-ART
+con.art	L12	con il / col, con i / coi (obie formy są częste)	con il cane	ART		R-ART
+art.mix	L12	tabela zbiorcza: 5 przyimków × rodzajniki	dal medico / nel cassetto / sul treno	ART	pl	R-ART
+art.mix.contrast	L12	del / dal / nel: który przyimek tu?	le chiavi della macchina / scendo dalla macchina / nella macchina	ART		R-ART
+art.place.nopart	L13	bez rodzajnika: in Italia, in casa, a scuola	Vivo in Italia.	ART-USE		R-ART-USE
+art.place.part	L13	z rodzajnikiem: negli Stati Uniti, nella Roma antica	Vado negli Stati Uniti.	ART-USE	pl	R-ART-USE
+art.poss	L13	a mia madre / alla mia amica	Scrivo a mia madre.	ART-USE	pl	R-ART-USE
+art.partitive	L13	del pane, dello zucchero, degli amici	Vorrei del pane.	ART-USE,PART		R-ART-USE
+art.lang	L13	in italiano / nell'italiano di Roma	Parlo in italiano.	ART-USE,LANG		R-ART-USE
+art.person	L13	da Marco / dal medico	Vado da Marco, dal dentista.	ART-USE		R-ART-USE
+art.date	L13	il 5 maggio, dal 5 al 10	Parto il 5 maggio.	ART-USE		R-ART-USE
+geo.city.country	L14	a + miasto, in + kraj	Vivo a Napoli, in Italia.	PLACE-GEO,GEO-ISLAND	pl	R-GEO
+geo.region	L14	in + region; na północy → nel Nord / al Nord	in Toscana, nel Nord	PLACE-GEO	pl	R-GEO
+geo.continent	L14	in + kontynent	in Europa	PLACE-GEO		R-GEO
+geo.plural	L14	kraje w liczbie mnogiej (negli Stati Uniti)	Vado nelle Filippine.	PLACE-GEO,ART-USE	pl	R-GEO
+geo.island.small	L14	a + wiele wysp, zwłaszcza małych (a Capri, a Cuba): tendencja, nie reguła	Vado a Capri.	GEO-ISLAND	pl	R-GEO
+geo.island.big	L14	in + duża wyspa (in Sicilia)	Vivo in Sardegna.	GEO-ISLAND	pl	R-GEO
+geo.modified	L14	miasto z określeniem (nella Roma antica)	nella Parigi del 1900	PLACE-GEO,ART-USE		R-GEO
+geo.origin	L14	vengo da + kraj	Vengo dalla Germania.	ORIGIN	pl	R-GEO
+place.a.pattern	L15	a casa, a scuola, a lezione, a letto	Sono a scuola.	HOME-PLACE		R-PLACE
+place.in.pattern	L15	in ufficio, in banca, in campagna	Lavoro in banca.	PLACE-INSIDE		R-PLACE
+place.art.pattern	L15	al bar, al cinema, alla stazione	Sono al bar.	PLACE-ART		R-PLACE
+place.a.in.contrast	L18	a scuola / in classe, al bar / in biblioteca	Sono a scuola, in classe.	HOME-PLACE,PLACE-INSIDE,PLACE-ART	pl	R-PLACE
+place.street	L15	ulica i plac: in via Roma, in piazza	Abito in via Garibaldi, vicino a piazza Duomo.	PLACE-INSIDE,ON	pl	R-PLACE
+da.pers.name	L16	da + imię (da Marco)	Vado da Marco.	PERSON	pl	R-DA
+da.pers.prof	L16	dal medico, dalla dentista	Vado dal medico.	PERSON	pl	R-DA
+da.pers.shop	L16	dal panettiere, dal parrucchiere	Compro il pane dal panettiere.	PERSON	pl	R-DA
+da.pers.family	L16	dai nonni, dai miei genitori	Sto dai miei genitori.	PERSON	pl	R-DA
+da.pers.at	L16	sto da Marco (jestem u Marka)	Questa sera sto da Marco.	PERSON	pl	R-DA
+da.vs.a	L16	da Marco / a casa di Marco	Vado da Marco / a casa di Marco.	PERSON,DIR		R-DA
+da.pers.come	L16	venire da + osoba (przyjdę do ciebie)	Vengo da te alle otto.	PERSON	pl	R-DA
+di.vs.da.org	L17	sono di Roma / vengo da Roma	Sono di Roma, vengo da Roma.	ORIGIN	pl	R-DI,R-DA
+da.a.range	L17	da Roma a Milano	Da Roma a Milano ci vogliono tre ore.	RANGE		R-DA
+per.pass	L17	passare per Firenze, per la strada	Il treno passa per Firenze.	PATH	pl	R-PER
+attraverso	L17	attraverso il parco	Passo attraverso il parco.	PATH		R-PATH
+lungo	L17	lungo il fiume	Cammino lungo il fiume.	PATH		R-PATH
+motion.state	L18	essere a / in oraz andare a / in	Sono a Roma, vado a Roma.	PLACE-GEO,DIR,STATE-MOTION	pl	R-GEO
+arrivare.ain	L18	arrivare a Roma, arrivare in Italia	Arrivo a Roma domani.	DIR,PLACE-GEO		R-GEO
+q.place.mix	L18	Dove? Di dove? Da dove? (gdzie, skąd jesteś, skąd przychodzisz)	Di dove sei? / Da dove vieni adesso?	Q-PREP,ORIGIN,STATE-MOTION	pl	R-GEO,R-Q
+a.pass.time	L20	a Natale, a Pasqua, a mezzanotte	A Natale vado dai nonni.	TIME-PT		R-TIME
+in.year	L20	nel 2024, nel Novecento	Sono nato nel 1990.	TIME-PT	pl	R-TIME
+di.parts	L20	di mattina, di sera, di notte (zwyczajowo)	Di sera studio.	TIME-PT	pl	R-TIME
+in.part	L20	nel pomeriggio (dziś) / il pomeriggio, di pomeriggio (zwykle)	Nel pomeriggio ho una lezione.	TIME-PT	pl	R-TIME
+a.hour.rev	L20	alle otto, a mezzogiorno	Alle otto parto.	TIME-PT		R-TIME
+art.date.time	L20	il 5 maggio, nel mese di maggio	Il 5 maggio parto.	TIME-PT		R-TIME
+in.season.rev	L20	in primavera, in estate	In estate vado al mare.	TIME-PT		R-TIME
+day.noprep	L20	dni tygodnia bez przyimka: lunedì (w ten poniedziałek) / il lunedì (w poniedziałki)	Lunedì vado dal dentista. / Il lunedì lavoro a casa.	TIME-PT,PL-W	pl	R-TIME
+da.dur.rev	L21	da due anni	Studio italiano da due anni.	TIME-DUR	pl,si	R-TIME
+per.dur.rev	L21	per due anni	Ho vissuto a Roma per due anni.	TIME-DUR	pl,si	R-TIME
+in.dur.rev	L21	in due ore (w ciągu)	Finisco in due ore.	TIME-DUR	pl	R-TIME
+fra.fut.rev	L21	fra due ore (za dwie godziny)	Arrivo fra due ore.	TIME-DUR	pl,si	R-TIME
+fa.ago	L21	due anni fa (temu)	Sono arrivato due anni fa.	TIME-DUR	pl	R-TIME
+per.plan	L21	per + planowany czas (prenotare per due notti)	Ho prenotato per due notti.	TIME-DUR	pl	R-TIME
+q.time.mix	L21	Da quanto tempo? Per quanto tempo? Fra quanto? Quanto tempo fa?	Da quanto tempo lavori qui?	Q-PREP,TIME-DUR	pl	R-TIME,R-Q
+dalle.alle	L22	dalle nove alle cinque	Lavoro dalle nove alle cinque.	RANGE	pl	R-TIME
+dal.al	L22	dal lunedì al venerdì, dal 1° al 10 agosto	Apre dal lunedì al venerdì.	RANGE	pl	R-TIME
+da.ora.a	L22	a + godzina vs da + godzina	Parto alle otto / Lavoro dalle otto.	RANGE,TIME-PT		R-TIME
+tra.e	L22	tra le nove e le dieci	Vengo tra le nove e le dieci.	RANGE,BETWEEN		R-TIME
+merge.time	L22	alle / delle / dalle w wyrażeniach czasu	dalle sette alle otto	ART		R-TIME
+pl.za	L23	polskie za: za dwa dni, za tydzień	za dwa dni = fra due giorni	PL-ZA	pl,si	R-TIME
+pl.od	L23	polskie od: od poniedziałku, od dwóch lat	od dwóch lat = da due anni	PL-OD	pl,si	R-TIME
+pl.do	L23	polskie do: do piątku, do ósmej	do piątku = fino a venerdì	PL-DO	pl	R-TIME
+pl.przez	L23	polskie przez: przez dwa lata	przez dwa lata = per due anni	PL-PRZEZ	pl	R-TIME
+pl.w	L23	polskie w: w poniedziałek, w maju	w maju = in maggio / a maggio; w poniedziałek = lunedì	PL-W	pl	R-TIME
+manner.a.piedi	L24	a piedi, a cavallo	Vado al lavoro a piedi.	VEHICLE,MANNER		R-MEANS
+manner.in.mezzo	L24	in treno, in aereo, in bici	Viaggio in aereo.	VEHICLE	pl	R-MEANS
+manner.a.mano	L24	a mano, a macchina (o sposobie wykonania)	Lavo i piatti a mano.	MANNER		R-MEANS
+manner.a.voce	L24	a voce alta, a voce bassa	Parla a voce bassa.	MANNER		R-MEANS
+manner.in.fretta	L24	in fretta, in silenzio, in pace	Mangio in fretta.	MANNER		R-MEANS
+manner.di.corsa	L24	di corsa, di nascosto	Esco di corsa.	MANNER		R-MEANS
+manner.con.calma	L24	con calma, con attenzione, con piacere	Rispondo con calma.	MANNER		R-MEANS
+manner.per	L24	per telefono, per posta (kanał)	Ti chiamo per telefono.	MEANS	pl	R-MEANS
+cause.per	L26	per + przyczyna (per il freddo)	Resto a casa per il freddo.	CAUSE	pl	R-CAUSE
+cause.di	L26	di + przyczyna emocjonalna (morire di fame)	Piange di gioia.	CAUSE	pl	R-CAUSE
+cause.da	L26	da + przyczyna (tremare dal freddo)	Tremo dal freddo.	CAUSE	pl	R-CAUSE
+cause.vs	L26	per / di / da: przyczyna	Piange di gioia. / Trema dal freddo. / Resto a casa per la pioggia.	CAUSE		R-CAUSE
+purpose.person	L26	per + osoba lub cel (lo faccio per te)	Lo faccio per te.	PURPOSE,INDIRECT	pl	R-CAUSE
+purpose.noun	L26	per + rzeczownik (per lavoro, per studio)	Sono a Roma per lavoro.	PURPOSE	pl	R-CAUSE
+mat.di	L27	di + materiał (di legno)	un tavolo di legno	MAT		R-MAT
+mat.in	L27	in + materiał (in cotone)	una camicia in cotone	MAT		R-MAT
+cont.di	L27	di + zawartość (una tazza di tè)	una tazza di tè	CONT		R-MAT
+purpose.da	L27	da + przeznaczenie (una tazza da tè)	occhiali da sole	CONT,PURPOSE	pl,si	R-MAT
+pattern.a	L27	a righe, a quadri, a pois	una camicia a righe	MANNER		R-MAT
+taste.a	L27	al limone, alla fragola, al cioccolato	un gelato al limone	FOOD		R-MAT
+style.alla	L27	alla griglia, alla milanese, alla carbonara	pollo alla griglia	FOOD		R-MAT
+cont.vs.purpose	L27	di czy da: zawartość czy przeznaczenie	una tazza di tè / da tè	CONT,PURPOSE	pl	R-MAT
+agent.da	L28	da + sprawca (scritto da, dipinto da)	Il romanzo è stato scritto da Eco.	AGENT	pl,si	R-DA
+quality.da	L28	da + cecha (una ragazza dai capelli biondi)	una ragazza dai capelli biondi	QUALITY	pl	R-QUAL
+quality.con	L28	con + cecha (un uomo con la barba)	un uomo con la barba	QUALITY	pl	R-QUAL
+age.di	L28	di + wiek (una donna di trent'anni)	una donna di trent'anni	QUALITY		R-QUAL
+measure.di	L28	di + miara (un pacco di due chili)	un pacco di due chili	QUALITY		R-QUAL
+price.a	L28	a + cena (a tre euro al chilo)	Costano tre euro al chilo.	PRICE		R-QUAL
+speed.a	L28	a + prędkość (a cento all'ora)	Va a cento all'ora.	PRICE		R-QUAL
+freq.a	L28	a + częstotliwość (due volte alla settimana, też a settimana)	Vado in palestra due volte alla settimana.	PRICE	pl	R-QUAL
+part.di	L29	di + partytyw (del pane, un po' di)	Vorrei un po' di zucchero.	PART		R-PART
+cmp.di	L29	più alto di me (di w porównaniu)	Marco è più alto di me.	CMP	pl	R-PART
+cmp.che	L29	che w porównaniu (più bello che utile)	È più bello che utile.	CMP	pl	R-PART
+cmp.vs	L29	di czy che?	Più di dieci / più bello che utile	CMP	pl	R-PART
+sup.di	L29	il più alto della classe / tra tutti	il più alto della classe	CMP,QUANT		R-PART
+quant.di	L29	uno di noi, molti di loro	Uno di noi parte domani.	QUANT		R-PART
+num.di	L29	più di dieci, meno di venti	più di dieci euro	CMP,QUANT		R-PART
+per.inf	L47	per + bezokolicznik (cel)	Studio per imparare.	INF-PREP,PURPOSE	pl	R-INF
+da.inf	L47	da + bezokolicznik (qualcosa da bere)	Ho qualcosa da fare.	INF-PREP,PURPOSE	pl	R-INF
+senza.inf	L47	senza + bezokolicznik	Esco senza mangiare.	INF-PREP	pl	R-INF
+prima.inf	L47	prima di + bezokolicznik	Prima di uscire, chiamami.	INF-PREP	pl	R-INF
+dopo.inf	L47	dopo + aver / essere + imiesłów	Dopo aver mangiato, esco.	INF-PREP	pl	R-INF
+da.inf.pass	L47	essere da + bezokolicznik (to trzeba zrobić)	Questo lavoro è da finire entro lunedì.	INF-PREP		R-INF
+ci.place	L48	ci = a / in + miejsce (Ci vado domani.)	Vai a Roma? Sì, ci vado domani.	CI-NE,CI-USE	pl,si	R-CI
+ci.place.state	L48	ci = tam (stan: ci abito, ci sono stato)	Conosci Napoli? Sì, ci ho abitato per due anni.	CI-NE,CI-USE	pl	R-CI
+ci.a.thing	L48	ci = a + rzecz (ci penso, ci credo, ci provo)	Pensi all'esame? Sì, ci penso spesso.	CI-NE,CI-USE	pl,si	R-CI
+ci.riuscire	L48	ci = a + bezokolicznik (ci riesco, ci provo)	Riesci a finire? No, non ci riesco.	CI-NE,CI-USE	pl	R-CI
+ci.su	L48	ci = su + coś (ci conto, puoi contarci)	Posso contare su di te? Sì, ci puoi contare.	CI-NE,CI-USE	pl	R-CI
+ci.pos	L48	miejsce ci w zdaniu (ci vado / devo andarci / ci sono andato)	Devo andarci domani. / Ci devo andare domani.	CI-USE		R-CI
+ci.vs.lo	L48	ci (a + coś) czy lo (bez przyimka)?	Ci penso. / Lo vedo.	CI-NE	pl	R-CI
+ne.di.topic	L49	ne = di + coś (ne parliamo)	Parliamo del viaggio? Sì, ne parliamo stasera.	CI-NE,NE-USE	pl,si	R-NE
+ne.di.need	L49	ne = di + coś po czasowniku (ne ho bisogno, ne ho paura)	Hai bisogno della macchina? Sì, ne ho bisogno.	CI-NE,NE-USE	pl	R-NE
+ne.di.adj	L49	ne = di + coś po przymiotniku (ne sono contento)	Sei contento del lavoro? Sì, ne sono contento.	CI-NE,NE-USE	pl	R-NE
+ne.da	L49	ne = da + miejsce (ne esco, ne vengo)	È entrato in banca e ne è uscito subito.	CI-NE,NE-USE	pl	R-NE
+ne.part	L49	ne = di + ilość (ne voglio due)	Quante mele vuoi? Ne voglio due.	NE-USE,QUANT,PART	pl,si	R-NE
+ne.vs.ci	L49	ci czy ne? (ci penso / ne parlo)	Ci penso spesso. / Ne parlo con Anna.	CI-NE	pl	R-CI,R-NE
+cui.a	L50	a cui (la persona a cui scrivo)	La ragazza a cui scrivo vive a Torino.	REL-PREP,REL-CHE	pl	R-CUI
+cui.di	L50	di cui (il libro di cui parlo)	Il libro di cui ti ho parlato è qui.	REL-PREP,REL-CHE	pl,si	R-CUI
+cui.in	L50	in cui (la città in cui vivo)	La città in cui vivo è piccola.	REL-PREP,REL-DOVE	pl	R-CUI
+cui.con	L50	con cui (l'amica con cui esco)	L'amica con cui esco si chiama Giulia.	REL-PREP	pl	R-CUI
+cui.per	L50	per cui (il motivo per cui)	Il motivo per cui ti chiamo è semplice.	REL-PREP	pl	R-CUI
+cui.da	L50	da cui (la città da cui vengo)	Il paese da cui vengo è in Calabria.	REL-PREP	pl	R-CUI
+che.vs.cui	L50	che (bez przyimka) czy przyimek + cui?	Il film che ho visto / il film di cui parlo	REL-CHE,REL-PREP	pl,si	R-CUI
+cui.gov	L51	cui z czasownikiem z przyimkiem (pensare a → a cui penso)	È una cosa a cui penso spesso.	REL-PREP	pl	R-CUI
+cui.su.tra	L51	su cui, tra cui	Il tavolo su cui lavoro è vecchio. / Molti amici, tra cui Marco	REL-PREP		R-CUI
+quale.art	L51	il quale z przyimkiem zlanym (al quale, della quale, nel quale)	La signora alla quale ho scritto è gentile.	REL-QUALE,ART	pl	R-CUI
+quale.vs.cui	L51	cui = il quale / la quale z przyimkiem (per cui = per la quale)	la ditta per cui lavoro = la ditta per la quale lavoro	REL-QUALE,REL-PREP		R-CUI
+dove.vs.in.cui	L51	in cui czy dove?	la casa in cui abito = la casa dove abito	REL-DOVE	pl	R-CUI
+pl.do.map	L55	polskie do → a, in, da, per, fino a, entro	do Rzymu / do lekarza / do piątku	PL-DO,PL-MAP	pl	R-PL
+pl.z.map	L55	polskie z → con, di, da	z Anią / z drewna / z Polski	PL-Z,PL-MAP	pl	R-PL
+pl.u.map	L55	polskie u → da, presso	u lekarza / u mnie	PL-U,PL-MAP	pl	R-PL
+pl.od.map	L55	polskie od → da	od poniedziałku / od Marka	PL-OD,PL-MAP	pl	R-PL
+pl.dla.map	L55	polskie dla → per	prezent dla ciebie	PL-DLA,PL-MAP	pl	R-PL
+pl.w.map	L56	polskie w → in, a, su, da	w domu / w maju / w pociągu	PL-W,PL-MAP	pl	R-PL
+pl.na.map	L56	polskie na → su, a, in, di	na stole / na dworcu / na Sycylii	PL-NA,PL-MAP	pl	R-PL
+pl.o.map	L56	polskie o → di, su, a	rozmawiać o / książka o	PL-O,PL-MAP	pl	R-PL
+pl.za.map	L56	polskie za → per, fra, dietro albo bez przyimka (pagare il caffè)	dziękuję za pomoc / za dwa dni / za domem / zapłacić za kawę = pagare il caffè	PL-ZA,PL-MAP	pl	R-PL
+pl.przez.map	L56	polskie przez → per, attraverso, da	przez park / przez dwa lata	PL-PRZEZ,PL-MAP,AGENT	pl	R-PL
+pl.bez.map	L57	polskie bez → senza	bez cukru	PL-BEZ,PL-MAP	pl	R-PL
+pl.wedlug.map	L57	polskie według → secondo	według mnie	PL-WEDLUG,PL-MAP	pl	R-PL
+pl.mimo.map	L57	polskie mimo → nonostante	mimo deszczu	PL-MIMO,PL-MAP	pl	R-PL
+pl.dzieki.map	L57	polskie dzięki → grazie a	dzięki tobie	PL-DZIEKI,PL-MAP	pl	R-PL
+pl.podczas.map	L57	polskie podczas → durante	podczas podróży	PL-PODCZAS,PL-MAP	pl	R-PL
+pl.powod.map	L57	polskie z powodu → a causa di, per via di	z powodu deszczu	PL-POWOD,PL-MAP	pl	R-PL
+pl.przeciw.map	L57	polskie przeciw, przeciwko → contro	Sono contro questa idea.	PL-MAP,OPINION	pl	R-PL
+da.a.month	L22	da maggio a ottobre (miesiące bez rodzajnika)	Lavoro qui da maggio a ottobre.	RANGE	pl	R-TIME

@@ -1,0 +1,29 @@
+{
+ "part": "L06",
+ "title": "su",
+ "rule": [
+  "<b>Su</b> stawiasz w pięciu wypadkach: przed powierzchnią z *un*, *una* lub *questo* (*su un tavolo*, *su questa strada*), przed tematem tekstu (*un libro su Verdi*), przed portalem lub siecią (*su internet*), przy wsiadaniu do pojazdu (*salgo su un treno*) i w proporcji (*tre su cinque*).",
+  "Przed rzeczownikiem bez rodzajnika zwykle stoi *in*: *in spiaggia*, *in balcone*, *in strada*, *in treno*. *In* stoi też przed wnętrzem (*in un cassetto*) i przed dużą wyspą lub regionem (*in Sicilia*), a mała wyspa bierze *a* (*a Capri*).",
+  "Polskie „na” i „o” nie wskazują *su*: „na kolacji” to *a cena*, „rozmawiać o” to *parlare di*, „o której” to *A che ora?*, „czekać na” to *aspettare* bez przyimka. Formy zlane (*sul tavolo*) poznasz w lekcji 10."
+ ],
+ "examples": [
+  {
+   "it": "Il passaporto è su un tavolo. / Il passaporto è in un cassetto.",
+   "pl": "Paszport leży na stole. / Paszport jest w szufladzie."
+  },
+  {
+   "it": "un libro su Umberto Eco / un libro di Umberto Eco",
+   "pl": "książka o Umbercie Eco / książka Umberta Eco"
+  },
+  {
+   "it": "Sette su dieci colleghi bevono il caffè senza zucchero.",
+   "pl": "Siedmiu na dziesięciu kolegów pije kawę bez cukru."
+  },
+  {
+   "it": "Lavoro su un'isola. / Lavoro in Sicilia. / Vado a Capri.",
+   "pl": "Pracuję na wyspie. / Pracuję na Sycylii. / Jadę na Capri."
+  }
+ ],
+ "contrast": "Polskie „na” kusi, żeby wszędzie dać *su*, ale *su* stoi tylko przed powierzchnią z *un* lub *questo*: „na plaży” to *in spiaggia*, „na ulicy” (o ludziach) to *in strada* albo *per strada*, „na kolacji” to *a cena*. Polskie „o” daje *su* przy temacie tekstu (*un articolo su questo problema*), ale *di* po *parlare*. „Z” w proporcji to *su*, nie *di* ani *da*: *otto su dieci*.",
+ "induction": null
+}

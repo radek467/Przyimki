@@ -1,0 +1,29 @@
+{
+ "part": "L15",
+ "title": "Typowe miejsca: a casa, in ufficio, al bar",
+ "rule": [
+  "Kilka bardzo częstych miejsc ma <b>a</b> bez rodzajnika: *a casa*, *a scuola*, *a letto*, także *a casa di Giulia*. Rzecz leży jednak *sul letto*, a „u kogoś” bez słowa *casa* to *da*: *da Marta*, *dal medico*.",
+  "Grupa miejsc pracy i usług ma *in* bez rodzajnika: *in ufficio*, *in banca*, *in biblioteca*; tak samo ulica i plac: *in via Roma*, *in piazza*, *in strada*, nigdy *su*. Gdy określasz, które to miejsce, rodzajnik wraca: *nell'ufficio del direttore*.",
+  "Przy innych miejscach, do których chodzisz, *a* zlewa się z rodzajnikiem: *al bar*, *al cinema*, *alla stazione* (też *in stazione*). Z rodzajnikiem nieokreślonym zostaje *in*: *in un bar qui vicino*."
+ ],
+ "examples": [
+  {
+   "it": "Sono a scuola.",
+   "pl": "Jestem w szkole."
+  },
+  {
+   "it": "Lavoro in banca.",
+   "pl": "Pracuję w banku."
+  },
+  {
+   "it": "Sono al bar.",
+   "pl": "Jestem w barze."
+  },
+  {
+   "it": "Abito in via Garibaldi.",
+   "pl": "Mieszkam przy ulicy Garibaldiego."
+  }
+ ],
+ "contrast": "Po polsku wystarcza „w”, „na” albo „przy”, bez rodzajnika, więc polski nie podpowie, który z trzech wzorców wybrać: *a scuola*, *in banca*, *al bar*. Polskie „na ulicy”, „na placu” i „na stacji” to nie *su*: *in via Roma*, *in piazza*, *alla stazione*.",
+ "induction": null
+}

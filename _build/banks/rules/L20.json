@@ -1,0 +1,82 @@
+{
+  "part": "L20",
+  "title": "Punkt w czasie",
+  "rule": [
+    "Przed świętem stoi <b>a</b> (*a Natale*, też *per Natale*), przed godziną *a* z rodzajnikiem (*alle otto*, *all'una*; wyjątki: *a mezzogiorno*, *a mezzanotte*). Rok, wiek i *mese di* mają *nel* (*nel 1990*, *nel mese di maggio*), a pora roku ma samo *in* albo *d'* (*in estate*, *d'estate*).",
+    "Zwykłą porę dnia mówisz przez *di* albo rodzajnik (*di sera*, *la sera*), ale konkretne popołudnie (dziś, 8 marca) to *nel pomeriggio*. Data ma rodzajnik (*il 5 maggio*, *l'11 aprile*).",
+    "Jeden konkretny dzień tygodnia stoi bez niczego (*lunedì comincio*), a „co tydzień” wymaga rodzajnika (*il lunedì*, też *di lunedì*). Polskie „w” i „o” nie podpowiedzą ci wyboru."
+  ],
+  "examples": [
+    {
+      "it": "A Natale vado dai nonni.",
+      "pl": "Na Boże Narodzenie jadę do dziadków."
+    },
+    {
+      "it": "Alle otto parto.",
+      "pl": "O ósmej wyjeżdżam."
+    },
+    {
+      "it": "Mia madre è nata nel 1962.",
+      "pl": "Moja mama urodziła się w 1962 roku."
+    },
+    {
+      "it": "In estate dormo con la finestra aperta.",
+      "pl": "Latem śpię przy otwartym oknie."
+    }
+  ],
+  "contrast": "Po polsku „w poniedziałek”, „w 1990” i „w lecie” zaczynają się od „w”. Po włosku jest *lunedì* bez przyimka, *nel 1990* i *in estate*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "A Natale vado dai nonni.",
+        "pl": "Na Boże Narodzenie jadę do dziadków."
+      },
+      {
+        "it": "Alle otto parto.",
+        "pl": "O ósmej wyjeżdżam."
+      },
+      {
+        "it": "Mia madre è nata nel 1962.",
+        "pl": "Moja mama urodziła się w 1962 roku."
+      },
+      {
+        "it": "In estate dormo con la finestra aperta.",
+        "pl": "Latem śpię przy otwartym oknie."
+      },
+      {
+        "it": "Lunedì comincio un nuovo lavoro.",
+        "pl": "W poniedziałek zaczynam nową pracę."
+      },
+      {
+        "it": "Di sera cucino per tutta la famiglia.",
+        "pl": "Wieczorem gotuję dla całej rodziny."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Zgadnij na podstawie przykładów: jak powiesz „Na Wielkanoc jedziemy w góry”?",
+        "options": [
+          "A Pasqua andiamo in montagna.",
+          "In Pasqua andiamo in montagna.",
+          "Nella Pasqua andiamo in montagna."
+        ],
+        "answer": "A Pasqua andiamo in montagna."
+      },
+      {
+        "q": "Ktoś twierdzi, że po włosku przed każdym określeniem czasu stoi przyimek, tak jak po polsku „w” albo „o”. Który przykład temu przeczy?",
+        "options": [
+          "Alle otto parto.",
+          "Lunedì comincio un nuovo lavoro.",
+          "In estate dormo con la finestra aperta."
+        ],
+        "answer": "Lunedì comincio un nuovo lavoro."
+      }
+    ],
+    "rule_options": [
+      "Przyimek zależy od rodzaju wyrażenia: święto i godzina mają *a*, rok ma *nel*, pora roku ma *in*, zwykła pora dnia ma *di*, a dzień tygodnia nie ma przyimka.",
+      "W czasie zawsze stawiasz *in*, tak jak po polsku „w”: *in Natale*, *in lunedì*, *in otto*.",
+      "Przyimek zależy tylko od długości czasu: krótki moment ma *a*, długi okres ma *in*."
+    ],
+    "answer": "Przyimek zależy od rodzaju wyrażenia: święto i godzina mają *a*, rok ma *nel*, pora roku ma *in*, zwykła pora dnia ma *di*, a dzień tygodnia nie ma przyimka."
+  }
+}

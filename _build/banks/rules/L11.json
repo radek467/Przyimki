@@ -1,0 +1,82 @@
+{
+  "part": "L11",
+  "title": "da i in zlane z rodzajnikiem",
+  "rule": [
+    "Przyimki *da* i *in* łączą się z rodzajnikiem w jedno słowo, tak jak *a* i *di*: *da + il = dal*, *in + il = nel*.",
+    "Z *da* powstają formy *dal, dallo, dall'*, *dalla, dall'*, *dai, dagli, dalle*, a z *in* formy *nel, nello, nell'*, *nella, nell'*, *nei, negli, nelle*.",
+    "Przed rokiem stoi <b>nel</b> (*nel 2024*). Przed nazwą kraju po *in* rodzajnika nie ma (*vivo in Polonia*), choć po *da* jest (*vengo dalla Polonia*), a kraj w liczbie mnogiej ma go zawsze (*negli Stati Uniti*)."
+  ],
+  "examples": [
+    {
+      "it": "Torno dal lavoro.",
+      "pl": "Wracam z pracy."
+    },
+    {
+      "it": "Vengo dalla Polonia.",
+      "pl": "Pochodzę z Polski."
+    },
+    {
+      "it": "Le chiavi sono nella borsa.",
+      "pl": "Klucze są w torbie."
+    },
+    {
+      "it": "Mia madre è nata nel 1965.",
+      "pl": "Moja mama urodziła się w 1965 roku."
+    }
+  ],
+  "contrast": "Po polsku nie ma rodzajnika, więc „z pracy” i „w torbie” nie podpowiadają formy. Wybierasz ją według włoskiego rzeczownika: *il lavoro* → *dal*, *la borsa* → *nella*. Polskie „z” przy ruchu skądś to *da*, nie *di*: *torno dal lavoro*.",
+  "induction": {
+    "examples": [
+      {
+        "it": "Torno dal lavoro.",
+        "pl": "Wracam z pracy."
+      },
+      {
+        "it": "Vengo dalla Polonia.",
+        "pl": "Pochodzę z Polski."
+      },
+      {
+        "it": "Vado dai nonni.",
+        "pl": "Idę do dziadków."
+      },
+      {
+        "it": "Il gatto è nel giardino.",
+        "pl": "Kot jest w ogrodzie."
+      },
+      {
+        "it": "Il telefono è nella borsa.",
+        "pl": "Telefon jest w torbie."
+      },
+      {
+        "it": "Viviamo negli Stati Uniti.",
+        "pl": "Mieszkamy w Stanach Zjednoczonych."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Zgadnij na podstawie przykładów: jak powiesz „wracają z wakacji” (da + le vacanze)?",
+        "options": [
+          "Tornano da le vacanze.",
+          "Tornano dalle vacanze.",
+          "Tornano dai vacanze."
+        ],
+        "answer": "Tornano dalle vacanze."
+      },
+      {
+        "q": "Zgadnij, pamiętając formy *allo* i *dello* z lekcji 10: jak powiesz „klucze są w plecaku” (in + lo zaino)?",
+        "options": [
+          "Le chiavi sono nel zaino.",
+          "Le chiavi sono nello zaino.",
+          "Le chiavi sono in lo zaino."
+        ],
+        "answer": "Le chiavi sono nello zaino."
+      }
+    ],
+    "rule_options": [
+      "Przyimki *da* i *in* zlewają się z rodzajnikiem w jedno słowo, a jego końcówka zależy od rodzaju i liczby rzeczownika: *dal*, *dalla*, *dai*, *nel*, *nella*, *nei*.",
+      "Przyimki *da* i *in* stoją zawsze osobno, a rodzajnik zmienia się tylko w liczbie mnogiej.",
+      "Przyimki *da* i *in* zastępują rodzajnik, więc po nich rzeczownik stoi bez rodzajnika."
+    ],
+    "answer": "Przyimki *da* i *in* zlewają się z rodzajnikiem w jedno słowo, a jego końcówka zależy od rodzaju i liczby rzeczownika: *dal*, *dalla*, *dai*, *nel*, *nella*, *nei*."
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "part": "L15",
+ "title": "Typowe miejsca: a casa, in ufficio, al bar",
+ "rule": [
+  "Kilka bardzo częstych miejsc ma stałe wyrażenie z <b>a</b> bez rodzajnika: *a casa*, *a scuola*, *a letto*.",
+  "Wiele miejsc pracy i usług ma stałe wyrażenie z *in* bez rodzajnika: *in ufficio*, *in banca*, *in biblioteca*; ulice i place też: *in via Roma*, *in piazza*.",
+  "Przy wielu innych miejscach, do których idziesz, *a* zlewa się z rodzajnikiem: *al bar*, *al cinema*, *alla stazione*."
+ ],
+ "examples": [
+  {
+   "it": "Sono a scuola.",
+   "pl": "Jestem w szkole."
+  },
+  {
+   "it": "Lavoro in banca.",
+   "pl": "Pracuję w banku."
+  },
+  {
+   "it": "Sono al bar.",
+   "pl": "Jestem w barze."
+  },
+  {
+   "it": "Abito in via Garibaldi.",
+   "pl": "Mieszkam przy ulicy Garibaldiego."
+  }
+ ],
+ "contrast": "Po polsku w każdym z tych zdań wystarcza „w” albo „przy”, bez rodzajnika. Po włosku są trzy wzorce: *a scuola*, *in banca*, *al bar*. Polski nie podpowie, który wybrać, więc uczysz się całego wyrażenia razem z rzeczownikiem.",
+ "induction": null
+}

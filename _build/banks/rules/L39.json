@@ -1,0 +1,17 @@
+{
+  "part": "L39",
+  "title": "Przymiotniki + di",
+  "rule": [
+    "Przymiotniki uczuć i stanów łączą się z <b>di</b>: *contento di*, *stanco di*, *orgoglioso di*, *geloso di*, *curioso di*, a także *pieno di*, *sicuro di* i *capace di*.",
+    "Po *di* stoi rzeczownik (*piazza piena di turisti*), osoba lub bezokolicznik (*capace di cucinare*); z rodzajnikiem określonym powstaje forma zlana: <b>del</b>, *della*, *dei*.",
+    "Są trzy wyjątki: <b>per</b> po *contento* (cieszysz się czyimś szczęściem) i po *stanco* (zmęczenie po wysiłku) oraz *che* po *sicuro* (przed zdaniem z czasownikiem)."
+  ],
+  "examples": [
+    {"it": "Il museo è pieno di scolaresche.", "pl": "Muzeum jest pełne wycieczek szkolnych."},
+    {"it": "Fabio è capace di imparare una canzone in un'ora.", "pl": "Fabio potrafi nauczyć się piosenki w godzinę."},
+    {"it": "Le sorelle di Nico sono orgogliose di lui.", "pl": "Siostry Nica są z niego dumne."},
+    {"it": "Teresa è curiosa di conoscere i vicini.", "pl": "Teresa jest ciekawa sąsiadów."}
+  ],
+  "contrast": "Po polsku te przymiotniki mają dopełniacz (*kogo? czego?*) bez przyimka („pełen ludzi”, „pewny sukcesu”), „z” („zadowolony z”), „o” („zazdrosny o”) albo „do” („zdolny do”). Po włosku w każdym z tych wypadków stoi *di*, nie *con*, *su*, *per* ani *a*.",
+  "induction": null
+}

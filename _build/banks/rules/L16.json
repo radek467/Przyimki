@@ -1,0 +1,29 @@
+{
+ "part": "L16",
+ "title": "da + osoba, sklep, firma",
+ "rule": [
+  "Gdy idziesz do kogoś, jesteś u kogoś albo przychodzisz do kogoś, stawiasz <b>da</b>: *vado da Marco*, *sto da Marco*, *vengo da te*. Polskie „do” i „u” nie zmieniają przyimka.",
+  "Rodzajnik: przed imieniem i zaimkiem go nie ma (*da Marco*, *da me*), przed zawodem jest, także z *mia* (*dal medico*, *dalla mia dentista*); krewny z *mio, mia* w liczbie pojedynczej jest bez niego (*da mia zia*), w mnogiej z nim (*dai miei genitori*).",
+  "Granice: z *casa* stoi *a* (*a casa di Marco*); sklep jako miejsce ma wzór z L15 (*in panetteria*, *in farmacia*), a osoba, która go prowadzi, *da* (*dal panettiere*); „z kimś” to *con*: *ceno con Marco* to „z Markiem”, *ceno da Marco* to „u Marka”."
+ ],
+ "examples": [
+  {
+   "it": "Vado da Marco.",
+   "pl": "Idę do Marka."
+  },
+  {
+   "it": "Compro il pane dal panettiere.",
+   "pl": "Kupuję chleb u piekarza."
+  },
+  {
+   "it": "Sto dai miei genitori.",
+   "pl": "Jestem u rodziców."
+  },
+  {
+   "it": "Vengo da te alle otto.",
+   "pl": "Przyjdę do ciebie o ósmej."
+  }
+ ],
+ "contrast": "Po polsku mówisz „do Marka”, „u Marka”, „do lekarza” i „u dziadków”, więc zmieniasz przyimek. Po włosku w każdym z tych zdań stoi *da*: nie *a Marco*, nie *al medico*. Polskie „z Markiem” to za to *con Marco*, nie *da Marco*.",
+ "induction": null
+}
